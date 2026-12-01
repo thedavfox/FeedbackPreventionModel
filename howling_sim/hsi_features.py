@@ -119,6 +119,7 @@ class FeatureExtractor:
     """Causal per-decision observation vector (FEATURE_NAMES order)."""
 
     def __init__(self):
+        self.peak_hz = None
         self.win = np.hanning(FRAME_N)
         self.cands: deque[np.ndarray] = deque(maxlen=HIST_FRAMES)
         self.db: deque[np.ndarray] = deque(maxlen=HIST_FRAMES)
@@ -141,6 +142,7 @@ class FeatureExtractor:
         persist = np.array([self._ipmp(k) for k in cands])
         best = np.lexsort((-power[cands], -persist))[0]
         k = int(cands[best])
+        self.peak_hz = k * FS / FRAME_N      # frequency a notch action would target
 
         track = self._track(k)
         q = len(track)

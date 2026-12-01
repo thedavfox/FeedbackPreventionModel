@@ -81,13 +81,14 @@ def split_rows(hsi_root: Path, split: str):
 
 # ------------------------------------------------------------------ running
 def _run_clip(args):
-    row, hsi_root, original_file, policies, thresholds_db, keep_series = args
+    row, hsi_root, original_file, policies, thresholds_db, keep_series, keys, audio = args
     out = {}
     for name, pol in policies.items():
-        r = live.run_policy(row, hsi_root, original_file, pol, thresholds_db)
+        r = (live.simulate_closed_loop(row, hsi_root, original_file, pol, thresholds_db)
+             if audio else live.run_policy(row, hsi_root, original_file, pol, thresholds_db))
         r["clip"] = row["clip"]
         if not keep_series:
-            r = {k: r[k] for k in SCALARS + ["clip"]}
+            r = {k: r[k] for k in (keys or SCALARS) + ["clip"]}
         else:
             r["y"] = None
         out[name] = r
@@ -95,10 +96,14 @@ def _run_clip(args):
 
 
 def run_all(rows, hsi_root: Path, policies: dict, thresholds_db=DEFAULT_THRESHOLDS_DB,
-            keep_series: bool = False, jobs: int | None = None) -> dict:
-    """{policy: {source index: [result, ...]}}, clips run in parallel."""
+            keep_series: bool = False, jobs: int | None = None, keys=None,
+            always_audio: bool = False) -> dict:
+    """{policy: {source index: [result, ...]}}, clips run in parallel. keys:
+    result fields to keep (default SCALARS); always_audio: render audio even
+    for policies that ignore it (needed for audible-howl metrics)."""
     results = {name: defaultdict(list) for name in policies}
-    tasks = [(row, hsi_root, f, policies, thresholds_db, keep_series) for row, f in rows]
+    tasks = [(row, hsi_root, f, policies, thresholds_db, keep_series, keys, always_audio)
+             for row, f in rows]
     with ProcessPoolExecutor(max_workers=jobs or os.cpu_count()) as ex:
         for i, (clip, out) in enumerate(ex.map(_run_clip, tasks, chunksize=2), 1):
             for name, r in out.items():

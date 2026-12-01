@@ -89,6 +89,38 @@ The test succeeds if:
 - the notch actions cut loud-howl seconds at least as much as the broadband cut while removing far less loudness;
 - the POMDP beats the notch rule on reward.
 
+## Experiment results (30 Nov 2026)
+
+Held-out test, 145 clips from 10 tracks, mean across tracks.
+Code: `howling_sim/run_audible_experiment.py`; tables `results/audible_*.csv`; figures `results/fig5` to `fig7`.
+
+| Policy | Loud howl (s) | Audible howl (s) | False actions | Music lost (dB) | Reward |
+|---|---|---|---|---|---|
+| POMDP, audible states, notch | 0.75 | 2.70 | 8.0 | 4.9 | -159 |
+| Threshold rule, notch | 0.94 | 2.89 | 7.0 | 6.3 | -185 |
+| Threshold rule, 4 dB cut | 0.52 | 1.60 | 1.7 | 9.8 | -126 |
+| Never act | 3.49 | 4.74 | 0 | 0 | -374 |
+
+What we learned:
+- **The audible-state POMDP beats its matched notch rule** on reward, loud and audible howl time, and music lost; it is the first POMDP in this project to beat its rule baseline.
+- **The broadband-cut rule still has the best reward**, but it removes twice as much music (9.8 vs 4.9 dB).
+  The ranking depends on how much we charge per dB of music lost (1 per dB per second here); that weight is a judgment call we should agree on.
+- **A single notch often does not end a howl:** 0.5 s after a notch made in the "loud" state, the howl is still loud 63% of the time.
+  Two causes: after the howl frequency is notched, the next room mode can howl at a new frequency (the gain is still past the original limit), and false notches land on the instrument's own partials (about 0.47 dB of music each).
+
+Four runs were needed; each fix is now in the code and has a test:
+1. The first model learned "keep" transitions from exploration runs where earlier notches were still in the loop, so it thought loud howls end by themselves and never acted. Keep dynamics now come from no-intervention runs.
+2. Notches were charged by depth (0.05 per dB per second), which badly understates what a notch removes from a single instrument. All actions are now charged by the music loudness they actually remove.
+3. The howl rise jitters around the thresholds, so the state labels flickered. States now use hysteresis (enter emerging at 15 dB, leave below 8; enter loud at 30, leave below 22), calibrated on training clips.
+4. With 8 notch slots and about 10 notches per clip, false notches evicted the real one. The bank now drops the shallowest notch first.
+Tables from runs 1 to 3 are kept as `results/audible_*_run1..3.csv`.
+
+Next steps, in order:
+1. **Agree the music-loss weight** and report the trade-off curve, not one point.
+2. **Action set keep / notch / cut:** notch first, cut when a howl survives a notch; the semi-MDP handles this directly.
+3. **Fewer false notches:** longer frames or interpolated peak frequency, and a feature that separates a howl from a sustained note (for example, whether the peak's frequency drifts).
+4. **Notch release** so false notches recover.
+
 ## Risks and open questions
 
 - **Labels depend on two thresholds** (emerging, loud); results will be reported for the calibrated values, with a check that small changes do not flip conclusions.

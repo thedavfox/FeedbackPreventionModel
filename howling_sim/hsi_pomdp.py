@@ -46,8 +46,8 @@ N_STATES = len(STATE_NAMES)
 HOWLING = STATE_NAMES.index("howling")
 STABLE = STATE_NAMES.index("stable")
 
-ACTIONS = ["keep", "cut"]
-KEEP, CUT = 0, 1
+ACTIONS = ["keep", "cut", "notch"]
+KEEP, CUT, NOTCH = 0, 1, 2     # NOTCH: hsi_notch / hsi_audible (audible-state experiment)
 
 # ----------------------------------------------------------------- globals
 DT_S = feat.HOP_MS / 1000
@@ -198,11 +198,14 @@ class QMDPPolicy:
 
 
 class ThresholdRulePolicy:
-    """Classic detector: cut when every listed feature is at or above its
-    threshold (e.g. papr, phpr, pnpr, ipmp), with the same refractory gate."""
+    """Classic detector: act (CUT, or NOTCH at the detected peak) when every
+    listed feature is at or above its threshold (e.g. papr, phpr, pnpr,
+    ipmp), with the same refractory gate."""
     needs_audio = True
 
-    def __init__(self, thresholds: dict, refractory_s: float = REFRACTORY_S):
+    def __init__(self, thresholds: dict, refractory_s: float = REFRACTORY_S,
+                 action: int = CUT):
+        self.action = action
         self.thresholds = dict(thresholds)
         self.idx = [(feat.FEATURE_NAMES.index(k), v) for k, v in self.thresholds.items()]
         self.refractory_s = refractory_s
@@ -213,7 +216,7 @@ class ThresholdRulePolicy:
 
     def decide(self, t: float, obs: np.ndarray) -> int:
         raw = CUT if all(obs[i] >= v for i, v in self.idx) else KEEP
-        return self.gate.gate(t, raw)
+        return self.action if self.gate.gate(t, raw) == CUT else KEEP
 
 
 class NeverCutPolicy:

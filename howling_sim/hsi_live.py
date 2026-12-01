@@ -38,6 +38,7 @@ from pathlib import Path
 
 import numpy as np
 from scipy.io import wavfile
+from scipy.signal import sosfilt
 
 sys.path.insert(0, str(Path(__file__).parent))
 import howling_sim as hs  # noqa: E402
@@ -46,6 +47,8 @@ from generate_single_instrument_dataset import CLIP_S, SEED  # noqa: E402
 import hsi_ground_truth as gt  # noqa: E402
 import hsi_features as feat  # noqa: E402
 import hsi_pomdp as pomdp  # noqa: E402
+import hsi_audible as aud  # noqa: E402
+import hsi_notch as notch  # noqa: E402
 
 FS = hs.FS
 HOWLING = STATE_NAMES.index("howling")
@@ -146,7 +149,9 @@ def simulate_closed_loop(row: dict, hsi_root: Path, original_file: str, policy,
 
     policy.reset()
     extractor = feat.FeatureExtractor()
-    rec = {"actions": [], "cum_before": [], "obs": [], "belief_howling": []}
+    bank = notch.NotchBank()
+    rec = {"actions": [], "cum_before": [], "obs": [], "belief_howling": [],
+           "notch_depth": [], "notch_hz": [], "configs": []}
     cum = [0.0]
 
     def on_block(e, y_so_far, g_arr):
@@ -158,18 +163,60 @@ def simulate_closed_loop(row: dict, hsi_root: Path, original_file: str, policy,
         rec["cum_before"].append(cum[0])
         rec["obs"].append(obs)
         belief = getattr(policy, "belief", None)
-        rec["belief_howling"].append(belief[HOWLING] if belief is not None else np.nan)
+        rec["belief_howling"].append(belief[-1] if belief is not None else np.nan)
         if action == pomdp.CUT:
             cum[0] += pomdp.CUT_STEP_DB
             g_arr[e:] = hs.db2lin(base_gain_db[e:] - cum[0])
+        elif action == pomdp.NOTCH:
+            f = policy.notch_freq(extractor) if hasattr(policy, "notch_freq") \
+                else extractor.peak_hz
+            bank.add(f)
+            rec["notch_hz"].append(f)
+        rec["notch_depth"].append(bank.depth_total_db())
+        if action != pomdp.KEEP:
+            rec["configs"].append((len(rec["actions"]) - 1, bank.sos().copy(), cum[0]))
 
     out = hs.simulate_loop(v, F, g, delay_samples, clip=1.0, on_block=on_block,
-                           block=feat.HOP_N)
+                           block=feat.HOP_N, filt=bank)
     res = _score(row, ends, np.array(rec["actions"], int), np.array(rec["cum_before"]),
                  base_gain_db, msg_db, thresholds_db)
     res.update(y=out.y, obs=np.array(rec["obs"]),
                belief_howling=np.array(rec["belief_howling"]))
+    res.update(_audible_score(out.y, v, res["actions"], np.array(rec["cum_before"]),
+                              np.array(rec["notch_depth"]), rec["notch_hz"],
+                              rec["configs"]))
     return res
+
+
+def _music_loss_db(v, sos, cut_db) -> float:
+    """Loudness (dB) the clean source loses through a cut and a notch bank."""
+    v_out = sosfilt(sos, v) if len(sos) else v
+    v_out = v_out * 10 ** (-cut_db / 20)
+    return float(10 * np.log10(np.sum(v ** 2) / max(np.sum(v_out ** 2), 1e-30)))
+
+
+def _audible_score(y, v, actions, cum_before, notch_depth_after, notch_hz, configs) -> dict:
+    """Audible-howl metrics and reward (hsi_audible). With notches in the loop
+    the margin-based metrics from _score no longer describe the loop (a
+    notch raises the room's limit), so notch experiments use these.
+    Interventions are charged by the music loudness they remove, per second:
+    configs lists (step, notch sos, cut dB) after every action."""
+    rise = aud.howl_rise(y, v)
+    st = aud.to_audible_states(rise)
+    dt = pomdp.DT_S
+    loss_t = np.zeros(len(actions))
+    for step, sos, cut_db in configs:
+        loss_t[step:] = _music_loss_db(v, sos, cut_db)
+    reward = float(aud.howl_cost(st).sum() - aud.LOSS_COST_PER_DB_S * dt * loss_t.sum())
+    return {"howl_rise_db": rise, "audible_states": st, "music_loss_t": loss_t,
+            "music_loss_db": float(loss_t[-1]) if len(loss_t) else 0.0,
+            "howl_s": float(dt * np.sum(st >= aud.EMERGING)),
+            "loud_s": float(dt * np.sum(st == aud.LOUD)),
+            "peak_rise_db": float(rise.max()),
+            "n_actions": int(np.sum(actions != pomdp.KEEP)),
+            "false_actions": int(np.sum((actions != pomdp.KEEP) & (st == aud.NONE))),
+            "notch_depth_db": float(notch_depth_after[-1]) if len(notch_depth_after) else 0.0,
+            "notch_hz": list(notch_hz), "reward_audible": reward}
 
 
 def simulate_no_audio(row: dict, policy, thresholds_db=DEFAULT_THRESHOLDS_DB) -> dict:

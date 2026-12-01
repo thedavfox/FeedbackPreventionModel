@@ -65,6 +65,16 @@ Held-out test, 145 clips, 10 tracks:
 `results/fig4_features_by_state.png` is the key figure: audio separates "howling" from the rest, but not the pre-howl states from each other.
 The plan document covers what we are changing.
 
+## 5. Notch filters and audible states (experiment)
+
+Following the plan, we tested changes 2 to 4 (`docs/plan_audio_only.md`, "Experiment results").
+- `hsi_notch.py`: notch bank simulated inside the loop (`simulate_loop(filt=...)`, exact; tested against a sample-by-sample loop).
+- `hsi_audible.py`: audible states (none, emerging, loud) from the howl rise over the clean source, with hysteresis; semi-MDP model where a notch is a 0.5 s macro-action; audible POMDP policy.
+- `run_audible_experiment.py`: exploration, model fitting (keep dynamics from no-intervention runs), tuning on training clips, test, figures 5 to 7.
+- `calibrate_audible.py`: how the state thresholds were chosen.
+
+Result: the audible POMDP beats the notch rule (reward -159 vs -185, less howl and less music lost), but a broadband-cut rule still wins on reward (-126) at twice the music loss.
+
 ## Rerun everything
 
 ```
@@ -78,6 +88,12 @@ cd howling_sim
 
 Clear `Music/` and `Rejected/` in the HSI folder before regenerating, or clips whose QC status changed leave stale copies behind.
 Evaluation runs clips in parallel (`--jobs`, default all cores) and takes about 3 minutes on 10 cores.
+
+Notch / audible experiment (about 8 minutes on 10 cores; needs `observation_model_single.npz` for the rule thresholds):
+
+```
+../.venv/bin/python run_audible_experiment.py --hsi-root ../Howling_Corrupted_SingleInstrument_HSI --rules observation_model_single.npz --out-dir ../results
+```
 
 ## Still open from your code
 
