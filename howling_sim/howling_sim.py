@@ -109,12 +109,22 @@ class LoopOutput:
     x: np.ndarray   # feedback component of y
 
 
-def simulate_loop(v, F, g, delay=DELAY_SAMPLES, clip=1.0) -> LoopOutput:
+def simulate_loop(v, F, g, delay=DELAY_SAMPLES, clip=1.0, on_block=None) -> LoopOutput:
     """Run the feedback loop with exact block overlap-save convolution.
 
     Blocks are `delay` samples long: within a block, u depends only on y from
     at least `delay` samples earlier, so the block result equals the
-    sample-by-sample loop exactly."""
+    sample-by-sample loop exactly.
+
+    on_block(e, y_so_far, g), if given, is called after each block with the
+    causal audio generated so far (y_so_far = y[:e], a view into the real
+    microphone signal) and the mutable `g` array. It may write into g[e:] to
+    change future gain -- e.g. to apply a policy's gain cut -- and that
+    change will actually affect the simulated audio from sample e+delay
+    onward (the earliest physically possible, since gain is read `delay`
+    samples before it reaches the loudspeaker). This is what makes closed-
+    loop online control actually closed-loop: changing g here changes u, x
+    and y for every later block, not just a label applied after the fact."""
     v = np.asarray(v, float)
     g = np.asarray(g, float)
     n, L, B = len(v), len(F), delay
@@ -135,6 +145,8 @@ def simulate_loop(v, F, g, delay=DELAY_SAMPLES, clip=1.0) -> LoopOutput:
         seg = u[b - N:b]
         x[a:b] = np.fft.irfft(np.fft.rfft(seg) * Fh, N)[N - (e - s):]
         y[a:b] = v[s:e] + x[a:b]
+        if on_block is not None:
+            on_block(e, y[pad:pad + e], g)
     return LoopOutput(y=y[pad:], u=u[pad:], x=x[pad:])
 
 

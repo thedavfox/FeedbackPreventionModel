@@ -82,9 +82,15 @@ END_MARGIN_DB_RANGE = (0.2, 3.0)    # end gain = MSG + this; controls build spee
 RAMP_LEN_S_RANGE = (0.5, 3.0)       # gain-ramp duration; also controls build speed
 PRE_RAMP_MARGIN_S = 3.0             # min flat low-gain time before ramp starts
 POST_RAMP_MARGIN_S = 3.0            # min flat high-gain time after ramp ends (for QC)
+MSG_DB_RANGE = (6.0, 14.0)          # per-clip stability margin (was a FIXED 10.0 for every
+                                     # clip, which secretly made "cut when known gain exceeds
+                                     # 10dB" a perfect detector with zero audio needed -- a
+                                     # dataset artifact, not a real result, since real rooms'
+                                     # margins vary and aren't known in advance. Randomised per
+                                     # clip so that's no longer true -- see the conversation
+                                     # with David about targeting gain-as-observation.
 
 # ------------------------------------------------------------------ LOOP / QC
-MSG_DB = 10.0
 MIN_RISE_DB = 10.0
 PRE_WINDOW = (1.0, 2.0)   # safe for all t_start (t_start >= PRE_RAMP_MARGIN_S)
 
@@ -181,7 +187,7 @@ def main():
         src_w = csv.writer(fs_csv)
         src_w.writerow(["source", "original_file", "beat", "split"])
         qc_w = csv.writer(qc_csv)
-        qc_w.writerow(["clip", "crop_start_s", "delay_ms", "start_gain_db", "end_gain_db",
+        qc_w.writerow(["clip", "crop_start_s", "delay_ms", "msg_db", "start_gain_db", "end_gain_db",
                        "ramp_start_s", "ramp_len_s", "msg_freq_hz", "howl_rise_db",
                        "end_peak_hz", "loudspeaker_clip_frac", "status"])
 
@@ -210,10 +216,11 @@ def main():
                     clip_rng = np.random.default_rng([args.seed, s_idx, a_idx, c_idx])
                     delay_s, ramp_len, t_start = sample_ramp_params(clip_rng)
                     delay_samples = max(1, int(round(delay_s * FS)))
+                    msg_db = clip_rng.uniform(*MSG_DB_RANGE)
 
-                    F, info = hs.normalise_air_to_msg(F_raw, delay_samples, FS, MSG_DB)
+                    F, info = hs.normalise_air_to_msg(F_raw, delay_samples, FS, msg_db)
                     end_margin_db = clip_rng.uniform(*END_MARGIN_DB_RANGE)
-                    start_db, end_db = MSG_DB - 6, MSG_DB + end_margin_db
+                    start_db, end_db = msg_db - 6, msg_db + end_margin_db
                     g = hs.db2lin(hs.gain_profile_db(len(seg), FS, start_db, end_db,
                                                      t_start, ramp_len))
 
@@ -228,18 +235,19 @@ def main():
                     write_int16(os.path.join(args.out, folder, clip + ".wav"), out.y)
 
                     header = ("Audio filename, AIR filename, Start gain, End gain, "
-                              "Sampling frequency, Mixer latency ms, Start transition time, "
-                              "Length transition time, Audio length, MSG frequency")
+                              "Sampling frequency, Mixer latency ms, MSG dB, Start transition "
+                              "time, Length transition time, Audio length, MSG frequency")
                     row = (f"{src_name}, {air_name}, {start_db:.1f}, {end_db:.1f}, {FS}, "
-                           f"{delay_s * 1000:.2f}, {t_start:.2f}, {ramp_len:.2f}, {CLIP_S:.0f}, "
-                           f"{info.freq_hz:e}")
+                           f"{delay_s * 1000:.2f}, {msg_db:.2f}, {t_start:.2f}, {ramp_len:.2f}, "
+                           f"{CLIP_S:.0f}, {info.freq_hz:e}")
                     with open(os.path.join(args.out, folder, clip + ".csv"), "w") as f:
                         f.write(header + "\n" + row + "\n")
 
                     qc_w.writerow([clip, f"{crop_start:.2f}", f"{delay_s * 1000:.2f}",
-                                   f"{start_db:.1f}", f"{end_db:.1f}", f"{t_start:.2f}",
-                                   f"{ramp_len:.2f}", f"{info.freq_hz:.1f}", f"{rise:.1f}",
-                                   f"{peak_hz:.1f}", f"{np.mean(np.abs(out.u) >= 1):.3f}", status])
+                                   f"{msg_db:.2f}", f"{start_db:.1f}", f"{end_db:.1f}",
+                                   f"{t_start:.2f}", f"{ramp_len:.2f}", f"{info.freq_hz:.1f}",
+                                   f"{rise:.1f}", f"{peak_hz:.1f}",
+                                   f"{np.mean(np.abs(out.u) >= 1):.3f}", status])
                     print(f"{clip}  {split:5s} {status:10s} rise {rise:5.1f} dB  "
                           f"delay {delay_s*1000:4.1f}ms  ramp {ramp_len:.2f}s @ t={t_start:.2f}s  "
                           f"peak {peak_hz:7.1f} / predicted {info.freq_hz:7.1f} Hz")

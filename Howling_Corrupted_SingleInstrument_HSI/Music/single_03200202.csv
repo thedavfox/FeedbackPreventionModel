@@ -1,0 +1,2 @@
+Audio filename, AIR filename, Start gain, End gain, Sampling frequency, Mixer latency ms, MSG dB, Start transition time, Length transition time, Audio length, MSG frequency
+instr_032.wav, AIR_002.wav, 0.3, 9.2, 16000, 21.62, 6.31, 6.52, 1.32, 12, 3.621230e+02
