@@ -34,6 +34,24 @@ The overshoot past the limit is kept below the gap to the next unstable frequenc
 Rooms where two frequencies are nearly tied are redrawn.
 Once the speakers saturate, the howl can grow harmonics; that is realistic, and the labels only cover the main howl frequency.
 
+## Single-instrument POMDP (audio only)
+
+`generate_single_instrument_dataset.py` builds `../Howling_Corrupted_SingleInstrument_HSI/`: one instrument at a time through the loop, with a random room limit (MSG) and an independent random starting gap below it.
+The policy hears only the mic; it never sees the fader setting or the room's limit.
+
+| Step | Script | Output |
+|---|---|---|
+| Transition model | `build_transition_matrix_single.py` | `transition_matrix_single.npz` |
+| Observation model | `build_observation_model_single.py` | `observation_model_single.npz` |
+| Tune, evaluate, plot | `visualize_single_instrument.py` | `../results/` |
+
+- Hidden state: margin to the limit, in four buckets (stable, building, near threshold, howling).
+- Observation: six howling-detection features at the most persistent spectral peak (PAPR, PHPR, PNPR, IPMP, IMSD and slope; `hsi_features.py`), modelled as per-state histograms with a tuned temperature.
+- Actions: keep, or cut 4 dB, with a 0.5 s refractory gate.
+- Reward: 100 per second of howling, 1 per dB per second a cut stays in place; QMDP with a 5 s horizon.
+- Everything steps on one 16 ms decision clock (`hsi_features.HOP_MS`).
+- Baselines: a threshold rule on the same features (tuned on training clips) and never cut.
+
 ## Tests
 
 ```
@@ -46,4 +64,5 @@ Once the speakers saturate, the howl can grow harmonics; that is realistic, and 
   The code is written from the thesis text; no thesis code was published or copied.
 - HCMS dataset (`../Howling_Corrupted_Music_Speech_HCMS/`): downloaded from the KU Leuven FTP; no licence is stated, so ask the authors before redistributing or commercial use.
 - pyroomacoustics: MIT licence.
+- Howling-detection features: definitions from T. van Waterschoot and M. Moonen, "Fifty years of acoustic feedback control", Proc. IEEE 99(2), 2011; implemented from the paper, no code copied.
 - Audio: your own beats; the rooms and impulse responses are synthetic.

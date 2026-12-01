@@ -14,6 +14,8 @@ three axes:
     this is the main thing that controls how FAST a howl builds once it
     starts (small overshoot = slow creep, large overshoot = fast runaway)
   * how long the gain ramp itself takes (RAMP_LEN_S_RANGE)
+  * the stability limit MSG (MSG_DB_RANGE) and, independently, how far
+    below it the clip starts (START_BELOW_MSG_DB_RANGE)
 The onset time within the clip is then drawn to fit whatever ramp length was
 sampled, so it also varies clip-to-clip.
 
@@ -82,13 +84,13 @@ END_MARGIN_DB_RANGE = (0.2, 3.0)    # end gain = MSG + this; controls build spee
 RAMP_LEN_S_RANGE = (0.5, 3.0)       # gain-ramp duration; also controls build speed
 PRE_RAMP_MARGIN_S = 3.0             # min flat low-gain time before ramp starts
 POST_RAMP_MARGIN_S = 3.0            # min flat high-gain time after ramp ends (for QC)
-MSG_DB_RANGE = (6.0, 14.0)          # per-clip stability margin (was a FIXED 10.0 for every
-                                     # clip, which secretly made "cut when known gain exceeds
-                                     # 10dB" a perfect detector with zero audio needed -- a
-                                     # dataset artifact, not a real result, since real rooms'
-                                     # margins vary and aren't known in advance. Randomised per
-                                     # clip so that's no longer true -- see the conversation
-                                     # with David about targeting gain-as-observation.
+MSG_DB_RANGE = (6.0, 14.0)          # per-clip stability limit (a fixed MSG would make
+                                     # "cut when known gain exceeds MSG" a perfect, audio-free
+                                     # detector)
+START_BELOW_MSG_DB_RANGE = (4.0, 10.0)  # per-clip start gain = MSG - this, drawn independently
+                                     # of MSG. A fixed 6 dB gap meant the first known-gain
+                                     # reading revealed MSG exactly (MSG = start gain + 6).
+                                     # Lower bound > 3 dB so every clip starts 'stable'.
 
 # ------------------------------------------------------------------ LOOP / QC
 MIN_RISE_DB = 10.0
@@ -129,6 +131,15 @@ def sample_ramp_params(rng: np.random.Generator) -> tuple[float, float, float]:
     ramp_len = min(rng.uniform(*RAMP_LEN_S_RANGE), max_ramp)
     t_start = rng.uniform(PRE_RAMP_MARGIN_S, CLIP_S - ramp_len - POST_RAMP_MARGIN_S)
     return delay_ms / 1000.0, ramp_len, t_start
+
+
+def sample_levels(rng: np.random.Generator) -> tuple[float, float, float]:
+    """Draw (msg_db, start_below_msg_db, end_margin_db) independently, so the
+    start gain (msg - start_below) carries little information about msg."""
+    msg_db = rng.uniform(*MSG_DB_RANGE)
+    start_below = rng.uniform(*START_BELOW_MSG_DB_RANGE)
+    end_margin = rng.uniform(*END_MARGIN_DB_RANGE)
+    return msg_db, start_below, end_margin
 
 
 def qc(y, freq_hz, t_start, ramp_len):
@@ -216,11 +227,10 @@ def main():
                     clip_rng = np.random.default_rng([args.seed, s_idx, a_idx, c_idx])
                     delay_s, ramp_len, t_start = sample_ramp_params(clip_rng)
                     delay_samples = max(1, int(round(delay_s * FS)))
-                    msg_db = clip_rng.uniform(*MSG_DB_RANGE)
+                    msg_db, start_below_db, end_margin_db = sample_levels(clip_rng)
 
                     F, info = hs.normalise_air_to_msg(F_raw, delay_samples, FS, msg_db)
-                    end_margin_db = clip_rng.uniform(*END_MARGIN_DB_RANGE)
-                    start_db, end_db = msg_db - 6, msg_db + end_margin_db
+                    start_db, end_db = msg_db - start_below_db, msg_db + end_margin_db
                     g = hs.db2lin(hs.gain_profile_db(len(seg), FS, start_db, end_db,
                                                      t_start, ramp_len))
 
@@ -237,14 +247,14 @@ def main():
                     header = ("Audio filename, AIR filename, Start gain, End gain, "
                               "Sampling frequency, Mixer latency ms, MSG dB, Start transition "
                               "time, Length transition time, Audio length, MSG frequency")
-                    row = (f"{src_name}, {air_name}, {start_db:.1f}, {end_db:.1f}, {FS}, "
+                    row = (f"{src_name}, {air_name}, {start_db:.2f}, {end_db:.2f}, {FS}, "
                            f"{delay_s * 1000:.2f}, {msg_db:.2f}, {t_start:.2f}, {ramp_len:.2f}, "
                            f"{CLIP_S:.0f}, {info.freq_hz:e}")
                     with open(os.path.join(args.out, folder, clip + ".csv"), "w") as f:
                         f.write(header + "\n" + row + "\n")
 
                     qc_w.writerow([clip, f"{crop_start:.2f}", f"{delay_s * 1000:.2f}",
-                                   f"{msg_db:.2f}", f"{start_db:.1f}", f"{end_db:.1f}",
+                                   f"{msg_db:.2f}", f"{start_db:.2f}", f"{end_db:.2f}",
                                    f"{t_start:.2f}", f"{ramp_len:.2f}", f"{info.freq_hz:.1f}",
                                    f"{rise:.1f}", f"{peak_hz:.1f}",
                                    f"{np.mean(np.abs(out.u) >= 1):.3f}", status])
