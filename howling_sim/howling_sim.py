@@ -109,12 +109,14 @@ class LoopOutput:
     x: np.ndarray   # feedback component of y
 
 
-def simulate_loop(v, F, g, delay=DELAY_SAMPLES, clip=1.0, on_block=None) -> LoopOutput:
+def simulate_loop(v, F, g, delay=DELAY_SAMPLES, clip=1.0, on_block=None,
+                  block=None, filt=None) -> LoopOutput:
     """Run the feedback loop with exact block overlap-save convolution.
 
-    Blocks are `delay` samples long: within a block, u depends only on y from
-    at least `delay` samples earlier, so the block result equals the
-    sample-by-sample loop exactly.
+    Blocks are `block` samples long (default and maximum: `delay`): within a
+    block, u depends only on y from at least `delay` samples earlier, so the
+    block result equals the sample-by-sample loop exactly. Shorter blocks
+    let on_block run on a fixed clock that is independent of the delay.
 
     on_block(e, y_so_far, g), if given, is called after each block with the
     causal audio generated so far (y_so_far = y[:e], a view into the real
@@ -124,12 +126,21 @@ def simulate_loop(v, F, g, delay=DELAY_SAMPLES, clip=1.0, on_block=None) -> Loop
     onward (the earliest physically possible, since gain is read `delay`
     samples before it reaches the loudspeaker). This is what makes closed-
     loop online control actually closed-loop: changing g here changes u, x
-    and y for every later block, not just a label applied after the fact."""
+    and y for every later block, not just a label applied after the fact.
+
+    filt, if given, is an object with process(x) -> x (stateful, called once
+    per block in time order) applied to g*y between the mixer gain and the
+    loudspeaker clipping, e.g. a bank of notch filters. It only sees audio at
+    least `delay` samples old, so the block simulation stays exact; on_block
+    may change filt for future blocks."""
     v = np.asarray(v, float)
     g = np.asarray(g, float)
-    n, L, B = len(v), len(F), delay
-    if B < 1:
+    n, L = len(v), len(F)
+    B = delay if block is None else int(block)
+    if delay < 1:
         raise ValueError("delay must be >= 1 sample")
+    if not 1 <= B <= delay:
+        raise ValueError(f"block must be in [1, delay={delay}], got {B}")
     N = 1 << int(np.ceil(np.log2(L + B - 1)))
     Fh = np.fft.rfft(F, N)
     pad = N  # leading zeros so every segment slice is in range
@@ -139,9 +150,14 @@ def simulate_loop(v, F, g, delay=DELAY_SAMPLES, clip=1.0, on_block=None) -> Loop
     for s in range(0, n, B):
         e = min(s + B, n)
         a, b = pad + s, pad + e
-        u[a:b] = np.clip(np.r_[np.zeros(max(0, delay - s)),
-                               g[max(0, s - delay):e - delay]] *
-                         y[a - delay:b - delay], -clip, clip) if e > delay else 0.0
+        if e > delay:
+            pre = np.r_[np.zeros(max(0, delay - s)), g[max(0, s - delay):e - delay]] * \
+                y[a - delay:b - delay]
+            if filt is not None:
+                pre = filt.process(pre)
+            u[a:b] = np.clip(pre, -clip, clip)
+        else:
+            u[a:b] = 0.0
         seg = u[b - N:b]
         x[a:b] = np.fft.irfft(np.fft.rfft(seg) * Fh, N)[N - (e - s):]
         y[a:b] = v[s:e] + x[a:b]

@@ -1,14 +1,16 @@
-"""Estimate the observation model for the single-instrument POMDP.
+"""Estimate the audio-only observation model for the single-instrument POMDP.
 
-For every TRAIN 'ok' clip: extract (howl_score, loop_score, howl_growth_rate)
-per frame (hsi_features.py), plus the agent's own known applied gain
-(hsi_ground_truth.gain_curve -- a real input, not inferred from audio: the
-agent is the mixer, so it knows its own fader setting exactly). Label each
-frame's true hidden state from the ground truth margin curve
-(hsi_ground_truth.py; margin uses the clip's own randomised msg_db, which is
-NEVER given to the observation model -- it has to be inferred from gain +
-audio, same as a real room's unknown feedback margin would), and fit a
-diagonal Gaussian per state over the 4 features.
+For every TRAIN 'ok' clip: run the causal howl-feature extractor
+(hsi_features.py: papr, phpr, pnpr, ipmp, imsd, slope) on the decision clock,
+label each step with its true hidden state from the ground-truth margin
+(hsi_ground_truth.decision_states; the room's msg_db is never an input), and
+fit per-state, per-feature histograms on shared quantile bins
+(hsi_pomdp.NaiveBayesObs).
+
+Also saved, for evaluation and figures:
+  * rule_levels / rule_quantiles: quantiles of each feature over 'howling'
+    steps, used to build the threshold-rule baseline's candidate thresholds;
+  * sample_<state>: a random subsample of feature vectors per state.
 
 Usage:
     ../.venv/bin/python build_observation_model_single.py \
@@ -25,74 +27,57 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).parent))
 from build_transition_matrix import STATE_NAMES, DEFAULT_THRESHOLDS_DB  # noqa: E402
-import hsi_ground_truth as gt  # noqa: E402
 import hsi_features as feat  # noqa: E402
+import hsi_ground_truth as gt  # noqa: E402
+import hsi_pomdp as pomdp  # noqa: E402
+
+RULE_LEVELS = np.linspace(0.02, 0.5, 13)
+SAMPLE_PER_STATE = 5000
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--hsi-root", type=Path, required=True)
     ap.add_argument("--thresholds-db", type=float, nargs=3, default=DEFAULT_THRESHOLDS_DB)
+    ap.add_argument("--n-bins", type=int, default=pomdp.N_BINS)
     ap.add_argument("--out", type=Path, required=True)
     args = ap.parse_args()
 
-    rows = gt.load_qc_report(args.hsi_root)
     sources = gt.load_sources(args.hsi_root)
-
     k = len(STATE_NAMES)
-    buckets = [[] for _ in range(k)]   # per state: list of [howl, loop, trend] rows
-
+    buckets = [[] for _ in range(k)]
     n_clips = 0
-    for row in rows:
+    for row in gt.load_qc_report(args.hsi_root):
         if row["status"] != "ok" or gt.clip_split(row, sources) != "train":
             continue
         wav_path = args.hsi_root / "Music" / f"{row['clip']}.wav"
         if not wav_path.exists():
             continue
-        times, howl, loop, growth = feat.extract_features_for_clip(wav_path)
-        margin = gt.margin_curve(row)
-        gain = gt.gain_curve(row)
-        sample_idx = (times * feat.FS).astype(int).clip(max=len(margin) - 1)
-        states = gt.to_states(margin[sample_idx], tuple(args.thresholds_db))
-        known_gain = gain[sample_idx]
+        obs = feat.extract_features_for_clip(wav_path)
+        states = gt.decision_states(row, tuple(args.thresholds_db))
         for s in range(k):
-            m = states == s
-            if m.any():
-                buckets[s].append(np.column_stack([howl[m], loop[m], growth[m], known_gain[m]]))
+            buckets[s].append(obs[states == s])
         n_clips += 1
-
+        print(f"  {n_clips} clips", end="\r", flush=True)
     if n_clips == 0:
         raise SystemExit(f"no train 'ok' clips with audio found under {args.hsi_root}")
 
-    n_feat = 4
-    means = np.zeros((k, n_feat))
-    stds = np.zeros((k, n_feat))
-    counts = np.zeros(k, dtype=np.int64)
+    by_state = [np.concatenate(b, axis=0) for b in buckets]
+    model = pomdp.NaiveBayesObs.fit(by_state, feat.FEATURE_NAMES, n_bins=args.n_bins)
+
+    print(f"\n{n_clips} clips, features {feat.FEATURE_NAMES}")
     for s in range(k):
-        if not buckets[s]:
-            print(f"WARNING: state {STATE_NAMES[s]!r} never observed in training data; "
-                  f"falling back to the overall mean/std")
-            continue
-        data = np.concatenate(buckets[s], axis=0)
-        means[s] = data.mean(axis=0)
-        stds[s] = data.std(axis=0) + 1e-6
-        counts[s] = len(data)
+        med = np.median(by_state[s], axis=0) if len(by_state[s]) else np.full(len(feat.FEATURE_NAMES), np.nan)
+        print(f"{STATE_NAMES[s]:15s} n={len(by_state[s]):7d}  median "
+              + "  ".join(f"{n}={v:6.2f}" for n, v in zip(feat.FEATURE_NAMES, med)))
 
-    empty = counts == 0
-    if empty.any() and not empty.all():
-        means[empty] = means[~empty].mean(axis=0)
-        stds[empty] = stds[~empty].mean(axis=0)
-
-    print(f"{n_clips} clips")
-    for s in range(k):
-        print(f"{STATE_NAMES[s]:15s} n={counts[s]:7d}  "
-              f"howl_score mean/std = {means[s,0]:6.2f}/{stds[s,0]:5.2f}  "
-              f"loop_score mean/std = {means[s,1]:6.3f}/{stds[s,1]:5.3f}  "
-              f"howl_growth mean/std = {means[s,2]:6.2f}/{stds[s,2]:5.2f}  "
-              f"known_gain mean/std = {means[s,3]:6.2f}/{stds[s,3]:5.2f}")
-
-    np.savez(args.out, means=means, stds=stds, counts=counts, states=STATE_NAMES,
-             feature_names=["howl_score", "loop_score", "howl_growth_rate", "known_gain_db"])
+    rng = np.random.default_rng(0)
+    samples = {f"sample_{STATE_NAMES[s]}": by_state[s][rng.permutation(len(by_state[s]))[:SAMPLE_PER_STATE]]
+               for s in range(k)}
+    model.save(args.out, hop_ms=feat.HOP_MS, counts=model.counts, states=STATE_NAMES,
+               rule_levels=RULE_LEVELS,
+               rule_quantiles=np.quantile(by_state[pomdp.HOWLING], RULE_LEVELS, axis=0),
+               **samples)
     print("saved to", args.out)
 
 

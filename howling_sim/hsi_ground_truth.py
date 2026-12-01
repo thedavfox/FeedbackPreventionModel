@@ -94,3 +94,17 @@ def onset_time_s(row: dict, thresholds_db=DEFAULT_THRESHOLDS_DB) -> float | None
     states = states_for_clip(row, thresholds_db=thresholds_db)
     idx = np.nonzero(states == len(STATE_NAMES) - 1)[0]
     return float(idx[0] / FS) if len(idx) else None
+
+
+def decision_index(n: int) -> np.ndarray:
+    """Sample index each decision is labelled at: the end of its feature frame
+    (hsi_features.decision_ends), clipped to the last sample."""
+    import hsi_features as feat
+    return np.minimum(feat.decision_ends(n), n - 1)
+
+
+def decision_states(row: dict, thresholds_db=DEFAULT_THRESHOLDS_DB) -> np.ndarray:
+    """True hidden state at every decision step (no intervention)."""
+    margin = margin_curve(row)
+    return to_states(margin[decision_index(len(margin))], thresholds_db)
+
