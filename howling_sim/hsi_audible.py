@@ -175,14 +175,48 @@ def semi_mdp_q(P_keep, P_macro, R_keep, R_macro, hold_steps: int = HOLD_STEPS,
     return np.stack([R_keep + gamma * P_keep @ V, R_macro + gK * P_macro @ V], axis=1)
 
 
+def paired_macro_counts(single_logs, natural_logs, hold_steps: int = HOLD_STEPS,
+                        gamma: float = pomdp.GAMMA) -> dict:
+    """Notch vs no notch from the same clip at the same step. single_logs[i]
+    has exactly one notch; natural_logs[i] is the same clip with none. The
+    two runs are identical up to the notch, so both start in the same state."""
+    out = {k: np.zeros((N_AUD, N_AUD)) for k in ("keep", "notch")}
+    cost = {k: np.zeros(N_AUD) for k in ("keep", "notch")}
+    disc = gamma ** np.arange(hold_steps)
+    for one, nat in zip(single_logs, natural_logs):
+        t = int(np.flatnonzero(np.asarray(one["actions"]) == pomdp.NOTCH)[0])
+        if t + hold_steps >= len(nat["states"]):
+            continue
+        s0 = nat["states"][t]
+        for k, st in (("keep", nat["states"]), ("notch", one["states"])):
+            out[k][s0, st[t + hold_steps]] += 1
+            cost[k][s0] += float(disc @ howl_cost(np.asarray(st[t:t + hold_steps])))
+    n = np.maximum(out["keep"].sum(axis=1), 1)
+    return {**out, "r_keep": cost["keep"] / n, "r_notch": cost["notch"] / n,
+            "n": out["keep"].sum(axis=1)}
+
+
+def paired_macro_q(P_keep_m, R_keep_m, P_notch_m, R_notch_m, hold_steps: int = HOLD_STEPS,
+                   gamma: float = pomdp.GAMMA, n_iter: int = 20_000):
+    """Q[s, a] with keep and notch both taken as hold_steps-long macro-actions."""
+    gK, V = gamma ** hold_steps, np.zeros(N_AUD)
+    for _ in range(n_iter):
+        Q = np.stack([R_keep_m + gK * P_keep_m @ V, R_notch_m + gK * P_notch_m @ V], axis=1)
+        V = Q.max(axis=1)
+    return Q
+
+
 # ------------------------------------------------------------------ policies
 class AudibleQMDPPolicy:
-    """Belief over audible states + semi-MDP QMDP; NOTCH then hold."""
+    """Belief over audible states + semi-MDP QMDP; NOTCH then hold.
+    act_bias is the sensitivity: notch when Q(notch) > Q(keep) - act_bias
+    (reward units; 0 = plain QMDP, larger = acts on weaker evidence)."""
     needs_audio = True
 
     def __init__(self, Q, P_keep, P_hold, obs_model, tau: float,
-                 hold_steps: int = HOLD_STEPS):
+                 hold_steps: int = HOLD_STEPS, act_bias: float = 0.0):
         self.Q, self.P_keep, self.P_hold = Q, P_keep, P_hold
+        self.act_bias = float(act_bias)
         self.obs_model, self.tau, self.hold_steps = obs_model, tau, hold_steps
         self.reset()
 
@@ -206,7 +240,8 @@ class AudibleQMDPPolicy:
         if self.since_notch < self.hold_steps:
             action = pomdp.KEEP
         else:
-            action = pomdp.NOTCH if np.argmax(self.belief @ self.Q) == 1 else pomdp.KEEP
+            q_keep, q_notch = self.belief @ self.Q
+            action = pomdp.NOTCH if q_notch + self.act_bias > q_keep else pomdp.KEEP
         if action == pomdp.NOTCH:
             self.since_notch = 0
         self.last_action = action
@@ -235,6 +270,37 @@ class ExplorePolicy:
             return pomdp.KEEP
         fire = self.rule.decide(t, obs) == pomdp.NOTCH or self.rng.random() < self.eps
         if fire:
+            self.since_notch = 0
+            return pomdp.NOTCH
+        return pomdp.KEEP
+
+
+class RandomExplorePolicy:
+    """Exploration whose notch times do not depend on the audio: silent until
+    a random start step, then notches with probability prob per free step.
+    A rule-driven explorer notches in 'emerging' mostly on the worst howls, so
+    its notch outcomes are not comparable with the no-intervention keep
+    dynamics (confounding); random times make them comparable."""
+    needs_audio = True
+
+    def __init__(self, prob: float, seed: int, n_steps: int,
+                 hold_steps: int = HOLD_STEPS):
+        self.prob, self.seed = prob, seed
+        self.n_steps, self.hold_steps = n_steps, hold_steps
+        self.reset()
+
+    def reset(self):
+        self.rng = np.random.default_rng(self.seed)
+        self.start = int(self.rng.integers(0, self.n_steps))
+        self.k = -1
+        self.since_notch = np.inf
+
+    def decide(self, t: float, obs: np.ndarray) -> int:
+        self.k += 1
+        self.since_notch += 1
+        if self.k < self.start or self.since_notch < self.hold_steps:
+            return pomdp.KEEP
+        if self.k == self.start or self.rng.random() < self.prob:
             self.since_notch = 0
             return pomdp.NOTCH
         return pomdp.KEEP

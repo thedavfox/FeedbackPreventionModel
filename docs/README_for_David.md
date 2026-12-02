@@ -1,8 +1,7 @@
 # For David: what changed in the single-instrument pipeline
 
 Owen, 30 Nov 2026.
-Everything is on the branch `audio-only-pomdp`; `main` still has your last commit (`f6f06e3`).
-Please review before we merge.
+Update, 2 Dec 2026: `audio-only-pomdp` is merged to `main`; the fixes in section 6 are on `pomdp-fixes-and-learnings`. Section 5's result is corrected there.
 
 ## Short version
 
@@ -73,7 +72,17 @@ Following the plan, we tested changes 2 to 4 (`docs/plan_audio_only.md`, "Experi
 - `run_audible_experiment.py`: exploration, model fitting (keep dynamics from no-intervention runs), tuning on training clips, test, figures 5 to 7.
 - `calibrate_audible.py`: how the state thresholds were chosen.
 
-Result: the audible POMDP beats the notch rule (reward -159 vs -185, less howl and less music lost), but a broadband-cut rule still wins on reward (-126) at twice the music loss.
+Result: the audible POMDP scored -159 against -185 for the notch rule, and -126 for a broadband-cut rule.
+**That POMDP result was misleading; see section 6.**
+
+## 6. Fixes to the audible POMDP and full-song tests
+
+- The first fit's Q was wrong: it notched in silence and waited in "emerging", because exploration notches were chosen by a rule and "keep" and "notch" were modelled over different durations.
+- `hsi_audible.paired_macro_counts` / `paired_macro_q`: one notch against the same clip with none, over the same 0.5 s. Test reward is now -151 (notch rule -185, cut rule -126).
+- `AudibleQMDPPolicy(act_bias=...)`: sensitivity. It adds false notches more than earlier ones.
+- `hsi_live.run_loop`: the live loop on any audio; `simulate_closed_loop` uses it.
+- `run_full_songs.py`: complete songs in new rooms, with `--profile push` or `startstop` (feedback starts and stops). Song audio is not in the repo.
+- `docs/learnings.md`: what we learned, as guidelines. Please read the first section.
 
 ## Rerun everything
 
@@ -93,6 +102,13 @@ Notch / audible experiment (about 8 minutes on 10 cores; needs `observation_mode
 
 ```
 ../.venv/bin/python run_audible_experiment.py --hsi-root ../Howling_Corrupted_SingleInstrument_HSI --rules observation_model_single.npz --out-dir ../results
+```
+
+Paired fit and sensitivity sweep (about 12 minutes on 10 cores), then songs (about a minute):
+
+```
+../.venv/bin/python run_sensitivity_experiment.py --hsi-root ../Howling_Corrupted_SingleInstrument_HSI
+../.venv/bin/python run_full_songs.py --songs <folder with */mp3/*.mp3> --profile startstop --out ../listening_start_stop
 ```
 
 ## Still open from your code

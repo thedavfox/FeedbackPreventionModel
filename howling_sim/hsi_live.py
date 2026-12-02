@@ -131,21 +131,15 @@ def _score(row, ends, actions, cum_before, base_gain_db, msg_db, thresholds_db) 
             "realised_margin_db": realised_margin_full[idx]}
 
 
-def simulate_closed_loop(row: dict, hsi_root: Path, original_file: str, policy,
-                         thresholds_db=DEFAULT_THRESHOLDS_DB) -> dict:
-    """Re-run one clip's loop with `policy` in the loop, deciding every
-    hsi_features.HOP_N samples (the POMDP decision clock). A cut at decision
-    sample e is written to g[e:], so it reaches the loudspeaker `delay`
-    samples later, like a real fader."""
-    s_idx, a_idx, c_idx, delay_samples, msg_db, base_gain_db = _clip_setup(row)
+def run_loop(v, F, base_gain_db, delay_samples: int, policy):
+    """Run the loop on any source v with `policy` deciding every
+    hsi_features.HOP_N samples (the POMDP decision clock); returns
+    (LoopOutput, record). A cut at decision sample e is written to g[e:], so
+    it reaches the loudspeaker `delay` samples later, like a real fader."""
     if feat.HOP_N > delay_samples:
         raise ValueError(f"decision hop {feat.HOP_N} > mixer delay {delay_samples} samples")
-    F, _ = hs.normalise_air_to_msg(load_raw_air(hsi_root, a_idx), delay_samples, FS, msg_db)
-    v = reconstruct_v(row, original_file, s_idx, a_idx, c_idx)
-    n = len(v)
     g = hs.db2lin(base_gain_db)
-    ends = feat.decision_ends(n)
-    is_decision = set(ends.tolist())
+    is_decision = set(feat.decision_ends(len(v)).tolist())
 
     policy.reset()
     extractor = feat.FeatureExtractor()
@@ -178,13 +172,28 @@ def simulate_closed_loop(row: dict, hsi_root: Path, original_file: str, policy,
 
     out = hs.simulate_loop(v, F, g, delay_samples, clip=1.0, on_block=on_block,
                            block=feat.HOP_N, filt=bank)
-    res = _score(row, ends, np.array(rec["actions"], int), np.array(rec["cum_before"]),
+    for k in ("actions", "cum_before", "obs", "belief_howling", "notch_depth"):
+        rec[k] = np.array(rec[k])
+    return out, rec
+
+
+def audible_score(y, v, rec) -> dict:
+    """Audible-howl metrics and reward for a run_loop result."""
+    return _audible_score(y, v, rec["actions"], rec["cum_before"], rec["notch_depth"],
+                          rec["notch_hz"], rec["configs"])
+
+
+def simulate_closed_loop(row: dict, hsi_root: Path, original_file: str, policy,
+                         thresholds_db=DEFAULT_THRESHOLDS_DB) -> dict:
+    """Re-run one HSI clip's loop with `policy` in it (run_loop) and score it."""
+    s_idx, a_idx, c_idx, delay_samples, msg_db, base_gain_db = _clip_setup(row)
+    F, _ = hs.normalise_air_to_msg(load_raw_air(hsi_root, a_idx), delay_samples, FS, msg_db)
+    v = reconstruct_v(row, original_file, s_idx, a_idx, c_idx)
+    out, rec = run_loop(v, F, base_gain_db, delay_samples, policy)
+    res = _score(row, feat.decision_ends(len(v)), rec["actions"], rec["cum_before"],
                  base_gain_db, msg_db, thresholds_db)
-    res.update(y=out.y, obs=np.array(rec["obs"]),
-               belief_howling=np.array(rec["belief_howling"]))
-    res.update(_audible_score(out.y, v, res["actions"], np.array(rec["cum_before"]),
-                              np.array(rec["notch_depth"]), rec["notch_hz"],
-                              rec["configs"]))
+    res.update(y=out.y, obs=rec["obs"], belief_howling=rec["belief_howling"])
+    res.update(audible_score(out.y, v, rec))
     return res
 
 

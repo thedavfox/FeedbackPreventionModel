@@ -226,3 +226,87 @@ def test_audible_policy_holds_and_uses_hold_transitions():
     assert acts[i + 1:i + 5] == [pomdp.KEEP] * 4          # held
     np.testing.assert_allclose(pol.belief.sum(), 1.0)
     assert pomdp.NOTCH in acts[i + 5:]                     # free again after the hold
+
+
+def _toy_audible_policy(act_bias):
+    class Flat:
+        def log_lik(self, obs):
+            return np.zeros(aud.N_AUD)
+    Q = np.array([[0.0, -5.0], [0.0, -5.0], [0.0, -5.0]])   # notching looks 5 worse everywhere
+    P = np.full((3, 3), 1 / 3)
+    return aud.AudibleQMDPPolicy(Q, P, P, Flat(), tau=1.0, act_bias=act_bias)
+
+
+def test_act_bias_makes_the_policy_more_sensitive():
+    obs = np.zeros(6)
+    assert _toy_audible_policy(0.0).decide(0.0, obs) == pomdp.KEEP
+    assert _toy_audible_policy(4.9).decide(0.0, obs) == pomdp.KEEP
+    assert _toy_audible_policy(5.1).decide(0.0, obs) == pomdp.NOTCH
+
+
+def test_random_explore_ignores_audio_and_respects_the_hold():
+    runs = []
+    for obs in (np.zeros(6), np.full(6, 1e6)):
+        pol = aud.RandomExplorePolicy(prob=0.2, seed=3, n_steps=700)
+        runs.append([pol.decide(i * pomdp.DT_S, obs) for i in range(700)])
+    assert runs[0] == runs[1]                     # notch times do not depend on the audio
+    t = np.flatnonzero(np.array(runs[0]) == pomdp.NOTCH)
+    assert len(t) > 2 and np.diff(t).min() >= aud.HOLD_STEPS
+
+
+def test_random_explore_start_times_cover_the_clip():
+    first = []
+    for seed in range(60):
+        pol = aud.RandomExplorePolicy(prob=1.0, seed=seed, n_steps=700)
+        first.append(next(i for i in range(700) if pol.decide(0, np.zeros(6)) == pomdp.NOTCH))
+    assert min(first) < 150 and max(first) > 550
+
+
+def test_run_loop_matches_simulate_closed_loop(hsi_clip):
+    """The generic loop runner (used for full songs) is the same simulation."""
+    row, root, src = hsi_clip
+    s, a, c, delay, msg_db, base = live._clip_setup(row)
+    F, _ = hs.normalise_air_to_msg(live.load_raw_air(root, a), delay, live.FS, msg_db)
+    v = live.reconstruct_v(row, src, s, a, c)
+    pol = pomdp.ThresholdRulePolicy({"papr": 15.0}, action=pomdp.NOTCH)
+    out, rec = live.run_loop(v, F, base, delay, pol)
+    r = live.simulate_closed_loop(row, root, src, pol)
+    np.testing.assert_array_equal(out.y, r["y"])
+    np.testing.assert_array_equal(rec["actions"], r["actions"])
+
+
+def test_paired_macro_q_compares_keep_and_notch_over_the_same_time():
+    # notching and keeping lead to the same place, notching only costs 2 more
+    P = np.array([[.9, .1, 0], [.3, .5, .2], [0, .1, .9]])
+    R = np.array([0.0, -5.0, -40.0])
+    Q = aud.paired_macro_q(P, R, P, R - 2.0)
+    np.testing.assert_allclose(Q[:, 0] - Q[:, 1], 2.0, atol=1e-6)
+    # notch clears an emerging howl: worth doing there, not in 'none'
+    P_notch = np.array([[.9, .1, 0], [.9, .1, 0], [.5, .4, .1]])
+    Q = aud.paired_macro_q(P, R, P_notch, R - 2.0)
+    assert Q[aud.EMERGING, 1] > Q[aud.EMERGING, 0]
+    assert Q[aud.NONE, 1] < Q[aud.NONE, 0]
+
+
+def test_paired_counts_use_the_same_clip_and_step():
+    n = 20
+    nat = np.zeros(n, int); nat[10:] = aud.LOUD          # noqa: E702
+    one = np.zeros(n, int)                               # notch stops the howl
+    acts = np.full(n, pomdp.KEEP); acts[5] = pomdp.NOTCH  # noqa: E702
+    c = aud.paired_macro_counts([{"states": one, "actions": acts}], [{"states": nat}], hold_steps=8)
+    assert c["keep"][aud.NONE, aud.LOUD] == 1 and c["notch"][aud.NONE, aud.NONE] == 1
+    assert c["keep"].sum() == c["notch"].sum() == 1
+
+
+# ------------------------------------------------------- start/stop songs
+def test_start_stop_profile_goes_over_the_limit_and_back():
+    import run_full_songs as songs
+    n, msg = 180 * FS, 10.0
+    g, eps = songs.start_stop_profile(n, msg, np.random.default_rng(1))
+    assert len(g) == n and len(eps) >= 3
+    assert g[0] == pytest.approx(msg - songs.START_BELOW_DB)
+    for on, off, over in eps:
+        assert 0.2 <= over <= 3.0
+        mid = int((on + off) / 2 * FS)
+        assert g[mid] == pytest.approx(msg + over)
+        assert g[int(off * FS) + 5 * FS] == pytest.approx(msg - songs.START_BELOW_DB)
