@@ -23,3 +23,1371 @@ beat7_s3,beat7,fader,1,4003.5,8.86,59.5,4003.9,0.393,ok,overshoot 0.97 dB; walk 
 beat8_s1,beat8,walk,2,3504.1,9.80,83.6,3503.9,0.158,ok,overshoot 0.39 dB; walk MSG 4.0->-2.2 dB; howl at onset 3096.9 Hz; room redrawn 2x (near-tied howl frequencies)
 beat8_s2,beat8,fader,1,357.6,8.90,42.1,355.5,0.000,ok,overshoot 0.66 dB
 beat8_s3,beat8,fader,2,2458.8,8.97,68.8,2457.0,0.160,ok,overshoot 0.17 dB; room redrawn 5x (near-tied howl frequencies)
+beat1_solo_t0_00,beat1,fader,1,1734.1,8.95,58.6,1734.4,0.085,ok,overshoot 0.33 dB; room redrawn 2x (near-tied howl frequencies)
+beat1_solo_t0_01,beat1,fader,1,3599.4,8.87,69.3,3597.7,0.413,ok,overshoot 0.86 dB
+beat1_solo_t0_02,beat1,fader,1,3163.4,8.93,57.4,3164.1,0.000,ok,overshoot 0.42 dB; walk left only 1.9 dB of headroom at the start (need 3); fell back to fader; room redrawn 5x (near-tied howl frequencies)
+beat1_solo_t0_03,beat1,fader,1,264.3,8.94,28.9,265.6,0.000,ok,overshoot 0.38 dB
+beat1_solo_t0_04,beat1,fader,1,3911.4,8.93,49.0,3910.2,0.000,ok,overshoot 0.46 dB
+beat1_solo_t0_05,beat1,fader,1,1789.4,8.89,62.7,1789.1,0.354,ok,overshoot 0.78 dB; walk left only 1.7 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat1_solo_t0_06,beat1,fader,1,344.3,8.91,47.5,343.8,0.318,ok,overshoot 0.58 dB
+beat1_solo_t0_07,beat1,fader,1,4481.8,8.90,77.5,4480.5,0.421,ok,overshoot 0.66 dB; room redrawn 2x (near-tied howl frequencies)
+beat1_solo_t0_10,beat1,fader,1,3336.7,8.95,38.7,3335.9,0.000,ok,overshoot 0.31 dB; walk left only 0.8 dB of headroom at the start (need 3); fell back to fader
+beat1_solo_t0_11,beat1,fader,1,4553.6,8.97,28.6,4554.7,0.000,ok,overshoot 0.17 dB; room redrawn 5x (near-tied howl frequencies)
+beat1_solo_t0_12,beat1,fader,1,1459.4,8.94,61.8,1457.0,0.279,ok,overshoot 0.37 dB; walk left only 2.2 dB of headroom at the start (need 3); fell back to fader
+beat1_solo_t0_13,beat1,walk,1,424.0,12.40,52.8,425.8,0.270,ok,overshoot 0.60 dB; walk MSG 3.9->-1.8 dB; howl at onset 3968.1 Hz; room redrawn 1x (near-tied howl frequencies)
+beat1_solo_t0_14,beat1,fader,1,5034.3,8.87,81.2,5035.2,0.366,ok,overshoot 0.92 dB; room redrawn 1x (near-tied howl frequencies)
+beat1_solo_t0_15,beat1,walk,1,2854.0,12.40,75.0,2855.5,0.201,ok,overshoot 0.56 dB; walk MSG 4.6->-1.9 dB; howl at onset 1126.3 Hz
+beat1_solo_t0_16,beat1,fader,1,2177.0,8.90,57.6,2175.8,0.337,ok,overshoot 0.64 dB
+beat1_solo_t0_17,beat1,fader,1,3866.1,8.94,64.2,3867.2,0.069,ok,overshoot 0.35 dB; walk left only 2.1 dB of headroom at the start (need 3); fell back to fader
+beat1_solo_t0_20,beat1,fader,1,1296.2,8.90,55.6,1296.9,0.371,ok,overshoot 0.69 dB
+beat1_solo_t0_21,beat1,fader,1,2242.9,8.91,60.4,2242.2,0.301,ok,overshoot 0.58 dB; room redrawn 1x (near-tied howl frequencies)
+beat1_solo_t0_22,beat1,walk,1,3770.8,10.80,75.3,3769.5,0.156,ok,overshoot 0.46 dB; walk MSG -1.8->-5.4 dB; howl at onset 3157.9 Hz
+beat1_solo_t0_23,beat1,fader,1,419.4,8.92,44.3,421.9,0.303,ok,overshoot 0.53 dB
+beat1_solo_t0_24,beat1,fader,1,5093.6,8.93,61.8,5093.8,0.000,ok,overshoot 0.45 dB; walk left only 0.8 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat1_solo_t0_25,beat1,fader,1,4217.0,8.89,71.7,4218.8,0.279,ok,overshoot 0.75 dB
+beat1_solo_t0_26,beat1,fader,1,885.4,8.91,53.3,886.7,0.239,ok,overshoot 0.61 dB
+beat1_solo_t0_27,beat1,walk,1,1662.8,12.40,63.9,1664.1,0.329,ok,overshoot 0.59 dB; walk MSG 2.1->-3.7 dB; howl at onset 4068.6 Hz
+beat1_solo_t1_00,beat1,fader,1,4086.7,8.93,52.0,4085.9,0.000,ok,overshoot 0.43 dB; room redrawn 2x (near-tied howl frequencies)
+beat1_solo_t1_01,beat1,walk,1,2463.6,12.40,74.7,2464.8,0.256,ok,overshoot 0.43 dB; walk MSG 2.3->-2.7 dB; howl at onset 6045.2 Hz
+beat1_solo_t1_02,beat1,fader,1,3424.3,8.85,74.0,3421.9,0.546,ok,overshoot 1.05 dB; walk left only 0.7 dB of headroom at the start (need 3); fell back to fader
+beat1_solo_t1_03,beat1,fader,1,116.9,8.93,26.2,3738.3,0.000,wrong_peak,overshoot 0.46 dB; room redrawn 1x (near-tied howl frequencies)
+beat1_solo_t1_04,beat1,walk,1,407.8,12.40,59.6,406.2,0.298,ok,overshoot 0.51 dB; walk MSG 2.6->-1.7 dB; howl at onset 1080.1 Hz
+beat1_solo_t1_05,beat1,fader,1,389.5,8.91,50.5,390.6,0.153,ok,overshoot 0.60 dB; walk left only 0.8 dB of headroom at the start (need 3); fell back to fader
+beat1_solo_t1_06,beat1,fader,1,211.2,8.84,42.9,214.8,0.393,ok,overshoot 1.10 dB
+beat1_solo_t1_07,beat1,fader,1,2106.2,8.94,64.6,2105.5,0.266,ok,overshoot 0.40 dB
+beat1_solo_t1_10,beat1,fader,1,2570.8,8.91,65.6,2570.3,0.326,ok,overshoot 0.56 dB; room redrawn 1x (near-tied howl frequencies)
+beat1_solo_t1_11,beat1,fader,1,1897.8,8.94,56.8,1898.4,0.027,ok,overshoot 0.39 dB; room redrawn 3x (near-tied howl frequencies)
+beat1_solo_t1_12,beat1,walk,1,1679.8,12.40,34.6,1679.7,0.000,ok,overshoot 0.38 dB; walk MSG -1.3->-5.2 dB; howl at onset 1662.1 Hz; room redrawn 2x (near-tied howl frequencies)
+beat1_solo_t1_13,beat1,fader,1,916.5,8.90,52.5,914.1,0.382,ok,overshoot 0.67 dB; room redrawn 4x (near-tied howl frequencies)
+beat1_solo_t1_14,beat1,fader,1,3668.3,8.90,66.3,3668.0,0.025,ok,overshoot 0.66 dB
+beat1_solo_t1_15,beat1,fader,1,247.8,8.91,39.0,250.0,0.256,ok,overshoot 0.61 dB; room redrawn 2x (near-tied howl frequencies)
+beat1_solo_t1_16,beat1,walk,1,1292.7,12.40,72.3,1293.0,0.288,ok,overshoot 0.75 dB; walk MSG 1.9->-2.6 dB; howl at onset 3773.4 Hz
+beat1_solo_t1_17,beat1,fader,1,158.4,8.84,40.3,160.2,0.386,ok,overshoot 1.12 dB
+beat1_solo_t1_20,beat1,fader,1,1083.9,8.88,62.0,1082.0,0.379,ok,overshoot 0.82 dB; room redrawn 1x (near-tied howl frequencies)
+beat1_solo_t1_21,beat1,fader,1,1743.9,8.90,68.2,1742.2,0.239,ok,overshoot 0.68 dB
+beat1_solo_t1_22,beat1,fader,1,1935.7,8.94,67.1,1933.6,0.278,ok,overshoot 0.40 dB
+beat1_solo_t1_23,beat1,fader,1,198.8,8.91,45.0,199.2,0.123,ok,overshoot 0.62 dB; walk left only 2.8 dB of headroom at the start (need 3); fell back to fader
+beat1_solo_t1_24,beat1,walk,1,5886.5,12.00,87.5,5886.7,0.106,ok,overshoot 0.32 dB; walk MSG 9.6->2.6 dB; howl at onset 936.0 Hz
+beat1_solo_t1_25,beat1,walk,1,1935.6,12.40,74.8,1933.6,0.310,ok,overshoot 0.80 dB; walk MSG 4.2->-0.7 dB; howl at onset 1750.0 Hz; room redrawn 1x (near-tied howl frequencies)
+beat1_solo_t1_26,beat1,fader,1,3492.8,8.82,76.3,3492.2,0.443,ok,overshoot 1.33 dB
+beat1_solo_t1_27,beat1,fader,1,5893.7,8.95,41.7,5894.5,0.000,ok,overshoot 0.35 dB
+beat1_solo_t2_00,beat1,walk,1,1820.7,12.40,78.0,1820.3,0.302,ok,overshoot 0.74 dB; walk MSG 1.2->-3.5 dB; howl at onset 1840.9 Hz
+beat1_solo_t2_01,beat1,walk,1,4524.1,14.00,90.1,4523.4,0.262,ok,overshoot 0.62 dB; walk MSG 5.4->-0.8 dB; howl at onset 4524.1 Hz; room redrawn 1x (near-tied howl frequencies)
+beat1_solo_t2_02,beat1,walk,1,3710.6,12.40,85.8,3710.9,0.242,ok,overshoot 0.72 dB; walk MSG -0.6->-4.8 dB; howl at onset 5491.8 Hz
+beat1_solo_t2_03,beat1,fader,1,1056.8,8.93,49.5,1058.6,0.000,ok,overshoot 0.48 dB; room redrawn 2x (near-tied howl frequencies)
+beat1_solo_t2_04,beat1,walk,1,5508.6,10.80,88.9,5507.8,0.162,ok,overshoot 0.85 dB; walk MSG 0.2->-4.2 dB; howl at onset 5506.5 Hz
+beat1_solo_t2_05,beat1,fader,1,492.7,8.91,31.8,5421.9,0.323,wrong_peak,overshoot 0.61 dB; walk left only 2.4 dB of headroom at the start (need 3); fell back to fader
+beat1_solo_t2_06,beat1,fader,1,4506.1,8.92,75.6,4507.8,0.307,ok,overshoot 0.52 dB
+beat1_solo_t2_07,beat1,fader,1,352.6,8.95,31.4,351.6,0.000,ok,overshoot 0.33 dB
+beat1_solo_t2_10,beat1,fader,1,1112.9,8.95,44.9,5562.5,0.255,wrong_peak,overshoot 0.32 dB; walk left only 1.1 dB of headroom at the start (need 3); fell back to fader
+beat1_solo_t2_11,beat1,fader,1,4037.5,8.92,81.3,4039.1,0.309,ok,overshoot 0.56 dB; room redrawn 3x (near-tied howl frequencies)
+beat1_solo_t2_12,beat1,fader,1,2302.5,8.97,17.2,2300.8,0.000,ok,overshoot 0.16 dB; room redrawn 5x (near-tied howl frequencies)
+beat1_solo_t2_13,beat1,fader,1,823.0,8.88,48.6,4113.3,0.360,wrong_peak,overshoot 0.78 dB; room redrawn 3x (near-tied howl frequencies)
+beat1_solo_t2_14,beat1,fader,1,3512.9,8.93,75.4,3511.7,0.274,ok,overshoot 0.45 dB
+beat1_solo_t2_15,beat1,fader,1,1896.1,8.90,67.7,1894.5,0.373,ok,overshoot 0.70 dB; room redrawn 5x (near-tied howl frequencies)
+beat1_solo_t2_16,beat1,fader,1,1991.9,8.95,67.6,1992.2,0.193,ok,overshoot 0.33 dB; walk left only 3.0 dB of headroom at the start (need 3); fell back to fader
+beat1_solo_t2_17,beat1,fader,1,2789.8,8.89,68.7,2789.1,0.351,ok,overshoot 0.72 dB; walk left only 0.1 dB of headroom at the start (need 3); fell back to fader
+beat1_solo_t2_20,beat1,fader,1,4482.1,8.95,42.6,4480.5,0.000,ok,overshoot 0.31 dB; walk left only 2.6 dB of headroom at the start (need 3); fell back to fader
+beat1_solo_t2_21,beat1,fader,1,314.8,8.93,29.3,316.4,0.000,ok,overshoot 0.48 dB; room redrawn 1x (near-tied howl frequencies)
+beat1_solo_t2_22,beat1,fader,1,2475.6,8.95,56.9,2476.6,0.094,ok,overshoot 0.34 dB
+beat1_solo_t2_23,beat1,fader,1,3270.8,8.93,61.7,3273.4,0.010,ok,overshoot 0.46 dB; walk left only 1.1 dB of headroom at the start (need 3); fell back to fader; room redrawn 2x (near-tied howl frequencies)
+beat1_solo_t2_24,beat1,fader,1,5348.2,8.93,82.9,5347.7,0.324,ok,overshoot 0.45 dB; room redrawn 1x (near-tied howl frequencies)
+beat1_solo_t2_25,beat1,fader,1,1490.4,8.93,57.0,4472.7,0.304,wrong_peak,overshoot 0.43 dB
+beat1_solo_t2_26,beat1,fader,1,114.5,8.90,53.2,113.3,0.344,ok,overshoot 0.70 dB; walk left only 1.2 dB of headroom at the start (need 3); fell back to fader; room redrawn 4x (near-tied howl frequencies)
+beat1_solo_t2_27,beat1,fader,1,4240.2,8.92,72.8,4238.3,0.073,ok,overshoot 0.54 dB
+beat1_solo_t3_00,beat1,fader,1,2257.9,8.93,57.9,2257.8,0.013,ok,overshoot 0.47 dB; walk left only 2.3 dB of headroom at the start (need 3); fell back to fader
+beat1_solo_t3_01,beat1,walk,1,1109.6,12.20,66.6,3328.1,0.503,wrong_peak,overshoot 0.63 dB; walk MSG 7.6->-0.6 dB; howl at onset 3891.6 Hz; room redrawn 2x (near-tied howl frequencies)
+beat1_solo_t3_02,beat1,fader,1,250.2,8.91,43.3,253.9,0.228,ok,overshoot 0.58 dB
+beat1_solo_t3_03,beat1,fader,1,2456.1,8.93,64.3,2457.0,0.080,ok,overshoot 0.46 dB; walk left only 1.4 dB of headroom at the start (need 3); fell back to fader
+beat1_solo_t3_04,beat1,fader,1,328.5,8.91,43.2,324.2,0.333,ok,overshoot 0.61 dB
+beat1_solo_t3_05,beat1,fader,1,4328.9,8.94,55.2,4328.1,0.000,ok,overshoot 0.40 dB; room redrawn 1x (near-tied howl frequencies)
+beat1_solo_t3_06,beat1,fader,1,274.5,8.83,42.3,273.4,0.464,ok,overshoot 1.27 dB
+beat1_solo_t3_07,beat1,fader,1,2031.7,8.91,69.2,2031.2,0.357,ok,overshoot 0.58 dB; room redrawn 1x (near-tied howl frequencies)
+beat1_solo_t3_10,beat1,fader,1,1819.6,8.92,69.5,1820.3,0.142,ok,overshoot 0.53 dB; walk left only 1.7 dB of headroom at the start (need 3); fell back to fader
+beat1_solo_t3_11,beat1,fader,1,1336.0,8.90,69.1,1335.9,0.337,ok,overshoot 0.66 dB; walk left only 2.0 dB of headroom at the start (need 3); fell back to fader
+beat1_solo_t3_12,beat1,fader,1,217.4,8.81,53.2,214.8,0.485,ok,overshoot 1.42 dB; room redrawn 2x (near-tied howl frequencies)
+beat1_solo_t3_13,beat1,fader,1,232.8,8.84,49.6,234.4,0.385,ok,overshoot 1.11 dB; walk left only 1.1 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat1_solo_t3_14,beat1,fader,1,982.5,8.82,47.4,4914.1,0.432,wrong_peak,overshoot 1.32 dB; walk left only -1.4 dB of headroom at the start (need 3); fell back to fader
+beat1_solo_t3_15,beat1,fader,1,4173.9,8.91,76.8,4171.9,0.154,ok,overshoot 0.62 dB; walk left only -0.1 dB of headroom at the start (need 3); fell back to fader
+beat1_solo_t3_16,beat1,walk,1,1604.8,12.40,81.4,1605.5,0.329,ok,overshoot 0.82 dB; walk MSG 4.5->-0.6 dB; howl at onset 2803.2 Hz; room redrawn 1x (near-tied howl frequencies)
+beat1_solo_t3_17,beat1,fader,1,601.6,8.89,60.0,601.6,0.278,ok,overshoot 0.73 dB; room redrawn 1x (near-tied howl frequencies)
+beat1_solo_t3_20,beat1,fader,1,2657.3,8.94,76.4,2656.2,0.154,ok,overshoot 0.37 dB; walk left only 1.7 dB of headroom at the start (need 3); fell back to fader
+beat1_solo_t3_21,beat1,fader,1,4708.8,8.95,72.5,4707.0,0.025,ok,overshoot 0.30 dB
+beat1_solo_t3_22,beat1,fader,1,3845.2,8.91,81.7,3847.7,0.360,ok,overshoot 0.63 dB; room redrawn 1x (near-tied howl frequencies)
+beat1_solo_t3_23,beat1,walk,1,3236.3,14.00,75.9,3238.3,0.081,ok,overshoot 0.68 dB; walk MSG 1.6->-2.6 dB; howl at onset 3236.3 Hz
+beat1_solo_t3_24,beat1,fader,1,4554.7,8.95,77.9,4554.7,0.095,ok,overshoot 0.30 dB
+beat1_solo_t3_25,beat1,walk,1,2314.8,14.00,77.0,2316.4,0.238,ok,overshoot 0.31 dB; walk MSG 6.7->-0.9 dB; howl at onset 2314.8 Hz; room redrawn 2x (near-tied howl frequencies)
+beat1_solo_t3_26,beat1,fader,1,1483.7,8.89,55.8,1488.3,0.352,ok,overshoot 0.74 dB; room redrawn 1x (near-tied howl frequencies)
+beat1_solo_t3_27,beat1,fader,1,1465.1,8.91,61.1,1464.8,0.335,ok,overshoot 0.60 dB
+beat1_solo_t4_00,beat1,fader,1,3174.7,8.88,81.1,3175.8,0.390,ok,overshoot 0.85 dB; walk left only 1.5 dB of headroom at the start (need 3); fell back to fader
+beat1_solo_t4_01,beat1,walk,1,951.3,12.40,56.8,953.1,0.039,ok,overshoot 0.50 dB; walk MSG -0.8->-5.0 dB; howl at onset 4312.2 Hz
+beat1_solo_t4_02,beat1,fader,1,118.6,8.82,46.6,117.2,0.430,ok,overshoot 1.29 dB; room redrawn 1x (near-tied howl frequencies)
+beat1_solo_t4_03,beat1,fader,1,419.5,8.84,51.9,421.9,0.402,ok,overshoot 1.16 dB
+beat1_solo_t4_04,beat1,fader,1,1110.0,8.94,37.9,1109.4,0.000,ok,overshoot 0.40 dB; room redrawn 1x (near-tied howl frequencies)
+beat1_solo_t4_05,beat1,walk,1,3907.3,12.40,89.3,3906.2,0.306,ok,overshoot 1.23 dB; walk MSG -0.1->-5.0 dB; howl at onset 2359.6 Hz; room redrawn 4x (near-tied howl frequencies)
+beat1_solo_t4_06,beat1,fader,1,100.8,8.85,48.2,101.6,0.426,ok,overshoot 1.08 dB; walk left only 2.4 dB of headroom at the start (need 3); fell back to fader
+beat1_solo_t4_07,beat1,fader,1,1748.7,8.94,46.4,1750.0,0.000,ok,overshoot 0.37 dB; room redrawn 4x (near-tied howl frequencies)
+beat1_solo_t4_10,beat1,fader,1,108.1,8.95,22.8,105.5,0.000,ok,overshoot 0.32 dB
+beat1_solo_t4_11,beat1,fader,1,812.0,8.89,59.1,808.6,0.428,ok,overshoot 0.72 dB; walk left only 0.8 dB of headroom at the start (need 3); fell back to fader
+beat1_solo_t4_12,beat1,walk,1,4619.7,12.20,84.5,4617.2,0.117,ok,overshoot 0.59 dB; walk MSG 3.2->-2.2 dB; howl at onset 4167.3 Hz
+beat1_solo_t4_13,beat1,fader,1,5905.0,8.84,91.0,5906.2,0.426,ok,overshoot 1.11 dB; room redrawn 3x (near-tied howl frequencies)
+beat1_solo_t4_14,beat1,fader,1,120.0,8.94,49.3,121.1,0.213,ok,overshoot 0.40 dB; room redrawn 1x (near-tied howl frequencies)
+beat1_solo_t4_15,beat1,fader,1,1925.8,8.94,53.5,1925.8,0.000,ok,overshoot 0.38 dB; walk left only 1.4 dB of headroom at the start (need 3); fell back to fader
+beat1_solo_t4_16,beat1,fader,1,191.8,8.89,38.3,195.3,0.000,ok,overshoot 0.73 dB; room redrawn 2x (near-tied howl frequencies)
+beat1_solo_t4_17,beat1,fader,1,84.6,8.95,26.7,85.9,0.000,ok,overshoot 0.32 dB
+beat1_solo_t4_20,beat1,fader,1,5307.8,8.88,79.8,5308.6,0.208,ok,overshoot 0.80 dB; room redrawn 2x (near-tied howl frequencies)
+beat1_solo_t4_21,beat1,fader,1,1987.8,8.93,62.7,1988.3,0.036,ok,overshoot 0.42 dB
+beat1_solo_t4_22,beat1,fader,1,1831.7,8.91,65.2,1832.0,0.225,ok,overshoot 0.61 dB; walk left only 0.4 dB of headroom at the start (need 3); fell back to fader; room redrawn 2x (near-tied howl frequencies)
+beat1_solo_t4_23,beat1,fader,1,2013.5,8.93,31.3,2015.6,0.000,ok,overshoot 0.43 dB; walk left only 1.6 dB of headroom at the start (need 3); fell back to fader; room redrawn 2x (near-tied howl frequencies)
+beat1_solo_t4_24,beat1,fader,1,2605.0,8.82,76.7,2605.5,0.454,ok,overshoot 1.35 dB; room redrawn 3x (near-tied howl frequencies)
+beat1_solo_t4_25,beat1,fader,1,295.9,8.87,56.4,296.9,0.400,ok,overshoot 0.93 dB
+beat1_solo_t4_26,beat1,fader,1,2823.0,8.82,71.1,2824.2,0.453,ok,overshoot 1.34 dB; room redrawn 1x (near-tied howl frequencies)
+beat1_solo_t4_27,beat1,fader,1,1889.7,8.84,62.9,5671.9,0.409,wrong_peak,overshoot 1.18 dB; room redrawn 2x (near-tied howl frequencies)
+beat1_solo_t5_00,beat1,fader,1,1165.8,8.90,58.2,1164.1,0.348,ok,overshoot 0.67 dB
+beat1_solo_t5_01,beat1,fader,1,3026.3,8.95,66.0,3027.3,0.117,ok,overshoot 0.33 dB; walk left only 0.7 dB of headroom at the start (need 3); fell back to fader; room redrawn 2x (near-tied howl frequencies)
+beat1_solo_t5_02,beat1,fader,1,2841.7,8.93,50.6,2843.8,0.000,ok,overshoot 0.45 dB
+beat1_solo_t5_03,beat1,fader,1,2948.5,8.93,72.4,2949.2,0.250,ok,overshoot 0.45 dB; room redrawn 2x (near-tied howl frequencies)
+beat1_solo_t5_04,beat1,fader,1,297.8,8.92,40.3,296.9,0.012,ok,overshoot 0.53 dB; walk left only -2.4 dB of headroom at the start (need 3); fell back to fader
+beat1_solo_t5_05,beat1,walk,1,2680.4,12.20,75.1,2679.7,0.095,ok,overshoot 0.40 dB; walk MSG -0.2->-4.1 dB; howl at onset 5813.2 Hz
+beat1_solo_t5_06,beat1,walk,1,5795.6,12.00,76.5,5796.9,0.105,ok,overshoot 0.35 dB; walk MSG 9.6->1.3 dB; howl at onset 855.3 Hz; room redrawn 1x (near-tied howl frequencies)
+beat1_solo_t5_07,beat1,fader,1,104.1,8.91,35.6,105.5,0.309,ok,overshoot 0.56 dB; room redrawn 1x (near-tied howl frequencies)
+beat1_solo_t5_10,beat1,fader,1,197.7,8.94,11.8,195.3,0.000,ok,overshoot 0.38 dB; room redrawn 2x (near-tied howl frequencies)
+beat1_solo_t5_11,beat1,fader,1,1176.0,8.93,64.4,1175.8,0.284,ok,overshoot 0.43 dB; room redrawn 2x (near-tied howl frequencies)
+beat1_solo_t5_12,beat1,fader,1,183.1,8.95,20.3,183.6,0.000,ok,overshoot 0.33 dB; walk left only 1.0 dB of headroom at the start (need 3); fell back to fader; room redrawn 2x (near-tied howl frequencies)
+beat1_solo_t5_13,beat1,fader,1,783.0,8.92,54.1,785.2,0.090,ok,overshoot 0.55 dB
+beat1_solo_t5_14,beat1,walk,1,4972.3,12.20,78.7,4972.7,0.312,ok,overshoot 0.87 dB; walk MSG 2.3->-2.9 dB; howl at onset 3366.0 Hz
+beat1_solo_t5_15,beat1,fader,1,4218.8,8.86,73.3,4218.8,0.148,ok,overshoot 0.98 dB; room redrawn 3x (near-tied howl frequencies)
+beat1_solo_t5_16,beat1,fader,1,5596.9,8.92,48.5,5597.7,0.000,ok,overshoot 0.51 dB; room redrawn 4x (near-tied howl frequencies)
+beat1_solo_t5_17,beat1,fader,1,4563.1,8.85,73.1,4562.5,0.378,ok,overshoot 1.08 dB; room redrawn 1x (near-tied howl frequencies)
+beat1_solo_t5_20,beat1,walk,1,4499.1,12.40,78.8,4500.0,0.199,ok,overshoot 0.58 dB; walk MSG 3.5->-0.7 dB; howl at onset 5952.8 Hz
+beat1_solo_t5_21,beat1,walk,1,4484.9,14.00,81.1,4484.4,0.247,ok,overshoot 0.62 dB; walk MSG 2.0->-3.3 dB; howl at onset 4484.9 Hz; room redrawn 2x (near-tied howl frequencies)
+beat1_solo_t5_22,beat1,walk,1,4483.8,12.40,82.8,4484.4,0.388,ok,overshoot 1.23 dB; walk MSG 3.9->-3.0 dB; howl at onset 2518.1 Hz; room redrawn 3x (near-tied howl frequencies)
+beat1_solo_t5_23,beat1,fader,1,4100.4,8.82,72.5,4101.6,0.438,ok,overshoot 1.30 dB; room redrawn 1x (near-tied howl frequencies)
+beat1_solo_t5_24,beat1,fader,1,2204.6,8.92,63.5,2203.1,0.277,ok,overshoot 0.56 dB; walk left only 1.4 dB of headroom at the start (need 3); fell back to fader
+beat1_solo_t5_25,beat1,fader,1,5801.3,8.94,70.9,5800.8,0.223,ok,overshoot 0.37 dB; room redrawn 4x (near-tied howl frequencies)
+beat1_solo_t5_26,beat1,fader,1,707.2,8.95,60.9,707.0,0.210,ok,overshoot 0.33 dB; walk left only 0.7 dB of headroom at the start (need 3); fell back to fader
+beat1_solo_t5_27,beat1,fader,1,105.9,8.91,28.4,105.5,0.000,ok,overshoot 0.57 dB; walk left only -1.9 dB of headroom at the start (need 3); fell back to fader; room redrawn 2x (near-tied howl frequencies)
+beat1_pair_00,beat1,fader,2,1899.1,8.91,56.7,1898.4,0.288,ok,overshoot 0.59 dB
+beat1_pair_01,beat1,walk,2,2581.0,13.80,70.3,2582.0,0.228,ok,overshoot 0.86 dB; walk MSG -5.0->-8.9 dB; howl at onset 2581.1 Hz; room redrawn 1x (near-tied howl frequencies)
+beat1_pair_02,beat1,fader,2,3601.6,8.89,71.5,3601.6,0.241,ok,overshoot 0.78 dB
+beat1_pair_03,beat1,fader,2,2646.1,8.91,51.2,2648.4,0.000,ok,overshoot 0.57 dB
+beat1_pair_04,beat1,fader,2,127.6,8.94,35.3,128.9,0.129,ok,overshoot 0.36 dB; walk left only 1.0 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat1_pair_05,beat1,fader,2,228.6,8.93,42.6,226.6,0.263,ok,overshoot 0.44 dB; walk left only 1.1 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat1_pair_06,beat1,fader,2,125.1,8.90,35.1,125.0,0.000,ok,overshoot 0.63 dB; walk left only -1.4 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat1_pair_07,beat1,fader,2,281.2,8.95,39.9,281.2,0.170,ok,overshoot 0.31 dB; walk left only 2.1 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat1_pair_10,beat1,fader,2,101.9,8.85,32.0,101.6,0.411,ok,overshoot 1.07 dB; walk left only -1.7 dB of headroom at the start (need 3); fell back to fader
+beat1_pair_11,beat1,fader,2,113.7,8.94,29.6,113.3,0.018,ok,overshoot 0.36 dB
+beat1_pair_12,beat1,fader,2,2025.2,8.89,53.5,2023.4,0.217,ok,overshoot 0.76 dB; walk left only 0.2 dB of headroom at the start (need 3); fell back to fader; room redrawn 2x (near-tied howl frequencies)
+beat1_pair_13,beat1,fader,2,883.4,8.93,51.5,882.8,0.000,ok,overshoot 0.43 dB; walk left only 0.7 dB of headroom at the start (need 3); fell back to fader
+beat1_pair_14,beat1,walk,2,1899.6,10.80,67.4,1902.3,0.397,ok,overshoot 1.02 dB; walk MSG 4.8->-0.1 dB; howl at onset 2024.6 Hz
+beat1_pair_15,beat1,fader,2,3765.3,8.91,76.0,3765.6,0.335,ok,overshoot 0.58 dB
+beat1_pair_16,beat1,fader,2,736.5,8.92,36.2,734.4,0.234,ok,overshoot 0.53 dB; room redrawn 2x (near-tied howl frequencies)
+beat1_pair_17,beat1,fader,2,4813.1,8.90,63.2,4812.5,0.000,ok,overshoot 0.66 dB
+beat1_pair_20,beat1,fader,2,4550.8,8.89,74.9,4550.8,0.354,ok,overshoot 0.76 dB
+beat1_pair_21,beat1,fader,2,3229.0,8.95,66.3,3230.5,0.149,ok,overshoot 0.33 dB; room redrawn 2x (near-tied howl frequencies)
+beat1_pair_22,beat1,walk,2,2702.2,10.80,64.3,2703.1,0.007,ok,overshoot 0.53 dB; walk MSG 1.8->-2.2 dB; howl at onset 5067.1 Hz
+beat1_pair_23,beat1,fader,2,116.0,8.93,19.8,117.2,0.000,ok,overshoot 0.49 dB
+beat1_pair_24,beat1,fader,2,90.1,8.91,31.5,89.8,0.000,ok,overshoot 0.62 dB; walk left only 1.1 dB of headroom at the start (need 3); fell back to fader
+beat1_pair_25,beat1,fader,2,3143.5,8.92,53.2,3144.5,0.000,ok,overshoot 0.51 dB
+beat1_pair_26,beat1,walk,2,978.1,10.60,49.7,976.6,0.112,ok,overshoot 0.42 dB; walk MSG -2.1->-6.1 dB; howl at onset 410.8 Hz; room redrawn 1x (near-tied howl frequencies)
+beat1_pair_27,beat1,fader,2,1849.0,8.92,48.1,1847.7,0.001,ok,overshoot 0.54 dB; room redrawn 1x (near-tied howl frequencies)
+beat2_solo_t0_00,beat2,fader,1,2004.5,8.87,54.1,2003.9,0.372,ok,overshoot 0.88 dB
+beat2_solo_t0_01,beat2,fader,1,95.5,8.94,26.0,97.7,0.000,ok,overshoot 0.36 dB; walk left only 1.5 dB of headroom at the start (need 3); fell back to fader
+beat2_solo_t0_02,beat2,fader,1,226.5,8.94,39.2,226.6,0.042,ok,overshoot 0.40 dB
+beat2_solo_t0_03,beat2,fader,1,268.7,8.92,48.5,269.5,0.219,ok,overshoot 0.55 dB; walk left only -2.7 dB of headroom at the start (need 3); fell back to fader
+beat2_solo_t0_04,beat2,walk,1,4819.7,12.40,82.7,4820.3,0.262,ok,overshoot 0.70 dB; walk MSG -1.8->-5.9 dB; howl at onset 2562.2 Hz
+beat2_solo_t0_05,beat2,fader,1,2117.3,8.92,54.0,2117.2,0.307,ok,overshoot 0.54 dB
+beat2_solo_t0_06,beat2,fader,1,82.6,8.89,38.9,82.0,0.002,ok,overshoot 0.73 dB
+beat2_solo_t0_07,beat2,fader,1,2017.9,8.93,38.7,2019.5,0.000,ok,overshoot 0.47 dB; walk left only -1.2 dB of headroom at the start (need 3); fell back to fader
+beat2_solo_t0_10,beat2,fader,1,140.7,8.90,52.8,140.6,0.152,ok,overshoot 0.68 dB
+beat2_solo_t0_11,beat2,fader,1,3323.5,8.87,59.3,3324.2,0.400,ok,overshoot 0.91 dB
+beat2_solo_t0_12,beat2,fader,1,668.4,8.86,40.0,668.0,0.382,ok,overshoot 0.96 dB
+beat2_solo_t0_13,beat2,fader,1,5709.6,8.94,68.7,5710.9,0.175,ok,overshoot 0.37 dB; room redrawn 1x (near-tied howl frequencies)
+beat2_solo_t0_14,beat2,fader,1,3123.5,8.91,48.2,3125.0,0.000,ok,overshoot 0.57 dB; room redrawn 1x (near-tied howl frequencies)
+beat2_solo_t0_15,beat2,fader,1,98.0,8.84,47.8,97.7,0.167,ok,overshoot 1.16 dB
+beat2_solo_t0_16,beat2,walk,1,5535.4,12.40,79.6,5535.2,0.241,ok,overshoot 0.72 dB; walk MSG 4.5->-2.1 dB; howl at onset 4349.5 Hz; room redrawn 1x (near-tied howl frequencies)
+beat2_solo_t0_17,beat2,fader,1,1950.7,8.89,55.5,1949.2,0.387,ok,overshoot 0.76 dB
+beat2_solo_t0_20,beat2,fader,1,1526.6,8.93,59.5,1527.3,0.183,ok,overshoot 0.44 dB
+beat2_solo_t0_21,beat2,walk,1,6348.8,12.40,83.1,6351.6,0.215,ok,overshoot 0.56 dB; walk MSG 7.2->0.8 dB; howl at onset 1534.7 Hz; room redrawn 2x (near-tied howl frequencies)
+beat2_solo_t0_22,beat2,fader,1,123.0,8.87,43.8,125.0,0.424,ok,overshoot 0.92 dB; walk left only 1.1 dB of headroom at the start (need 3); fell back to fader; room redrawn 2x (near-tied howl frequencies)
+beat2_solo_t0_23,beat2,fader,1,1278.6,8.92,51.5,1277.3,0.323,ok,overshoot 0.52 dB; room redrawn 1x (near-tied howl frequencies)
+beat2_solo_t0_24,beat2,fader,1,101.2,8.92,29.0,101.6,0.000,ok,overshoot 0.56 dB; room redrawn 1x (near-tied howl frequencies)
+beat2_solo_t0_25,beat2,fader,1,5402.4,8.86,75.0,5402.3,0.429,ok,overshoot 0.97 dB
+beat2_solo_t0_26,beat2,fader,1,1812.5,8.95,55.5,1812.5,0.243,ok,overshoot 0.33 dB; walk left only -0.8 dB of headroom at the start (need 3); fell back to fader
+beat2_solo_t0_27,beat2,walk,1,376.4,14.00,31.2,5949.2,0.000,wrong_peak,overshoot 0.42 dB; walk MSG -3.0->-6.6 dB; howl at onset 376.4 Hz; room redrawn 1x (near-tied howl frequencies)
+beat2_solo_t1_00,beat2,fader,1,3269.2,8.94,37.6,3269.5,0.000,ok,overshoot 0.39 dB; walk left only -0.4 dB of headroom at the start (need 3); fell back to fader
+beat2_solo_t1_01,beat2,fader,1,4254.0,8.83,72.1,4253.9,0.412,ok,overshoot 1.23 dB; room redrawn 1x (near-tied howl frequencies)
+beat2_solo_t1_02,beat2,fader,1,91.6,8.87,36.9,93.8,0.348,ok,overshoot 0.93 dB
+beat2_solo_t1_03,beat2,fader,1,1458.5,8.86,63.1,1457.0,0.380,ok,overshoot 1.00 dB
+beat2_solo_t1_04,beat2,walk,1,2997.5,12.40,62.6,2996.1,0.001,ok,overshoot 0.46 dB; walk MSG -0.0->-3.5 dB; howl at onset 757.8 Hz
+beat2_solo_t1_05,beat2,walk,1,1102.7,14.00,53.4,1101.6,0.148,ok,overshoot 0.53 dB; walk MSG 0.1->-3.9 dB; howl at onset 1102.7 Hz; room redrawn 1x (near-tied howl frequencies)
+beat2_solo_t1_06,beat2,fader,1,335.4,8.91,41.5,335.9,0.328,ok,overshoot 0.56 dB; room redrawn 2x (near-tied howl frequencies)
+beat2_solo_t1_07,beat2,fader,1,946.5,8.89,48.6,945.3,0.295,ok,overshoot 0.71 dB
+beat2_solo_t1_10,beat2,fader,1,460.2,8.92,41.4,460.9,0.297,ok,overshoot 0.51 dB; room redrawn 4x (near-tied howl frequencies)
+beat2_solo_t1_11,beat2,fader,1,1282.7,8.91,60.4,1281.2,0.325,ok,overshoot 0.61 dB; room redrawn 2x (near-tied howl frequencies)
+beat2_solo_t1_12,beat2,fader,1,5735.2,8.95,54.5,5734.4,0.000,ok,overshoot 0.31 dB; room redrawn 2x (near-tied howl frequencies)
+beat2_solo_t1_13,beat2,walk,1,2574.2,14.00,73.7,2574.2,0.132,ok,overshoot 0.30 dB; walk MSG 6.6->0.0 dB; howl at onset 2574.2 Hz; room redrawn 3x (near-tied howl frequencies)
+beat2_solo_t1_14,beat2,walk,1,2461.3,14.00,55.7,2460.9,0.000,ok,overshoot 0.61 dB; walk MSG 1.7->-3.7 dB; howl at onset 2461.3 Hz
+beat2_solo_t1_15,beat2,fader,1,1313.9,8.84,57.5,1312.5,0.426,ok,overshoot 1.11 dB; room redrawn 1x (near-tied howl frequencies)
+beat2_solo_t1_16,beat2,fader,1,742.1,8.91,39.8,2226.6,0.337,wrong_peak,overshoot 0.56 dB; walk left only 0.5 dB of headroom at the start (need 3); fell back to fader
+beat2_solo_t1_17,beat2,fader,1,3497.7,8.91,67.7,3496.1,0.362,ok,overshoot 0.60 dB; room redrawn 1x (near-tied howl frequencies)
+beat2_solo_t1_20,beat2,walk,1,2326.5,12.20,71.3,2324.2,0.218,ok,overshoot 0.41 dB; walk MSG 1.6->-3.2 dB; howl at onset 674.2 Hz
+beat2_solo_t1_21,beat2,walk,1,5757.8,12.40,81.4,5757.8,0.366,ok,overshoot 1.10 dB; walk MSG 3.4->-0.9 dB; howl at onset 7012.4 Hz
+beat2_solo_t1_22,beat2,fader,1,3688.9,8.91,64.4,3687.5,0.256,ok,overshoot 0.60 dB; room redrawn 1x (near-tied howl frequencies)
+beat2_solo_t1_23,beat2,fader,1,96.7,8.94,32.2,97.7,0.000,ok,overshoot 0.42 dB; walk left only 1.3 dB of headroom at the start (need 3); fell back to fader; room redrawn 4x (near-tied howl frequencies)
+beat2_solo_t1_24,beat2,fader,1,6440.9,8.93,72.0,6441.4,0.286,ok,overshoot 0.45 dB; walk left only 1.8 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat2_solo_t1_25,beat2,fader,1,3817.6,8.95,10.4,117.2,0.000,wrong_peak,overshoot 0.32 dB
+beat2_solo_t1_26,beat2,fader,1,1690.9,8.86,64.4,1691.4,0.408,ok,overshoot 0.94 dB
+beat2_solo_t1_27,beat2,walk,1,6103.1,12.40,79.3,6101.6,0.127,ok,overshoot 0.65 dB; walk MSG 0.5->-5.1 dB; howl at onset 3871.9 Hz; room redrawn 2x (near-tied howl frequencies)
+beat2_solo_t2_00,beat2,fader,1,1456.9,8.93,54.1,1457.0,0.001,ok,overshoot 0.45 dB; room redrawn 3x (near-tied howl frequencies)
+beat2_solo_t2_01,beat2,fader,1,173.8,8.92,38.0,171.9,0.000,ok,overshoot 0.51 dB; walk left only 0.9 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat2_solo_t2_02,beat2,fader,1,156.6,8.90,52.4,156.2,0.343,ok,overshoot 0.65 dB
+beat2_solo_t2_03,beat2,fader,1,391.5,8.93,45.3,394.5,0.291,ok,overshoot 0.48 dB
+beat2_solo_t2_04,beat2,walk,1,4324.1,12.00,60.0,4324.2,0.000,ok,overshoot 0.44 dB; walk MSG -0.2->-4.4 dB; howl at onset 2161.5 Hz
+beat2_solo_t2_05,beat2,fader,1,2153.4,8.89,61.9,2156.2,0.367,ok,overshoot 0.77 dB
+beat2_solo_t2_06,beat2,fader,1,395.8,8.88,49.2,394.5,0.361,ok,overshoot 0.85 dB; room redrawn 5x (near-tied howl frequencies)
+beat2_solo_t2_07,beat2,fader,1,283.6,8.89,47.0,285.2,0.421,ok,overshoot 0.76 dB; walk left only 3.0 dB of headroom at the start (need 3); fell back to fader
+beat2_solo_t2_10,beat2,fader,1,2369.8,8.95,42.7,2371.1,0.000,ok,overshoot 0.33 dB; room redrawn 2x (near-tied howl frequencies)
+beat2_solo_t2_11,beat2,walk,1,3148.3,14.00,78.4,3148.4,0.226,ok,overshoot 0.95 dB; walk MSG 0.0->-5.1 dB; howl at onset 3148.3 Hz
+beat2_solo_t2_12,beat2,fader,1,3347.7,8.86,66.8,3347.7,0.202,ok,overshoot 0.98 dB; walk left only 1.7 dB of headroom at the start (need 3); fell back to fader
+beat2_solo_t2_13,beat2,fader,1,93.6,8.94,47.6,93.8,0.226,ok,overshoot 0.41 dB; walk left only 2.1 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat2_solo_t2_14,beat2,fader,1,485.8,8.85,39.3,484.4,0.406,ok,overshoot 1.07 dB; room redrawn 1x (near-tied howl frequencies)
+beat2_solo_t2_15,beat2,fader,1,2595.2,8.92,63.5,2597.7,0.308,ok,overshoot 0.49 dB; walk left only -1.6 dB of headroom at the start (need 3); fell back to fader
+beat2_solo_t2_16,beat2,fader,1,910.0,8.90,51.9,910.2,0.208,ok,overshoot 0.64 dB; room redrawn 2x (near-tied howl frequencies)
+beat2_solo_t2_17,beat2,fader,1,3926.9,8.93,39.8,3925.8,0.000,ok,overshoot 0.42 dB; walk left only 2.6 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat2_solo_t2_20,beat2,fader,1,1467.5,8.87,58.9,1468.8,0.378,ok,overshoot 0.87 dB
+beat2_solo_t2_21,beat2,fader,1,463.4,8.93,39.9,460.9,0.289,ok,overshoot 0.48 dB; room redrawn 1x (near-tied howl frequencies)
+beat2_solo_t2_22,beat2,fader,1,5431.9,8.93,71.0,5429.7,0.181,ok,overshoot 0.47 dB; walk left only -1.1 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat2_solo_t2_23,beat2,fader,1,3727.5,8.85,68.9,3726.6,0.383,ok,overshoot 1.05 dB
+beat2_solo_t2_24,beat2,fader,1,2425.7,8.89,59.0,2425.8,0.347,ok,overshoot 0.71 dB; room redrawn 2x (near-tied howl frequencies)
+beat2_solo_t2_25,beat2,fader,1,531.4,8.87,40.7,531.2,0.000,ok,overshoot 0.88 dB; room redrawn 3x (near-tied howl frequencies)
+beat2_solo_t2_26,beat2,fader,1,404.7,8.88,43.3,402.3,0.356,ok,overshoot 0.81 dB
+beat2_solo_t2_27,beat2,fader,1,3171.5,8.92,68.4,3171.9,0.136,ok,overshoot 0.53 dB
+beat2_solo_t3_00,beat2,walk,1,3386.4,12.40,69.6,3386.7,0.317,ok,overshoot 0.62 dB; walk MSG 8.1->0.7 dB; howl at onset 1930.4 Hz
+beat2_solo_t3_01,beat2,fader,1,2334.4,8.92,49.3,2332.0,0.077,ok,overshoot 0.55 dB; walk left only -0.2 dB of headroom at the start (need 3); fell back to fader
+beat2_solo_t3_02,beat2,fader,1,68.6,8.98,2.9,351.6,0.000,no_howl,overshoot 0.11 dB; room redrawn 5x (near-tied howl frequencies)
+beat2_solo_t3_03,beat2,fader,1,737.6,8.88,38.2,734.4,0.411,ok,overshoot 0.80 dB
+beat2_solo_t3_04,beat2,fader,1,287.0,8.95,31.8,285.2,0.000,ok,overshoot 0.31 dB; walk left only 0.0 dB of headroom at the start (need 3); fell back to fader
+beat2_solo_t3_05,beat2,fader,1,106.3,8.82,43.0,105.5,0.440,ok,overshoot 1.31 dB; room redrawn 2x (near-tied howl frequencies)
+beat2_solo_t3_06,beat2,walk,1,1514.8,13.80,61.4,1515.6,0.199,ok,overshoot 0.90 dB; walk MSG 2.9->-2.7 dB; howl at onset 1514.9 Hz
+beat2_solo_t3_07,beat2,fader,1,116.2,8.84,47.1,117.2,0.396,ok,overshoot 1.13 dB
+beat2_solo_t3_10,beat2,fader,1,2807.2,8.94,56.8,2808.6,0.109,ok,overshoot 0.39 dB; room redrawn 1x (near-tied howl frequencies)
+beat2_solo_t3_11,beat2,fader,1,740.9,8.94,36.3,742.2,0.274,ok,overshoot 0.40 dB
+beat2_solo_t3_12,beat2,walk,1,4114.4,14.00,71.1,4113.3,0.329,ok,overshoot 0.57 dB; walk MSG 3.7->-1.1 dB; howl at onset 4114.4 Hz
+beat2_solo_t3_13,beat2,walk,1,2355.5,14.00,55.3,2355.5,0.028,ok,overshoot 0.35 dB; walk MSG -1.9->-5.3 dB; howl at onset 2355.5 Hz; room redrawn 1x (near-tied howl frequencies)
+beat2_solo_t3_14,beat2,fader,1,2427.7,8.82,54.9,2429.7,0.442,ok,overshoot 1.28 dB; room redrawn 2x (near-tied howl frequencies)
+beat2_solo_t3_15,beat2,fader,1,1170.0,8.85,51.6,1171.9,0.403,ok,overshoot 1.02 dB
+beat2_solo_t3_16,beat2,fader,1,455.7,8.81,47.8,457.0,0.420,ok,overshoot 1.38 dB
+beat2_solo_t3_17,beat2,fader,1,4819.6,8.93,49.4,4820.3,0.000,ok,overshoot 0.42 dB
+beat2_solo_t3_20,beat2,fader,1,4351.1,8.88,59.8,4351.6,0.181,ok,overshoot 0.84 dB
+beat2_solo_t3_21,beat2,fader,1,1521.4,8.92,55.3,1523.4,0.308,ok,overshoot 0.53 dB; walk left only 1.1 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat2_solo_t3_22,beat2,fader,1,2668.2,8.93,59.0,2668.0,0.191,ok,overshoot 0.45 dB
+beat2_solo_t3_23,beat2,walk,1,1519.5,10.60,64.2,1519.5,0.229,ok,overshoot 0.62 dB; walk MSG 2.1->-1.6 dB; howl at onset 4961.7 Hz
+beat2_solo_t3_24,beat2,fader,1,1225.4,8.84,54.6,1226.6,0.459,ok,overshoot 1.14 dB
+beat2_solo_t3_25,beat2,fader,1,1835.9,8.91,57.6,1835.9,0.184,ok,overshoot 0.61 dB
+beat2_solo_t3_26,beat2,fader,1,5577.3,8.93,61.4,5578.1,0.285,ok,overshoot 0.42 dB
+beat2_solo_t3_27,beat2,fader,1,112.4,8.94,37.3,113.3,0.003,ok,overshoot 0.36 dB; walk left only 0.1 dB of headroom at the start (need 3); fell back to fader; room redrawn 3x (near-tied howl frequencies)
+beat2_pair_00,beat2,fader,2,102.7,8.85,49.4,101.6,0.441,ok,overshoot 1.09 dB; room redrawn 3x (near-tied howl frequencies)
+beat2_pair_01,beat2,fader,2,2567.8,8.98,37.4,2566.4,0.000,ok,overshoot 0.15 dB; room redrawn 5x (near-tied howl frequencies)
+beat2_pair_02,beat2,fader,2,4078.9,8.88,63.3,4078.1,0.403,ok,overshoot 0.83 dB
+beat2_pair_03,beat2,fader,2,5982.9,8.92,65.3,5984.4,0.235,ok,overshoot 0.55 dB
+beat2_pair_04,beat2,walk,2,1644.5,13.60,63.0,1644.5,0.257,ok,overshoot 0.72 dB; walk MSG -0.5->-5.6 dB; howl at onset 1644.8 Hz
+beat2_pair_05,beat2,walk,2,1282.8,14.00,65.5,1281.2,0.240,ok,overshoot 0.55 dB; walk MSG -0.1->-4.2 dB; howl at onset 1282.8 Hz
+beat2_pair_06,beat2,fader,2,2875.0,8.86,60.5,2875.0,0.377,ok,overshoot 0.95 dB; room redrawn 1x (near-tied howl frequencies)
+beat2_pair_07,beat2,fader,2,228.3,8.86,31.2,226.6,0.373,ok,overshoot 0.97 dB
+beat2_pair_10,beat2,walk,2,5658.4,12.40,84.9,5656.2,0.514,ok,overshoot 1.12 dB; walk MSG 6.4->-0.5 dB; howl at onset 4510.4 Hz; room redrawn 2x (near-tied howl frequencies)
+beat2_pair_11,beat2,fader,2,4741.6,8.95,47.9,4742.2,0.000,ok,overshoot 0.31 dB; walk left only 0.1 dB of headroom at the start (need 3); fell back to fader; room redrawn 3x (near-tied howl frequencies)
+beat2_pair_12,beat2,fader,2,5886.7,8.91,72.4,5886.7,0.351,ok,overshoot 0.60 dB; walk left only 1.5 dB of headroom at the start (need 3); fell back to fader
+beat2_pair_13,beat2,fader,2,4440.6,8.94,60.8,4441.4,0.116,ok,overshoot 0.35 dB; room redrawn 2x (near-tied howl frequencies)
+beat2_pair_14,beat2,fader,2,966.8,8.83,42.3,968.8,0.423,ok,overshoot 1.20 dB; room redrawn 2x (near-tied howl frequencies)
+beat2_pair_15,beat2,fader,2,4191.7,8.83,68.9,4191.4,0.421,ok,overshoot 1.21 dB
+beat2_pair_16,beat2,fader,2,5034.3,8.94,63.8,5035.2,0.225,ok,overshoot 0.40 dB
+beat2_pair_17,beat2,fader,2,5751.4,8.93,69.1,5750.0,0.196,ok,overshoot 0.47 dB; room redrawn 1x (near-tied howl frequencies)
+beat2_pair_20,beat2,fader,2,984.0,8.93,39.5,980.5,0.082,ok,overshoot 0.42 dB
+beat2_pair_21,beat2,fader,2,633.0,8.85,43.5,632.8,0.448,ok,overshoot 1.07 dB
+beat2_pair_22,beat2,fader,2,111.3,8.90,45.7,109.4,0.202,ok,overshoot 0.67 dB
+beat2_pair_23,beat2,fader,2,4102.9,8.93,66.2,4105.5,0.194,ok,overshoot 0.47 dB; room redrawn 1x (near-tied howl frequencies)
+beat2_pair_24,beat2,fader,2,1605.8,8.93,50.9,1605.5,0.134,ok,overshoot 0.47 dB; room redrawn 1x (near-tied howl frequencies)
+beat2_pair_25,beat2,fader,2,1821.2,8.92,54.2,1820.3,0.343,ok,overshoot 0.55 dB; walk left only 1.0 dB of headroom at the start (need 3); fell back to fader
+beat2_pair_26,beat2,walk,2,4066.9,14.00,78.8,4066.4,0.185,ok,overshoot 0.66 dB; walk MSG 1.8->-5.0 dB; howl at onset 4066.9 Hz
+beat2_pair_27,beat2,fader,2,79.8,8.92,28.4,78.1,0.000,ok,overshoot 0.56 dB; walk left only -2.0 dB of headroom at the start (need 3); fell back to fader; room redrawn 3x (near-tied howl frequencies)
+beat3_solo_t0_00,beat3,fader,1,434.8,8.85,57.5,433.6,0.375,ok,overshoot 1.09 dB
+beat3_solo_t0_01,beat3,fader,1,119.8,8.95,23.1,117.2,0.000,ok,overshoot 0.31 dB; walk left only 1.7 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat3_solo_t0_02,beat3,fader,1,789.4,8.81,44.2,789.1,0.490,ok,overshoot 1.43 dB; room redrawn 2x (near-tied howl frequencies)
+beat3_solo_t0_03,beat3,walk,1,1105.3,10.80,69.0,3316.4,0.391,wrong_peak,overshoot 0.57 dB; walk MSG 9.1->2.0 dB; howl at onset 2315.3 Hz
+beat3_solo_t0_04,beat3,fader,1,1842.3,8.99,13.1,277.3,0.000,wrong_peak,overshoot 0.05 dB; walk left only 0.2 dB of headroom at the start (need 3); fell back to fader; room redrawn 5x (near-tied howl frequencies)
+beat3_solo_t0_05,beat3,fader,1,593.6,8.92,51.9,593.8,0.314,ok,overshoot 0.54 dB; room redrawn 1x (near-tied howl frequencies)
+beat3_solo_t0_06,beat3,fader,1,773.3,8.93,39.5,773.4,0.000,ok,overshoot 0.47 dB; room redrawn 1x (near-tied howl frequencies)
+beat3_solo_t0_07,beat3,fader,1,127.6,8.92,42.1,125.0,0.321,ok,overshoot 0.54 dB
+beat3_solo_t0_10,beat3,walk,1,1384.2,13.80,70.8,1382.8,0.469,ok,overshoot 1.21 dB; walk MSG 3.1->-1.9 dB; howl at onset 1384.1 Hz; room redrawn 2x (near-tied howl frequencies)
+beat3_solo_t0_11,beat3,fader,1,156.9,8.89,31.9,160.2,0.136,ok,overshoot 0.77 dB
+beat3_solo_t0_12,beat3,fader,1,2716.4,8.89,68.6,2714.8,0.355,ok,overshoot 0.71 dB; room redrawn 1x (near-tied howl frequencies)
+beat3_solo_t0_13,beat3,fader,1,1795.1,8.84,60.8,1793.0,0.421,ok,overshoot 1.14 dB; room redrawn 2x (near-tied howl frequencies)
+beat3_solo_t0_14,beat3,walk,1,439.1,14.00,61.0,437.5,0.187,ok,overshoot 0.71 dB; walk MSG 1.9->-2.9 dB; howl at onset 439.1 Hz; room redrawn 1x (near-tied howl frequencies)
+beat3_solo_t0_15,beat3,fader,1,4488.4,8.91,83.3,4488.3,0.351,ok,overshoot 0.61 dB; walk left only 1.5 dB of headroom at the start (need 3); fell back to fader
+beat3_solo_t0_16,beat3,walk,1,2647.5,14.00,71.5,2648.4,0.065,ok,overshoot 0.31 dB; walk MSG 3.9->-2.3 dB; howl at onset 2647.5 Hz
+beat3_solo_t0_17,beat3,fader,1,97.8,8.92,50.2,97.7,0.345,ok,overshoot 0.49 dB
+beat3_solo_t0_20,beat3,fader,1,128.3,8.92,39.3,125.0,0.286,ok,overshoot 0.49 dB; walk left only -0.8 dB of headroom at the start (need 3); fell back to fader
+beat3_solo_t0_21,beat3,walk,1,3388.5,13.80,73.2,3390.6,0.099,ok,overshoot 0.41 dB; walk MSG 0.6->-4.3 dB; howl at onset 3388.2 Hz; room redrawn 1x (near-tied howl frequencies)
+beat3_solo_t0_22,beat3,fader,1,4303.6,8.94,62.1,4300.8,0.000,ok,overshoot 0.36 dB; walk left only 0.8 dB of headroom at the start (need 3); fell back to fader; room redrawn 5x (near-tied howl frequencies)
+beat3_solo_t0_23,beat3,fader,1,1426.5,8.91,47.9,7132.8,0.337,wrong_peak,overshoot 0.62 dB; room redrawn 1x (near-tied howl frequencies)
+beat3_solo_t0_24,beat3,fader,1,4188.5,8.93,47.1,4187.5,0.000,ok,overshoot 0.42 dB; walk left only 2.4 dB of headroom at the start (need 3); fell back to fader
+beat3_solo_t0_25,beat3,fader,1,552.7,8.91,59.9,550.8,0.319,ok,overshoot 0.57 dB
+beat3_solo_t0_26,beat3,fader,1,1844.6,8.91,54.2,1843.8,0.338,ok,overshoot 0.58 dB; room redrawn 1x (near-tied howl frequencies)
+beat3_solo_t0_27,beat3,walk,1,4336.9,12.00,83.8,4335.9,0.186,ok,overshoot 0.42 dB; walk MSG 4.2->0.6 dB; howl at onset 4292.6 Hz
+beat3_solo_t1_00,beat3,fader,1,3961.4,8.94,43.0,3960.9,0.000,ok,overshoot 0.35 dB
+beat3_solo_t1_01,beat3,fader,1,2650.8,8.90,67.5,2648.4,0.194,ok,overshoot 0.66 dB
+beat3_solo_t1_02,beat3,fader,1,270.9,8.86,45.6,273.4,0.255,ok,overshoot 0.99 dB
+beat3_solo_t1_03,beat3,fader,1,1665.2,8.88,67.2,1664.1,0.392,ok,overshoot 0.83 dB
+beat3_solo_t1_04,beat3,fader,1,2155.3,8.94,45.8,2156.2,0.000,ok,overshoot 0.35 dB
+beat3_solo_t1_05,beat3,walk,1,2508.2,14.00,74.2,2507.8,0.131,ok,overshoot 0.56 dB; walk MSG 1.6->-2.1 dB; howl at onset 2508.2 Hz; room redrawn 1x (near-tied howl frequencies)
+beat3_solo_t1_06,beat3,fader,1,745.1,8.92,52.0,746.1,0.109,ok,overshoot 0.51 dB; walk left only 2.2 dB of headroom at the start (need 3); fell back to fader
+beat3_solo_t1_07,beat3,fader,1,5462.1,8.95,75.3,5460.9,0.252,ok,overshoot 0.32 dB; room redrawn 2x (near-tied howl frequencies)
+beat3_solo_t1_10,beat3,fader,1,308.6,8.93,38.7,308.6,0.040,ok,overshoot 0.45 dB; walk left only 1.2 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat3_solo_t1_11,beat3,walk,1,2000.1,14.00,75.3,2000.0,0.249,ok,overshoot 0.42 dB; walk MSG 2.4->-1.6 dB; howl at onset 2000.1 Hz
+beat3_solo_t1_12,beat3,fader,1,2042.3,8.89,67.0,2039.1,0.206,ok,overshoot 0.77 dB; room redrawn 2x (near-tied howl frequencies)
+beat3_solo_t1_13,beat3,fader,1,5803.0,8.91,85.3,5804.7,0.211,ok,overshoot 0.61 dB
+beat3_solo_t1_14,beat3,walk,1,3160.7,12.40,68.6,3160.2,0.004,ok,overshoot 0.58 dB; walk MSG -0.5->-4.8 dB; howl at onset 4511.5 Hz
+beat3_solo_t1_15,beat3,fader,1,2519.3,8.89,70.2,2519.5,0.381,ok,overshoot 0.77 dB; room redrawn 5x (near-tied howl frequencies)
+beat3_solo_t1_16,beat3,fader,1,4254.4,8.82,84.3,4253.9,0.450,ok,overshoot 1.33 dB; room redrawn 1x (near-tied howl frequencies)
+beat3_solo_t1_17,beat3,walk,1,5385.4,12.40,65.1,5382.8,0.000,ok,overshoot 0.42 dB; walk MSG 1.2->-2.3 dB; howl at onset 1333.0 Hz
+beat3_solo_t1_20,beat3,walk,1,694.3,12.40,63.9,691.4,0.264,ok,overshoot 0.60 dB; walk MSG 6.4->-0.2 dB; howl at onset 2497.1 Hz; room redrawn 5x (near-tied howl frequencies)
+beat3_solo_t1_21,beat3,fader,1,2512.8,8.91,65.0,2511.7,0.181,ok,overshoot 0.58 dB; walk left only 1.8 dB of headroom at the start (need 3); fell back to fader
+beat3_solo_t1_22,beat3,fader,1,108.6,8.88,39.1,109.4,0.275,ok,overshoot 0.84 dB; room redrawn 3x (near-tied howl frequencies)
+beat3_solo_t1_23,beat3,fader,1,223.6,8.91,32.4,222.7,0.000,ok,overshoot 0.59 dB
+beat3_solo_t1_24,beat3,walk,1,282.6,12.40,60.0,847.7,0.387,wrong_peak,overshoot 0.73 dB; walk MSG 0.7->-3.5 dB; howl at onset 6612.1 Hz
+beat3_solo_t1_25,beat3,fader,1,595.8,8.92,44.1,593.8,0.033,ok,overshoot 0.50 dB; walk left only 0.7 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat3_solo_t1_26,beat3,fader,1,4076.6,8.94,78.1,4074.2,0.298,ok,overshoot 0.36 dB; walk left only 2.9 dB of headroom at the start (need 3); fell back to fader
+beat3_solo_t1_27,beat3,walk,1,959.4,14.00,60.6,960.9,0.263,ok,overshoot 0.64 dB; walk MSG 2.8->-3.1 dB; howl at onset 959.4 Hz; room redrawn 1x (near-tied howl frequencies)
+beat3_solo_t2_00,beat3,fader,1,774.8,8.89,48.4,773.4,0.335,ok,overshoot 0.72 dB; room redrawn 1x (near-tied howl frequencies)
+beat3_solo_t2_01,beat3,walk,1,3237.4,14.00,78.8,3238.3,0.185,ok,overshoot 0.50 dB; walk MSG 3.2->-1.6 dB; howl at onset 3237.4 Hz
+beat3_solo_t2_02,beat3,fader,1,3285.6,8.94,69.7,3285.2,0.259,ok,overshoot 0.35 dB; walk left only 1.9 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat3_solo_t2_03,beat3,fader,1,2638.0,8.84,63.3,2636.7,0.426,ok,overshoot 1.11 dB; walk left only 0.7 dB of headroom at the start (need 3); fell back to fader; room redrawn 2x (near-tied howl frequencies)
+beat3_solo_t2_04,beat3,fader,1,1890.7,8.85,40.8,6546.9,0.426,wrong_peak,overshoot 1.06 dB
+beat3_solo_t2_05,beat3,fader,1,4598.6,8.89,81.0,4597.7,0.350,ok,overshoot 0.76 dB; room redrawn 1x (near-tied howl frequencies)
+beat3_solo_t2_06,beat3,fader,1,1156.2,8.94,45.6,5781.2,0.232,wrong_peak,overshoot 0.37 dB
+beat3_solo_t2_07,beat3,fader,1,5428.1,8.93,47.0,5429.7,0.000,ok,overshoot 0.44 dB; walk left only 0.9 dB of headroom at the start (need 3); fell back to fader
+beat3_solo_t2_10,beat3,fader,1,2184.8,8.88,56.8,6554.7,0.383,wrong_peak,overshoot 0.78 dB; walk left only 2.1 dB of headroom at the start (need 3); fell back to fader
+beat3_solo_t2_11,beat3,fader,1,2033.4,8.85,57.4,2035.2,0.422,ok,overshoot 1.07 dB
+beat3_solo_t2_12,beat3,fader,1,101.9,8.92,25.9,101.6,0.000,ok,overshoot 0.53 dB; walk left only 0.0 dB of headroom at the start (need 3); fell back to fader
+beat3_solo_t2_13,beat3,fader,1,784.2,8.88,42.4,781.2,0.364,ok,overshoot 0.78 dB; room redrawn 1x (near-tied howl frequencies)
+beat3_solo_t2_14,beat3,fader,1,742.9,8.82,56.2,742.2,0.451,ok,overshoot 1.32 dB
+beat3_solo_t2_15,beat3,walk,1,7069.2,12.00,91.5,7070.3,0.425,ok,overshoot 0.96 dB; walk MSG 8.0->1.1 dB; howl at onset 2944.0 Hz
+beat3_solo_t2_16,beat3,fader,1,309.9,8.89,39.4,312.5,0.375,ok,overshoot 0.77 dB; walk left only 2.9 dB of headroom at the start (need 3); fell back to fader
+beat3_solo_t2_17,beat3,fader,1,3753.1,8.84,69.3,3753.9,0.425,ok,overshoot 1.18 dB; room redrawn 1x (near-tied howl frequencies)
+beat3_solo_t2_20,beat3,walk,1,3109.0,10.80,76.7,3109.4,0.424,ok,overshoot 1.22 dB; walk MSG 3.7->-2.8 dB; howl at onset 1391.9 Hz
+beat3_solo_t2_21,beat3,fader,1,100.6,8.82,50.1,101.6,0.464,ok,overshoot 1.34 dB
+beat3_solo_t2_22,beat3,walk,1,4585.9,12.40,74.5,4585.9,0.000,ok,overshoot 0.63 dB; walk MSG 1.6->-3.6 dB; howl at onset 5601.2 Hz
+beat3_solo_t2_23,beat3,fader,1,1930.0,8.85,54.2,5789.1,0.407,wrong_peak,overshoot 1.08 dB
+beat3_solo_t2_24,beat3,fader,1,3481.6,8.92,70.7,3480.5,0.274,ok,overshoot 0.55 dB
+beat3_solo_t2_25,beat3,fader,1,1784.4,8.88,58.4,1785.2,0.383,ok,overshoot 0.81 dB
+beat3_solo_t2_26,beat3,fader,1,1168.6,8.93,32.1,1168.0,0.000,ok,overshoot 0.42 dB; room redrawn 4x (near-tied howl frequencies)
+beat3_solo_t2_27,beat3,fader,1,1640.3,8.90,52.8,4921.9,0.335,wrong_peak,overshoot 0.63 dB
+beat3_solo_t3_00,beat3,fader,1,2732.1,8.91,65.5,2734.4,0.196,ok,overshoot 0.61 dB; room redrawn 1x (near-tied howl frequencies)
+beat3_solo_t3_01,beat3,fader,1,4671.0,8.94,44.3,4671.9,0.000,ok,overshoot 0.42 dB; room redrawn 1x (near-tied howl frequencies)
+beat3_solo_t3_02,beat3,fader,1,4459.8,8.89,70.9,4460.9,0.368,ok,overshoot 0.75 dB
+beat3_solo_t3_03,beat3,fader,1,2766.6,8.95,59.8,2765.6,0.061,ok,overshoot 0.32 dB
+beat3_solo_t3_04,beat3,fader,1,4232.4,8.92,55.9,4230.5,0.000,ok,overshoot 0.55 dB
+beat3_solo_t3_05,beat3,fader,1,4500.6,8.92,69.2,4500.0,0.165,ok,overshoot 0.53 dB; walk left only 2.1 dB of headroom at the start (need 3); fell back to fader; room redrawn 3x (near-tied howl frequencies)
+beat3_solo_t3_06,beat3,fader,1,96.8,8.93,23.0,97.7,0.000,ok,overshoot 0.42 dB; walk left only 0.5 dB of headroom at the start (need 3); fell back to fader
+beat3_solo_t3_07,beat3,fader,1,5401.2,8.91,75.0,5402.3,0.332,ok,overshoot 0.59 dB; room redrawn 2x (near-tied howl frequencies)
+beat3_solo_t3_10,beat3,walk,1,3011.9,14.00,73.9,3011.7,0.169,ok,overshoot 0.47 dB; walk MSG 1.3->-3.1 dB; howl at onset 3011.9 Hz
+beat3_solo_t3_11,beat3,fader,1,315.0,8.91,41.4,316.4,0.321,ok,overshoot 0.60 dB; room redrawn 1x (near-tied howl frequencies)
+beat3_solo_t3_12,beat3,fader,1,2388.2,8.85,59.2,2386.7,0.415,ok,overshoot 1.06 dB; room redrawn 1x (near-tied howl frequencies)
+beat3_solo_t3_13,beat3,fader,1,4013.5,8.88,69.2,4011.7,0.367,ok,overshoot 0.78 dB
+beat3_solo_t3_14,beat3,fader,1,3768.1,8.84,67.3,3769.5,0.397,ok,overshoot 1.13 dB; room redrawn 1x (near-tied howl frequencies)
+beat3_solo_t3_15,beat3,fader,1,5030.9,8.93,61.0,5031.2,0.027,ok,overshoot 0.42 dB; room redrawn 1x (near-tied howl frequencies)
+beat3_solo_t3_16,beat3,fader,1,4097.9,8.90,68.1,4097.7,0.341,ok,overshoot 0.66 dB
+beat3_solo_t3_17,beat3,walk,1,1507.7,12.40,71.2,1507.8,0.315,ok,overshoot 0.69 dB; walk MSG 1.1->-3.0 dB; howl at onset 2497.2 Hz
+beat3_solo_t3_20,beat3,fader,1,301.3,8.89,41.5,300.8,0.353,ok,overshoot 0.71 dB; walk left only 2.7 dB of headroom at the start (need 3); fell back to fader
+beat3_solo_t3_21,beat3,fader,1,1170.0,8.91,53.1,1168.0,0.318,ok,overshoot 0.62 dB; room redrawn 1x (near-tied howl frequencies)
+beat3_solo_t3_22,beat3,fader,1,1346.2,8.91,59.1,1347.7,0.334,ok,overshoot 0.59 dB; room redrawn 1x (near-tied howl frequencies)
+beat3_solo_t3_23,beat3,fader,1,295.0,8.89,39.2,296.9,0.389,ok,overshoot 0.75 dB
+beat3_solo_t3_24,beat3,fader,1,111.3,8.92,33.9,113.3,0.050,ok,overshoot 0.54 dB; walk left only 0.4 dB of headroom at the start (need 3); fell back to fader
+beat3_solo_t3_25,beat3,fader,1,5460.6,8.94,41.0,5460.9,0.000,ok,overshoot 0.37 dB; walk left only 1.2 dB of headroom at the start (need 3); fell back to fader
+beat3_solo_t3_26,beat3,walk,1,4247.4,14.00,40.8,1765.6,0.000,wrong_peak,overshoot 0.52 dB; walk MSG -0.1->-5.2 dB; howl at onset 4247.4 Hz
+beat3_solo_t3_27,beat3,fader,1,100.3,8.92,38.2,101.6,0.302,ok,overshoot 0.51 dB; room redrawn 1x (near-tied howl frequencies)
+beat3_solo_t4_00,beat3,fader,1,1584.1,8.92,47.6,1585.9,0.211,ok,overshoot 0.51 dB
+beat3_solo_t4_01,beat3,fader,1,1644.5,8.93,56.6,1644.5,0.125,ok,overshoot 0.44 dB; walk left only 2.3 dB of headroom at the start (need 3); fell back to fader
+beat3_solo_t4_02,beat3,fader,1,433.6,9.00,33.0,433.6,0.000,ok,overshoot 0.01 dB; walk left only 2.1 dB of headroom at the start (need 3); fell back to fader; room redrawn 5x (near-tied howl frequencies)
+beat3_solo_t4_03,beat3,fader,1,300.0,8.89,46.0,300.8,0.352,ok,overshoot 0.72 dB
+beat3_solo_t4_04,beat3,fader,1,3371.4,8.94,65.5,3371.1,0.295,ok,overshoot 0.41 dB; walk left only 1.9 dB of headroom at the start (need 3); fell back to fader
+beat3_solo_t4_05,beat3,fader,1,3172.6,8.94,54.0,3171.9,0.000,ok,overshoot 0.40 dB
+beat3_solo_t4_06,beat3,fader,1,1428.4,8.87,54.7,1429.7,0.356,ok,overshoot 0.88 dB; room redrawn 2x (near-tied howl frequencies)
+beat3_solo_t4_07,beat3,walk,1,4193.7,12.40,66.1,4195.3,0.008,ok,overshoot 0.50 dB; walk MSG 2.9->-2.4 dB; howl at onset 2525.6 Hz; room redrawn 1x (near-tied howl frequencies)
+beat3_solo_t4_10,beat3,fader,1,3396.8,8.94,45.3,3398.4,0.000,ok,overshoot 0.39 dB; walk left only 2.3 dB of headroom at the start (need 3); fell back to fader
+beat3_solo_t4_11,beat3,fader,1,2680.5,8.92,58.8,2679.7,0.055,ok,overshoot 0.51 dB
+beat3_solo_t4_12,beat3,fader,1,2182.6,8.92,53.2,2183.6,0.036,ok,overshoot 0.50 dB
+beat3_solo_t4_13,beat3,fader,1,4132.4,8.91,69.0,4132.8,0.124,ok,overshoot 0.62 dB; room redrawn 1x (near-tied howl frequencies)
+beat3_solo_t4_14,beat3,fader,1,1841.7,8.88,58.8,1839.8,0.367,ok,overshoot 0.84 dB; room redrawn 1x (near-tied howl frequencies)
+beat3_solo_t4_15,beat3,fader,1,1021.5,8.94,52.1,1019.5,0.083,ok,overshoot 0.36 dB; walk left only 2.4 dB of headroom at the start (need 3); fell back to fader; room redrawn 2x (near-tied howl frequencies)
+beat3_solo_t4_16,beat3,fader,1,1820.3,8.95,59.4,1820.3,0.235,ok,overshoot 0.31 dB
+beat3_solo_t4_17,beat3,fader,1,127.0,8.91,39.9,125.0,0.100,ok,overshoot 0.60 dB; walk left only -1.2 dB of headroom at the start (need 3); fell back to fader
+beat3_solo_t4_20,beat3,fader,1,3429.3,8.92,62.1,3429.7,0.111,ok,overshoot 0.53 dB; room redrawn 1x (near-tied howl frequencies)
+beat3_solo_t4_21,beat3,fader,1,4789.2,8.94,42.5,4789.1,0.000,ok,overshoot 0.40 dB
+beat3_solo_t4_22,beat3,fader,1,498.0,8.90,51.6,496.1,0.248,ok,overshoot 0.66 dB; room redrawn 2x (near-tied howl frequencies)
+beat3_solo_t4_23,beat3,walk,1,5066.4,9.20,83.0,5066.4,0.219,ok,overshoot 0.52 dB; walk MSG 3.1->-1.7 dB; howl at onset 4340.4 Hz
+beat3_solo_t4_24,beat3,fader,1,1226.6,8.91,50.8,1226.6,0.350,ok,overshoot 0.62 dB
+beat3_solo_t4_25,beat3,fader,1,5069.2,8.94,76.7,5070.3,0.279,ok,overshoot 0.41 dB; walk left only 0.7 dB of headroom at the start (need 3); fell back to fader
+beat3_solo_t4_26,beat3,fader,1,1911.3,8.83,56.8,1914.1,0.441,ok,overshoot 1.19 dB
+beat3_solo_t4_27,beat3,walk,1,4249.0,12.20,78.5,4250.0,0.154,ok,overshoot 0.47 dB; walk MSG 1.2->-2.5 dB; howl at onset 3632.6 Hz; room redrawn 1x (near-tied howl frequencies)
+beat3_pair_00,beat3,walk,2,4189.5,12.40,83.9,4191.4,0.353,ok,overshoot 0.72 dB; walk MSG 2.3->-4.1 dB; howl at onset 1322.3 Hz
+beat3_pair_01,beat3,fader,2,4268.6,8.89,75.7,4269.5,0.231,ok,overshoot 0.72 dB
+beat3_pair_02,beat3,fader,2,2224.0,8.91,62.0,2226.6,0.334,ok,overshoot 0.61 dB; room redrawn 1x (near-tied howl frequencies)
+beat3_pair_03,beat3,fader,2,5626.9,8.88,80.0,5625.0,0.383,ok,overshoot 0.86 dB; room redrawn 2x (near-tied howl frequencies)
+beat3_pair_04,beat3,fader,2,117.8,8.88,31.3,117.2,0.359,ok,overshoot 0.81 dB
+beat3_pair_05,beat3,walk,2,1374.1,12.00,72.7,1375.0,0.305,ok,overshoot 0.58 dB; walk MSG 5.2->-0.8 dB; howl at onset 6045.3 Hz
+beat3_pair_06,beat3,fader,2,2341.2,8.93,61.2,2339.8,0.183,ok,overshoot 0.44 dB; room redrawn 1x (near-tied howl frequencies)
+beat3_pair_07,beat3,walk,2,3950.6,12.40,70.9,3949.2,0.000,ok,overshoot 0.58 dB; walk MSG -5.3->-9.0 dB; howl at onset 135.6 Hz
+beat3_pair_10,beat3,fader,2,180.2,8.93,42.3,179.7,0.086,ok,overshoot 0.47 dB; room redrawn 1x (near-tied howl frequencies)
+beat3_pair_11,beat3,walk,2,1585.8,11.80,64.4,1585.9,0.224,ok,overshoot 0.53 dB; walk MSG 2.9->-4.4 dB; howl at onset 2830.9 Hz
+beat3_pair_12,beat3,fader,2,86.9,8.84,38.8,85.9,0.447,ok,overshoot 1.11 dB; room redrawn 1x (near-tied howl frequencies)
+beat3_pair_13,beat3,fader,2,78.6,8.90,31.4,78.1,0.000,ok,overshoot 0.69 dB
+beat3_pair_14,beat3,fader,2,4337.1,8.94,48.0,4335.9,0.000,ok,overshoot 0.39 dB; room redrawn 1x (near-tied howl frequencies)
+beat3_pair_15,beat3,fader,2,101.9,8.92,46.2,101.6,0.315,ok,overshoot 0.56 dB; walk left only 1.3 dB of headroom at the start (need 3); fell back to fader
+beat3_pair_16,beat3,fader,2,5549.4,8.89,76.5,5550.8,0.261,ok,overshoot 0.72 dB; room redrawn 1x (near-tied howl frequencies)
+beat3_pair_17,beat3,fader,2,3685.6,8.84,70.8,3687.5,0.404,ok,overshoot 1.13 dB
+beat3_pair_20,beat3,fader,2,4624.0,8.91,64.6,4625.0,0.177,ok,overshoot 0.61 dB; walk left only -0.4 dB of headroom at the start (need 3); fell back to fader
+beat3_pair_21,beat3,fader,2,1514.4,8.94,46.3,1515.6,0.233,ok,overshoot 0.40 dB
+beat3_pair_22,beat3,fader,2,210.9,8.91,27.9,210.9,0.038,ok,overshoot 0.58 dB; walk left only 0.7 dB of headroom at the start (need 3); fell back to fader
+beat3_pair_23,beat3,fader,2,2675.9,8.95,63.5,2675.8,0.058,ok,overshoot 0.31 dB; walk left only 2.8 dB of headroom at the start (need 3); fell back to fader; room redrawn 2x (near-tied howl frequencies)
+beat3_pair_24,beat3,fader,2,239.4,8.88,40.1,238.3,0.168,ok,overshoot 0.83 dB; walk left only 0.1 dB of headroom at the start (need 3); fell back to fader
+beat3_pair_25,beat3,fader,2,2069.0,8.86,63.8,2070.3,0.420,ok,overshoot 0.94 dB; walk left only 0.3 dB of headroom at the start (need 3); fell back to fader
+beat3_pair_26,beat3,walk,2,806.5,13.80,50.9,808.6,0.001,ok,overshoot 0.30 dB; walk MSG -1.6->-5.1 dB; howl at onset 806.5 Hz
+beat3_pair_27,beat3,fader,2,1481.7,8.92,59.3,1480.5,0.216,ok,overshoot 0.51 dB; walk left only -1.4 dB of headroom at the start (need 3); fell back to fader
+beat4_solo_t0_00,beat4,fader,1,621.2,8.90,52.0,621.1,0.356,ok,overshoot 0.68 dB
+beat4_solo_t0_01,beat4,fader,1,120.6,8.87,57.5,121.1,0.231,ok,overshoot 0.94 dB
+beat4_solo_t0_02,beat4,fader,1,2516.6,8.94,64.7,2515.6,0.092,ok,overshoot 0.38 dB
+beat4_solo_t0_03,beat4,fader,1,100.8,8.85,45.8,101.6,0.450,ok,overshoot 1.09 dB; room redrawn 1x (near-tied howl frequencies)
+beat4_solo_t0_04,beat4,fader,1,1518.6,8.93,52.4,1519.5,0.000,ok,overshoot 0.46 dB; walk left only -0.8 dB of headroom at the start (need 3); fell back to fader
+beat4_solo_t0_05,beat4,fader,1,2740.3,8.90,68.4,2738.3,0.204,ok,overshoot 0.67 dB
+beat4_solo_t0_06,beat4,fader,1,688.1,8.91,57.0,687.5,0.319,ok,overshoot 0.62 dB; room redrawn 1x (near-tied howl frequencies)
+beat4_solo_t0_07,beat4,walk,1,968.4,14.00,69.8,968.8,0.179,ok,overshoot 0.52 dB; walk MSG 2.8->-1.8 dB; howl at onset 968.4 Hz
+beat4_solo_t0_10,beat4,fader,1,1430.0,8.92,50.2,1429.7,0.000,ok,overshoot 0.52 dB; room redrawn 3x (near-tied howl frequencies)
+beat4_solo_t0_11,beat4,fader,1,120.7,8.89,45.8,121.1,0.041,ok,overshoot 0.74 dB
+beat4_solo_t0_12,beat4,fader,1,3448.2,8.89,69.1,3449.2,0.131,ok,overshoot 0.73 dB
+beat4_solo_t0_13,beat4,fader,1,139.0,8.91,48.7,136.7,0.322,ok,overshoot 0.62 dB; walk left only 2.1 dB of headroom at the start (need 3); fell back to fader
+beat4_solo_t0_14,beat4,fader,1,4436.7,8.87,69.4,4437.5,0.407,ok,overshoot 0.92 dB; room redrawn 1x (near-tied howl frequencies)
+beat4_solo_t0_15,beat4,walk,1,2993.7,14.00,84.8,2992.2,0.243,ok,overshoot 0.72 dB; walk MSG 0.7->-3.2 dB; howl at onset 2993.7 Hz
+beat4_solo_t0_16,beat4,fader,1,538.8,8.92,58.2,539.1,0.318,ok,overshoot 0.51 dB; walk left only 1.9 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat4_solo_t0_17,beat4,walk,1,3867.3,12.00,72.2,3867.2,0.019,ok,overshoot 0.43 dB; walk MSG 1.8->-2.1 dB; howl at onset 2240.4 Hz
+beat4_solo_t0_20,beat4,walk,1,1795.3,14.00,79.8,1796.9,0.220,ok,overshoot 0.53 dB; walk MSG 2.1->-2.5 dB; howl at onset 1795.3 Hz
+beat4_solo_t0_21,beat4,walk,1,3475.1,13.80,74.1,3476.6,0.299,ok,overshoot 0.63 dB; walk MSG 2.5->-3.6 dB; howl at onset 3475.3 Hz; room redrawn 1x (near-tied howl frequencies)
+beat4_solo_t0_22,beat4,fader,1,329.1,8.92,36.3,332.0,0.346,ok,overshoot 0.52 dB; room redrawn 1x (near-tied howl frequencies)
+beat4_solo_t0_23,beat4,fader,1,208.4,8.90,43.7,210.9,0.359,ok,overshoot 0.70 dB
+beat4_solo_t0_24,beat4,fader,1,3140.1,8.91,65.3,3140.6,0.327,ok,overshoot 0.60 dB; room redrawn 1x (near-tied howl frequencies)
+beat4_solo_t0_25,beat4,fader,1,4917.1,8.80,76.4,4914.1,0.459,ok,overshoot 1.48 dB
+beat4_solo_t0_26,beat4,fader,1,1505.6,8.90,66.4,1503.9,0.342,ok,overshoot 0.67 dB
+beat4_solo_t0_27,beat4,walk,1,2862.6,14.00,80.4,2863.3,0.297,ok,overshoot 0.69 dB; walk MSG 7.0->-1.6 dB; howl at onset 2862.6 Hz
+beat4_solo_t1_00,beat4,fader,1,4812.8,8.92,74.7,4812.5,0.144,ok,overshoot 0.51 dB; walk left only 2.3 dB of headroom at the start (need 3); fell back to fader
+beat4_solo_t1_01,beat4,fader,1,689.9,8.86,49.5,687.5,0.397,ok,overshoot 1.00 dB; room redrawn 4x (near-tied howl frequencies)
+beat4_solo_t1_02,beat4,walk,1,853.9,12.40,68.4,855.5,0.222,ok,overshoot 0.61 dB; walk MSG 1.4->-2.8 dB; howl at onset 4759.1 Hz; room redrawn 1x (near-tied howl frequencies)
+beat4_solo_t1_03,beat4,fader,1,196.9,8.89,46.2,199.2,0.313,ok,overshoot 0.73 dB; walk left only 0.9 dB of headroom at the start (need 3); fell back to fader
+beat4_solo_t1_04,beat4,fader,1,2943.8,8.93,63.2,2945.3,0.295,ok,overshoot 0.48 dB; walk left only 1.4 dB of headroom at the start (need 3); fell back to fader
+beat4_solo_t1_05,beat4,walk,1,3347.6,12.40,76.1,3347.7,0.077,ok,overshoot 0.46 dB; walk MSG 1.5->-2.2 dB; howl at onset 1945.5 Hz
+beat4_solo_t1_06,beat4,fader,1,972.3,8.89,55.6,972.7,0.275,ok,overshoot 0.77 dB; room redrawn 1x (near-tied howl frequencies)
+beat4_solo_t1_07,beat4,fader,1,1419.1,8.90,68.9,1418.0,0.369,ok,overshoot 0.64 dB; room redrawn 1x (near-tied howl frequencies)
+beat4_solo_t1_10,beat4,fader,1,277.4,8.95,53.6,277.3,0.253,ok,overshoot 0.32 dB; room redrawn 1x (near-tied howl frequencies)
+beat4_solo_t1_11,beat4,fader,1,1497.5,8.94,57.1,1496.1,0.076,ok,overshoot 0.36 dB; walk left only 2.4 dB of headroom at the start (need 3); fell back to fader; room redrawn 2x (near-tied howl frequencies)
+beat4_solo_t1_12,beat4,fader,1,3118.7,8.93,68.2,3117.2,0.287,ok,overshoot 0.45 dB; walk left only 2.8 dB of headroom at the start (need 3); fell back to fader
+beat4_solo_t1_13,beat4,fader,1,262.3,8.91,44.5,261.7,0.260,ok,overshoot 0.56 dB; walk left only 1.9 dB of headroom at the start (need 3); fell back to fader
+beat4_solo_t1_14,beat4,fader,1,3087.4,8.83,69.6,3085.9,0.449,ok,overshoot 1.24 dB
+beat4_solo_t1_15,beat4,fader,1,439.1,8.92,45.4,437.5,0.313,ok,overshoot 0.50 dB; walk left only 1.1 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat4_solo_t1_16,beat4,fader,1,179.7,8.85,48.8,179.7,0.417,ok,overshoot 1.05 dB; room redrawn 1x (near-tied howl frequencies)
+beat4_solo_t1_17,beat4,walk,1,6899.6,14.00,45.6,6898.4,0.000,ok,overshoot 0.35 dB; walk MSG -0.5->-4.1 dB; howl at onset 6899.6 Hz; room redrawn 1x (near-tied howl frequencies)
+beat4_solo_t1_20,beat4,fader,1,1414.7,8.92,66.0,1414.1,0.316,ok,overshoot 0.53 dB
+beat4_solo_t1_21,beat4,fader,1,2135.5,8.93,55.7,2136.7,0.000,ok,overshoot 0.47 dB; walk left only 1.1 dB of headroom at the start (need 3); fell back to fader
+beat4_solo_t1_22,beat4,fader,1,1966.3,8.91,48.4,1964.8,0.000,ok,overshoot 0.62 dB; room redrawn 2x (near-tied howl frequencies)
+beat4_solo_t1_23,beat4,fader,1,4191.7,8.92,64.0,4191.4,0.312,ok,overshoot 0.53 dB; walk left only 2.4 dB of headroom at the start (need 3); fell back to fader
+beat4_solo_t1_24,beat4,fader,1,658.2,8.95,40.9,656.2,0.262,ok,overshoot 0.33 dB; room redrawn 1x (near-tied howl frequencies)
+beat4_solo_t1_25,beat4,fader,1,166.3,8.95,45.0,168.0,0.254,ok,overshoot 0.33 dB; walk left only 2.9 dB of headroom at the start (need 3); fell back to fader; room redrawn 2x (near-tied howl frequencies)
+beat4_solo_t1_26,beat4,walk,1,3898.3,12.40,77.2,3898.4,0.114,ok,overshoot 0.46 dB; walk MSG 0.0->-3.6 dB; howl at onset 3192.9 Hz; room redrawn 1x (near-tied howl frequencies)
+beat4_solo_t1_27,beat4,fader,1,5149.3,8.89,78.4,5148.4,0.347,ok,overshoot 0.76 dB; walk left only 2.8 dB of headroom at the start (need 3); fell back to fader
+beat4_solo_t2_00,beat4,fader,1,414.3,8.94,43.2,414.1,0.280,ok,overshoot 0.41 dB; room redrawn 1x (near-tied howl frequencies)
+beat4_solo_t2_01,beat4,fader,1,161.0,8.92,36.3,160.2,0.144,ok,overshoot 0.52 dB; room redrawn 1x (near-tied howl frequencies)
+beat4_solo_t2_02,beat4,fader,1,4564.9,8.87,71.9,4566.4,0.374,ok,overshoot 0.88 dB
+beat4_solo_t2_03,beat4,fader,1,1022.2,8.92,29.6,1023.4,0.000,ok,overshoot 0.49 dB; room redrawn 1x (near-tied howl frequencies)
+beat4_solo_t2_04,beat4,walk,1,6167.1,12.40,60.4,6168.0,0.000,ok,overshoot 0.38 dB; walk MSG 0.1->-3.4 dB; howl at onset 4959.1 Hz
+beat4_solo_t2_05,beat4,fader,1,2899.0,8.91,67.3,2898.4,0.315,ok,overshoot 0.60 dB; walk left only 1.2 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat4_solo_t2_06,beat4,walk,1,1720.5,12.40,78.3,1718.8,0.379,ok,overshoot 0.92 dB; walk MSG 5.9->-0.2 dB; howl at onset 5164.3 Hz; room redrawn 5x (near-tied howl frequencies)
+beat4_solo_t2_07,beat4,walk,1,3451.9,12.40,73.2,3453.1,0.176,ok,overshoot 0.89 dB; walk MSG -0.0->-5.4 dB; howl at onset 4942.9 Hz; room redrawn 2x (near-tied howl frequencies)
+beat4_solo_t2_10,beat4,fader,1,1779.9,8.87,72.3,1781.2,0.370,ok,overshoot 0.87 dB; walk left only 1.2 dB of headroom at the start (need 3); fell back to fader
+beat4_solo_t2_11,beat4,fader,1,368.5,8.95,50.3,367.2,0.078,ok,overshoot 0.32 dB; walk left only 3.0 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat4_solo_t2_12,beat4,fader,1,5114.1,8.86,66.0,5113.3,0.374,ok,overshoot 0.95 dB; room redrawn 2x (near-tied howl frequencies)
+beat4_solo_t2_13,beat4,fader,1,2294.2,8.94,50.9,2293.0,0.000,ok,overshoot 0.36 dB; walk left only 2.3 dB of headroom at the start (need 3); fell back to fader
+beat4_solo_t2_14,beat4,fader,1,1724.8,8.93,68.1,1722.7,0.224,ok,overshoot 0.47 dB
+beat4_solo_t2_15,beat4,fader,1,143.5,8.84,36.9,144.5,0.423,ok,overshoot 1.13 dB; room redrawn 1x (near-tied howl frequencies)
+beat4_solo_t2_16,beat4,fader,1,110.9,8.85,35.0,113.3,0.395,ok,overshoot 1.07 dB; room redrawn 1x (near-tied howl frequencies)
+beat4_solo_t2_17,beat4,fader,1,4759.6,8.92,62.2,4757.8,0.172,ok,overshoot 0.52 dB; walk left only 3.0 dB of headroom at the start (need 3); fell back to fader
+beat4_solo_t2_20,beat4,fader,1,1169.8,8.94,57.4,1168.0,0.190,ok,overshoot 0.35 dB
+beat4_solo_t2_21,beat4,walk,1,453.0,12.40,55.1,453.1,0.110,ok,overshoot 0.45 dB; walk MSG 2.2->-2.0 dB; howl at onset 4219.8 Hz
+beat4_solo_t2_22,beat4,fader,1,756.9,8.87,63.1,757.8,0.456,ok,overshoot 0.87 dB
+beat4_solo_t2_23,beat4,fader,1,451.4,8.87,50.5,453.1,0.369,ok,overshoot 0.87 dB
+beat4_solo_t2_24,beat4,fader,1,1073.6,8.89,65.3,1074.2,0.348,ok,overshoot 0.74 dB
+beat4_solo_t2_25,beat4,fader,1,121.4,8.92,8.7,121.1,0.000,no_howl,overshoot 0.56 dB
+beat4_solo_t2_26,beat4,fader,1,1788.2,8.92,70.5,1789.1,0.310,ok,overshoot 0.54 dB
+beat4_solo_t2_27,beat4,fader,1,3750.8,8.92,66.7,3750.0,0.227,ok,overshoot 0.52 dB
+beat4_solo_t3_00,beat4,walk,1,5512.6,13.80,80.6,5511.7,0.282,ok,overshoot 0.64 dB; walk MSG 3.6->-3.5 dB; howl at onset 5512.9 Hz
+beat4_solo_t3_01,beat4,fader,1,2797.1,8.93,69.4,2796.9,0.283,ok,overshoot 0.48 dB
+beat4_solo_t3_02,beat4,fader,1,1725.0,8.92,61.9,1726.6,0.233,ok,overshoot 0.55 dB
+beat4_solo_t3_03,beat4,walk,1,4686.0,10.60,72.9,4687.5,0.058,ok,overshoot 0.73 dB; walk MSG 3.5->-1.1 dB; howl at onset 3651.2 Hz
+beat4_solo_t3_04,beat4,fader,1,283.3,8.91,45.5,281.2,0.386,ok,overshoot 0.61 dB; room redrawn 2x (near-tied howl frequencies)
+beat4_solo_t3_05,beat4,fader,1,5815.5,8.95,31.3,5816.4,0.000,ok,overshoot 0.34 dB; walk left only 1.4 dB of headroom at the start (need 3); fell back to fader
+beat4_solo_t3_06,beat4,walk,1,3503.6,10.80,19.7,5386.7,0.000,wrong_peak,overshoot 0.09 dB; walk MSG -1.9->-5.0 dB; howl at onset 3123.4 Hz; room redrawn 5x (near-tied howl frequencies)
+beat4_solo_t3_07,beat4,fader,1,439.1,8.94,51.9,437.5,0.272,ok,overshoot 0.39 dB; walk left only 2.3 dB of headroom at the start (need 3); fell back to fader; room redrawn 2x (near-tied howl frequencies)
+beat4_solo_t3_10,beat4,fader,1,103.9,8.90,38.5,105.5,0.378,ok,overshoot 0.65 dB; walk left only 2.5 dB of headroom at the start (need 3); fell back to fader; room redrawn 3x (near-tied howl frequencies)
+beat4_solo_t3_11,beat4,fader,1,1413.1,8.92,43.9,1414.1,0.000,ok,overshoot 0.52 dB; room redrawn 1x (near-tied howl frequencies)
+beat4_solo_t3_12,beat4,fader,1,197.5,8.83,48.5,199.2,0.210,ok,overshoot 1.27 dB
+beat4_solo_t3_13,beat4,fader,1,4911.8,8.85,80.2,4914.1,0.442,ok,overshoot 1.07 dB
+beat4_solo_t3_14,beat4,fader,1,2419.5,8.92,71.3,2418.0,0.308,ok,overshoot 0.55 dB
+beat4_solo_t3_15,beat4,fader,1,1298.0,8.92,61.3,1296.9,0.319,ok,overshoot 0.50 dB
+beat4_solo_t3_16,beat4,fader,1,6587.1,8.83,70.9,6585.9,0.447,ok,overshoot 1.25 dB
+beat4_solo_t3_17,beat4,fader,1,1676.3,8.93,69.2,1675.8,0.228,ok,overshoot 0.48 dB; walk left only 0.2 dB of headroom at the start (need 3); fell back to fader
+beat4_solo_t3_20,beat4,fader,1,348.4,8.92,46.4,347.7,0.403,ok,overshoot 0.55 dB
+beat4_solo_t3_21,beat4,fader,1,5749.2,8.88,72.7,5750.0,0.344,ok,overshoot 0.80 dB; walk left only 1.8 dB of headroom at the start (need 3); fell back to fader
+beat4_solo_t3_22,beat4,fader,1,320.2,8.91,47.1,320.3,0.122,ok,overshoot 0.56 dB; room redrawn 1x (near-tied howl frequencies)
+beat4_solo_t3_23,beat4,walk,1,4286.8,12.40,79.9,4285.2,0.197,ok,overshoot 0.58 dB; walk MSG 6.1->-1.8 dB; howl at onset 4693.9 Hz
+beat4_solo_t3_24,beat4,fader,1,377.8,8.95,56.4,378.9,0.194,ok,overshoot 0.34 dB; walk left only 2.9 dB of headroom at the start (need 3); fell back to fader; room redrawn 2x (near-tied howl frequencies)
+beat4_solo_t3_25,beat4,fader,1,4561.5,8.92,52.1,4562.5,0.000,ok,overshoot 0.54 dB; room redrawn 1x (near-tied howl frequencies)
+beat4_solo_t3_26,beat4,fader,1,4736.7,8.93,36.9,4738.3,0.000,ok,overshoot 0.46 dB; walk left only -0.3 dB of headroom at the start (need 3); fell back to fader
+beat4_solo_t3_27,beat4,fader,1,4267.8,8.93,47.8,4269.5,0.000,ok,overshoot 0.46 dB; walk left only 2.0 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat4_pair_00,beat4,fader,2,1312.9,8.94,48.0,1312.5,0.085,ok,overshoot 0.41 dB; room redrawn 1x (near-tied howl frequencies)
+beat4_pair_01,beat4,fader,2,4345.3,8.94,43.3,4343.8,0.000,ok,overshoot 0.41 dB; walk left only 2.1 dB of headroom at the start (need 3); fell back to fader
+beat4_pair_02,beat4,fader,2,566.0,8.95,55.8,566.4,0.239,ok,overshoot 0.35 dB; walk left only 0.2 dB of headroom at the start (need 3); fell back to fader
+beat4_pair_03,beat4,walk,2,1969.7,12.40,66.1,1968.8,0.337,ok,overshoot 1.21 dB; walk MSG -3.0->-7.3 dB; howl at onset 1803.1 Hz
+beat4_pair_04,beat4,fader,2,4639.5,8.88,78.0,4640.6,0.313,ok,overshoot 0.79 dB; room redrawn 3x (near-tied howl frequencies)
+beat4_pair_05,beat4,fader,2,129.2,8.90,42.6,128.9,0.360,ok,overshoot 0.64 dB
+beat4_pair_06,beat4,fader,2,769.0,8.93,31.2,769.5,0.000,ok,overshoot 0.46 dB
+beat4_pair_07,beat4,fader,2,1298.1,8.93,52.8,1296.9,0.012,ok,overshoot 0.45 dB
+beat4_pair_10,beat4,fader,2,3904.5,8.86,73.2,3902.3,0.412,ok,overshoot 0.94 dB; walk left only 2.1 dB of headroom at the start (need 3); fell back to fader
+beat4_pair_11,beat4,fader,2,5680.4,8.95,57.5,5679.7,0.000,ok,overshoot 0.34 dB; walk left only 2.1 dB of headroom at the start (need 3); fell back to fader
+beat4_pair_12,beat4,fader,2,2259.3,8.95,32.3,2261.7,0.000,ok,overshoot 0.31 dB; room redrawn 1x (near-tied howl frequencies)
+beat4_pair_13,beat4,fader,2,86.5,8.92,43.1,85.9,0.272,ok,overshoot 0.54 dB
+beat4_pair_14,beat4,walk,2,3048.6,14.00,78.3,3046.9,0.268,ok,overshoot 0.66 dB; walk MSG 7.9->-1.6 dB; howl at onset 3048.6 Hz
+beat4_pair_15,beat4,fader,2,132.8,8.87,43.5,132.8,0.382,ok,overshoot 0.88 dB; room redrawn 1x (near-tied howl frequencies)
+beat4_pair_16,beat4,fader,2,3437.0,8.86,74.3,3437.5,0.408,ok,overshoot 0.97 dB; room redrawn 1x (near-tied howl frequencies)
+beat4_pair_17,beat4,fader,2,3121.9,8.91,68.8,3121.1,0.313,ok,overshoot 0.62 dB; room redrawn 1x (near-tied howl frequencies)
+beat4_pair_20,beat4,fader,2,1171.2,8.82,46.0,1171.9,0.473,ok,overshoot 1.28 dB
+beat4_pair_21,beat4,fader,2,2424.8,8.93,43.1,2425.8,0.000,ok,overshoot 0.42 dB
+beat4_pair_22,beat4,fader,2,214.5,8.95,44.2,214.8,0.258,ok,overshoot 0.35 dB; room redrawn 1x (near-tied howl frequencies)
+beat4_pair_23,beat4,walk,2,1473.6,12.40,56.8,1472.7,0.201,ok,overshoot 0.56 dB; walk MSG -1.0->-5.4 dB; howl at onset 3587.3 Hz
+beat4_pair_24,beat4,fader,2,84.5,8.92,20.7,82.0,0.000,ok,overshoot 0.51 dB; room redrawn 1x (near-tied howl frequencies)
+beat4_pair_25,beat4,fader,2,3612.8,8.90,65.1,3613.3,0.296,ok,overshoot 0.67 dB
+beat4_pair_26,beat4,walk,2,1552.3,14.00,71.8,1550.8,0.154,ok,overshoot 0.38 dB; walk MSG 0.2->-3.5 dB; howl at onset 1552.3 Hz
+beat4_pair_27,beat4,fader,2,1744.4,8.91,49.4,1746.1,0.366,ok,overshoot 0.57 dB; walk left only 0.5 dB of headroom at the start (need 3); fell back to fader
+beat5_solo_t0_00,beat5,walk,1,2258.4,14.00,70.4,2257.8,0.226,ok,overshoot 0.50 dB; walk MSG 2.7->-2.2 dB; howl at onset 2258.4 Hz
+beat5_solo_t0_01,beat5,fader,1,2778.1,8.82,73.3,2777.3,0.454,ok,overshoot 1.28 dB; room redrawn 2x (near-tied howl frequencies)
+beat5_solo_t0_02,beat5,fader,1,3471.4,8.92,71.8,3472.7,0.317,ok,overshoot 0.56 dB; room redrawn 1x (near-tied howl frequencies)
+beat5_solo_t0_03,beat5,fader,1,124.3,8.91,35.0,125.0,0.350,ok,overshoot 0.56 dB
+beat5_solo_t0_04,beat5,fader,1,898.8,8.90,56.6,898.4,0.331,ok,overshoot 0.63 dB; room redrawn 1x (near-tied howl frequencies)
+beat5_solo_t0_05,beat5,fader,1,153.8,8.94,29.6,152.3,0.000,ok,overshoot 0.41 dB
+beat5_solo_t0_06,beat5,fader,1,685.0,8.92,51.6,683.6,0.329,ok,overshoot 0.54 dB; walk left only 0.8 dB of headroom at the start (need 3); fell back to fader
+beat5_solo_t0_07,beat5,walk,1,4478.2,12.20,81.0,4476.6,0.122,ok,overshoot 0.65 dB; walk MSG 0.6->-3.6 dB; howl at onset 219.1 Hz; room redrawn 3x (near-tied howl frequencies)
+beat5_solo_t0_10,beat5,fader,1,5378.3,8.88,67.7,5378.9,0.396,ok,overshoot 0.83 dB
+beat5_solo_t0_11,beat5,walk,1,3837.4,12.20,82.4,3835.9,0.313,ok,overshoot 0.47 dB; walk MSG 1.7->-3.9 dB; howl at onset 241.5 Hz
+beat5_solo_t0_12,beat5,walk,1,2590.9,13.80,63.6,2589.8,0.020,ok,overshoot 0.96 dB; walk MSG -3.5->-7.7 dB; howl at onset 2590.9 Hz; room redrawn 2x (near-tied howl frequencies)
+beat5_solo_t0_13,beat5,fader,1,498.9,8.92,47.3,500.0,0.322,ok,overshoot 0.54 dB; room redrawn 1x (near-tied howl frequencies)
+beat5_solo_t0_14,beat5,fader,1,2077.1,8.91,59.0,2078.1,0.326,ok,overshoot 0.60 dB
+beat5_solo_t0_15,beat5,fader,1,2685.0,8.94,50.8,2683.6,0.000,ok,overshoot 0.35 dB; walk left only 3.0 dB of headroom at the start (need 3); fell back to fader
+beat5_solo_t0_16,beat5,fader,1,602.6,8.92,48.9,605.5,0.324,ok,overshoot 0.53 dB
+beat5_solo_t0_17,beat5,fader,1,4047.7,8.94,42.2,4046.9,0.000,ok,overshoot 0.42 dB; walk left only 2.8 dB of headroom at the start (need 3); fell back to fader
+beat5_solo_t0_20,beat5,fader,1,5812.1,8.92,61.1,5812.5,0.000,ok,overshoot 0.53 dB
+beat5_solo_t0_21,beat5,fader,1,322.8,8.81,48.9,324.2,0.434,ok,overshoot 1.37 dB
+beat5_solo_t0_22,beat5,fader,1,1960.5,8.92,59.7,1960.9,0.330,ok,overshoot 0.52 dB; room redrawn 1x (near-tied howl frequencies)
+beat5_solo_t0_23,beat5,fader,1,273.0,8.95,40.6,269.5,0.153,ok,overshoot 0.34 dB; walk left only -0.0 dB of headroom at the start (need 3); fell back to fader; room redrawn 2x (near-tied howl frequencies)
+beat5_solo_t0_24,beat5,walk,1,1801.8,14.00,68.9,1800.8,0.214,ok,overshoot 0.90 dB; walk MSG 1.8->-4.6 dB; howl at onset 1801.8 Hz
+beat5_solo_t0_25,beat5,fader,1,588.1,8.92,52.0,585.9,0.336,ok,overshoot 0.56 dB
+beat5_solo_t0_26,beat5,walk,1,3377.4,12.40,77.0,3375.0,0.370,ok,overshoot 1.23 dB; walk MSG 2.7->-2.8 dB; howl at onset 693.4 Hz
+beat5_solo_t0_27,beat5,fader,1,1021.6,8.90,61.4,1023.4,0.363,ok,overshoot 0.66 dB; room redrawn 2x (near-tied howl frequencies)
+beat5_solo_t1_00,beat5,fader,1,1087.2,8.85,50.6,1085.9,0.382,ok,overshoot 1.09 dB; room redrawn 3x (near-tied howl frequencies)
+beat5_solo_t1_01,beat5,fader,1,3605.8,8.95,49.3,3605.5,0.000,ok,overshoot 0.33 dB
+beat5_solo_t1_02,beat5,fader,1,2436.2,8.91,62.6,2437.5,0.328,ok,overshoot 0.58 dB; room redrawn 1x (near-tied howl frequencies)
+beat5_solo_t1_03,beat5,fader,1,1660.6,8.93,57.9,1660.2,0.106,ok,overshoot 0.48 dB
+beat5_solo_t1_04,beat5,fader,1,4019.2,8.94,26.8,4019.5,0.000,ok,overshoot 0.36 dB
+beat5_solo_t1_05,beat5,fader,1,1312.0,8.89,56.9,1312.5,0.376,ok,overshoot 0.75 dB
+beat5_solo_t1_06,beat5,fader,1,2487.6,8.89,64.5,2488.3,0.345,ok,overshoot 0.76 dB
+beat5_solo_t1_07,beat5,fader,1,5511.5,8.92,55.5,5511.7,0.056,ok,overshoot 0.49 dB; room redrawn 2x (near-tied howl frequencies)
+beat5_solo_t1_10,beat5,walk,1,3503.2,12.40,70.4,3503.9,0.126,ok,overshoot 0.61 dB; walk MSG -1.0->-5.4 dB; howl at onset 4609.9 Hz
+beat5_solo_t1_11,beat5,fader,1,2161.9,8.94,40.6,2160.2,0.000,ok,overshoot 0.41 dB; walk left only -1.0 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat5_solo_t1_12,beat5,fader,1,239.2,8.92,14.4,2125.0,0.000,wrong_peak,overshoot 0.56 dB; walk left only 0.9 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat5_solo_t1_13,beat5,walk,1,1442.2,12.20,72.8,1441.4,0.427,ok,overshoot 1.02 dB; walk MSG 1.7->-4.9 dB; howl at onset 1720.3 Hz; room redrawn 1x (near-tied howl frequencies)
+beat5_solo_t1_14,beat5,fader,1,1897.8,8.93,63.7,1898.4,0.284,ok,overshoot 0.47 dB; walk left only 0.9 dB of headroom at the start (need 3); fell back to fader
+beat5_solo_t1_15,beat5,fader,1,1141.8,8.91,56.5,1140.6,0.229,ok,overshoot 0.59 dB; walk left only -0.4 dB of headroom at the start (need 3); fell back to fader
+beat5_solo_t1_16,beat5,walk,1,4166.3,12.40,71.8,4168.0,0.123,ok,overshoot 0.41 dB; walk MSG 7.8->1.0 dB; howl at onset 2881.4 Hz; room redrawn 5x (near-tied howl frequencies)
+beat5_solo_t1_17,beat5,fader,1,1666.1,8.89,57.1,1664.1,0.359,ok,overshoot 0.75 dB; room redrawn 2x (near-tied howl frequencies)
+beat5_solo_t1_20,beat5,fader,1,1819.3,8.85,62.5,1820.3,0.407,ok,overshoot 1.06 dB
+beat5_solo_t1_21,beat5,fader,1,4029.1,8.89,56.4,4027.3,0.001,ok,overshoot 0.71 dB
+beat5_solo_t1_22,beat5,fader,1,90.8,8.87,37.7,89.8,0.389,ok,overshoot 0.87 dB
+beat5_solo_t1_23,beat5,fader,1,3158.9,8.93,62.3,3160.2,0.310,ok,overshoot 0.43 dB; walk left only 0.3 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat5_solo_t1_24,beat5,fader,1,120.8,8.91,43.3,121.1,0.338,ok,overshoot 0.61 dB; room redrawn 2x (near-tied howl frequencies)
+beat5_solo_t1_25,beat5,fader,1,948.9,8.90,54.8,949.2,0.362,ok,overshoot 0.66 dB; room redrawn 3x (near-tied howl frequencies)
+beat5_solo_t1_26,beat5,walk,1,3913.5,14.00,56.4,3914.1,0.000,ok,overshoot 0.66 dB; walk MSG -0.5->-6.9 dB; howl at onset 3913.5 Hz
+beat5_solo_t1_27,beat5,fader,1,127.1,8.91,33.8,128.9,0.030,ok,overshoot 0.61 dB
+beat5_solo_t2_00,beat5,fader,1,364.8,8.86,49.9,363.3,0.325,ok,overshoot 0.94 dB
+beat5_solo_t2_01,beat5,fader,1,363.3,8.89,47.4,363.3,0.283,ok,overshoot 0.75 dB; room redrawn 5x (near-tied howl frequencies)
+beat5_solo_t2_02,beat5,walk,1,3832.0,10.80,73.8,3832.0,0.078,ok,overshoot 0.60 dB; walk MSG -0.5->-4.6 dB; howl at onset 2117.6 Hz; room redrawn 3x (near-tied howl frequencies)
+beat5_solo_t2_03,beat5,fader,1,90.6,8.91,43.8,89.8,0.154,ok,overshoot 0.56 dB
+beat5_solo_t2_04,beat5,walk,1,792.7,12.20,63.9,793.0,0.102,ok,overshoot 0.42 dB; walk MSG 1.3->-3.6 dB; howl at onset 3052.9 Hz
+beat5_solo_t2_05,beat5,fader,1,688.2,8.92,55.4,687.5,0.329,ok,overshoot 0.55 dB; room redrawn 1x (near-tied howl frequencies)
+beat5_solo_t2_06,beat5,walk,1,1001.5,10.60,54.1,1003.9,0.058,ok,overshoot 0.36 dB; walk MSG 0.1->-4.0 dB; howl at onset 4182.1 Hz
+beat5_solo_t2_07,beat5,fader,1,4327.5,8.91,71.2,4328.1,0.152,ok,overshoot 0.58 dB; walk left only 0.1 dB of headroom at the start (need 3); fell back to fader
+beat5_solo_t2_10,beat5,fader,1,3826.8,8.82,73.6,3824.2,0.451,ok,overshoot 1.29 dB
+beat5_solo_t2_11,beat5,fader,1,2534.1,8.90,69.6,2535.2,0.363,ok,overshoot 0.65 dB; room redrawn 2x (near-tied howl frequencies)
+beat5_solo_t2_12,beat5,fader,1,142.7,8.88,50.5,144.5,0.371,ok,overshoot 0.80 dB; walk left only -3.2 dB of headroom at the start (need 3); fell back to fader
+beat5_solo_t2_13,beat5,fader,1,1887.6,8.91,57.1,1886.7,0.353,ok,overshoot 0.62 dB; room redrawn 2x (near-tied howl frequencies)
+beat5_solo_t2_14,beat5,walk,1,3382.2,12.40,77.2,3382.8,0.329,ok,overshoot 0.69 dB; walk MSG 5.3->-0.0 dB; howl at onset 3088.0 Hz; room redrawn 1x (near-tied howl frequencies)
+beat5_solo_t2_15,beat5,walk,1,2043.9,14.00,58.8,2043.0,0.001,ok,overshoot 0.50 dB; walk MSG 5.0->-1.2 dB; howl at onset 2043.9 Hz
+beat5_solo_t2_16,beat5,walk,1,2859.6,12.40,78.7,2859.4,0.197,ok,overshoot 0.52 dB; walk MSG 1.3->-2.3 dB; howl at onset 279.9 Hz; room redrawn 1x (near-tied howl frequencies)
+beat5_solo_t2_17,beat5,fader,1,1958.3,8.94,61.9,1957.0,0.291,ok,overshoot 0.37 dB
+beat5_solo_t2_20,beat5,fader,1,1282.6,8.86,53.7,1281.2,0.417,ok,overshoot 0.95 dB
+beat5_solo_t2_21,beat5,fader,1,618.9,8.87,41.8,621.1,0.367,ok,overshoot 0.87 dB; room redrawn 1x (near-tied howl frequencies)
+beat5_solo_t2_22,beat5,fader,1,345.2,8.94,50.1,343.8,0.146,ok,overshoot 0.35 dB; walk left only 2.5 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat5_solo_t2_23,beat5,fader,1,4633.6,8.91,80.2,4632.8,0.342,ok,overshoot 0.58 dB
+beat5_solo_t2_24,beat5,walk,1,1503.4,12.40,63.9,1503.9,0.093,ok,overshoot 0.54 dB; walk MSG 0.8->-3.1 dB; howl at onset 5816.0 Hz
+beat5_solo_t2_25,beat5,fader,1,4516.7,8.92,78.3,4519.5,0.241,ok,overshoot 0.50 dB; room redrawn 1x (near-tied howl frequencies)
+beat5_solo_t2_26,beat5,walk,1,401.9,12.20,56.2,402.3,0.303,ok,overshoot 0.61 dB; walk MSG 8.1->-1.5 dB; howl at onset 2504.0 Hz; room redrawn 2x (near-tied howl frequencies)
+beat5_solo_t2_27,beat5,fader,1,3371.6,8.90,60.1,3371.1,0.029,ok,overshoot 0.67 dB; room redrawn 2x (near-tied howl frequencies)
+beat5_solo_t3_00,beat5,fader,1,4706.3,8.92,74.1,4707.0,0.202,ok,overshoot 0.53 dB; room redrawn 1x (near-tied howl frequencies)
+beat5_solo_t3_01,beat5,fader,1,168.7,8.94,16.4,168.0,0.000,ok,overshoot 0.38 dB
+beat5_solo_t3_02,beat5,fader,1,2119.7,8.86,64.7,2121.1,0.381,ok,overshoot 0.96 dB
+beat5_solo_t3_03,beat5,fader,1,3918.9,8.91,54.5,3918.0,0.000,ok,overshoot 0.56 dB
+beat5_solo_t3_04,beat5,fader,1,3882.6,8.89,74.5,3882.8,0.371,ok,overshoot 0.74 dB; room redrawn 1x (near-tied howl frequencies)
+beat5_solo_t3_05,beat5,fader,1,3272.6,8.91,52.0,3273.4,0.000,ok,overshoot 0.62 dB; walk left only 1.6 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat5_solo_t3_06,beat5,fader,1,1455.8,8.93,51.5,1453.1,0.065,ok,overshoot 0.45 dB; walk left only 2.4 dB of headroom at the start (need 3); fell back to fader
+beat5_solo_t3_07,beat5,fader,1,1484.6,8.95,27.4,1484.4,0.000,ok,overshoot 0.30 dB
+beat5_solo_t3_10,beat5,fader,1,1798.2,8.94,57.5,1796.9,0.204,ok,overshoot 0.42 dB; walk left only 0.9 dB of headroom at the start (need 3); fell back to fader
+beat5_solo_t3_11,beat5,fader,1,3320.2,8.92,69.0,3320.3,0.315,ok,overshoot 0.53 dB; room redrawn 5x (near-tied howl frequencies)
+beat5_solo_t3_12,beat5,fader,1,141.8,8.90,38.5,144.5,0.339,ok,overshoot 0.70 dB; walk left only -1.0 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat5_solo_t3_13,beat5,walk,1,3441.8,12.40,53.5,3441.4,0.000,ok,overshoot 0.72 dB; walk MSG 0.1->-4.3 dB; howl at onset 3814.7 Hz; room redrawn 3x (near-tied howl frequencies)
+beat5_solo_t3_14,beat5,fader,1,4720.8,8.94,78.9,4718.8,0.272,ok,overshoot 0.36 dB
+beat5_solo_t3_15,beat5,fader,1,267.3,8.92,45.2,265.6,0.317,ok,overshoot 0.52 dB; room redrawn 2x (near-tied howl frequencies)
+beat5_solo_t3_16,beat5,fader,1,3827.8,8.88,73.6,3828.1,0.370,ok,overshoot 0.82 dB
+beat5_solo_t3_17,beat5,fader,1,1731.2,8.92,49.4,1730.5,0.001,ok,overshoot 0.55 dB; walk left only -1.2 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat5_solo_t3_20,beat5,walk,1,2397.6,10.80,52.0,2398.4,0.000,ok,overshoot 0.32 dB; walk MSG 2.4->-1.7 dB; howl at onset 4356.7 Hz; room redrawn 4x (near-tied howl frequencies)
+beat5_solo_t3_21,beat5,fader,1,2829.5,8.86,66.4,2828.1,0.415,ok,overshoot 1.01 dB; walk left only 1.3 dB of headroom at the start (need 3); fell back to fader
+beat5_solo_t3_22,beat5,fader,1,145.7,8.86,39.9,148.4,0.208,ok,overshoot 0.94 dB; room redrawn 2x (near-tied howl frequencies)
+beat5_solo_t3_23,beat5,fader,1,2224.0,8.94,50.7,2226.6,0.023,ok,overshoot 0.40 dB; room redrawn 2x (near-tied howl frequencies)
+beat5_solo_t3_24,beat5,fader,1,176.5,8.88,40.6,175.8,0.058,ok,overshoot 0.85 dB
+beat5_solo_t3_25,beat5,fader,1,1826.7,8.88,62.1,1828.1,0.403,ok,overshoot 0.84 dB; room redrawn 1x (near-tied howl frequencies)
+beat5_solo_t3_26,beat5,fader,1,256.4,8.90,49.1,257.8,0.362,ok,overshoot 0.64 dB
+beat5_solo_t3_27,beat5,fader,1,1769.1,8.91,63.1,1769.5,0.235,ok,overshoot 0.57 dB
+beat5_solo_t4_00,beat5,fader,1,2204.2,8.91,54.9,2203.1,0.348,ok,overshoot 0.60 dB; room redrawn 1x (near-tied howl frequencies)
+beat5_solo_t4_01,beat5,fader,1,2883.9,8.91,60.2,2882.8,0.223,ok,overshoot 0.57 dB
+beat5_solo_t4_02,beat5,fader,1,7157.8,8.95,63.8,7156.2,0.052,ok,overshoot 0.34 dB; room redrawn 1x (near-tied howl frequencies)
+beat5_solo_t4_03,beat5,fader,1,96.2,8.94,44.2,97.7,0.063,ok,overshoot 0.38 dB; walk left only 1.8 dB of headroom at the start (need 3); fell back to fader
+beat5_solo_t4_04,beat5,fader,1,120.3,8.91,38.8,117.2,0.236,ok,overshoot 0.62 dB
+beat5_solo_t4_05,beat5,fader,1,787.7,8.95,48.4,789.1,0.282,ok,overshoot 0.33 dB
+beat5_solo_t4_06,beat5,fader,1,1550.2,8.94,27.1,1550.8,0.000,ok,overshoot 0.37 dB; walk left only 1.7 dB of headroom at the start (need 3); fell back to fader
+beat5_solo_t4_07,beat5,fader,1,318.6,8.91,37.5,320.3,0.177,ok,overshoot 0.56 dB; room redrawn 2x (near-tied howl frequencies)
+beat5_solo_t4_10,beat5,fader,1,497.9,8.88,44.4,500.0,0.388,ok,overshoot 0.79 dB
+beat5_solo_t4_11,beat5,fader,1,1124.8,8.95,50.3,1125.0,0.176,ok,overshoot 0.30 dB
+beat5_solo_t4_12,beat5,walk,1,4122.7,12.20,55.9,4121.1,0.000,ok,overshoot 0.53 dB; walk MSG -0.0->-4.3 dB; howl at onset 1179.6 Hz
+beat5_solo_t4_13,beat5,fader,1,1195.5,8.95,52.2,1195.3,0.263,ok,overshoot 0.30 dB; walk left only 2.0 dB of headroom at the start (need 3); fell back to fader; room redrawn 5x (near-tied howl frequencies)
+beat5_solo_t4_14,beat5,fader,1,1627.0,8.95,37.8,1625.0,0.000,ok,overshoot 0.32 dB
+beat5_solo_t4_15,beat5,fader,1,5110.2,8.92,53.0,5109.4,0.000,ok,overshoot 0.51 dB
+beat5_solo_t4_16,beat5,fader,1,428.4,8.94,21.9,1179.7,0.000,wrong_peak,overshoot 0.37 dB; walk left only 1.3 dB of headroom at the start (need 3); fell back to fader; room redrawn 2x (near-tied howl frequencies)
+beat5_solo_t4_17,beat5,fader,1,362.1,8.95,34.6,363.3,0.000,ok,overshoot 0.31 dB; walk left only 1.8 dB of headroom at the start (need 3); fell back to fader
+beat5_solo_t4_20,beat5,fader,1,323.5,8.93,32.8,324.2,0.000,ok,overshoot 0.45 dB
+beat5_solo_t4_21,beat5,fader,1,955.4,8.89,52.5,957.0,0.350,ok,overshoot 0.73 dB; room redrawn 1x (near-tied howl frequencies)
+beat5_solo_t4_22,beat5,fader,1,122.6,8.91,18.6,121.1,0.000,ok,overshoot 0.61 dB
+beat5_solo_t4_23,beat5,fader,1,1101.6,8.94,47.2,1101.6,0.276,ok,overshoot 0.38 dB; room redrawn 3x (near-tied howl frequencies)
+beat5_solo_t4_24,beat5,fader,1,911.8,8.94,32.6,910.2,0.000,ok,overshoot 0.37 dB; room redrawn 2x (near-tied howl frequencies)
+beat5_solo_t4_25,beat5,fader,1,372.6,8.92,19.5,371.1,0.000,ok,overshoot 0.51 dB
+beat5_solo_t4_26,beat5,fader,1,3762.6,8.92,61.2,3761.7,0.303,ok,overshoot 0.51 dB; room redrawn 1x (near-tied howl frequencies)
+beat5_solo_t4_27,beat5,fader,1,2108.8,8.94,53.3,2109.4,0.168,ok,overshoot 0.37 dB
+beat5_pair_00,beat5,fader,2,6186.8,8.92,61.5,6187.5,0.174,ok,overshoot 0.55 dB
+beat5_pair_01,beat5,fader,2,768.9,8.92,53.9,769.5,0.230,ok,overshoot 0.56 dB; room redrawn 2x (near-tied howl frequencies)
+beat5_pair_02,beat5,fader,2,2393.5,8.88,57.1,2394.5,0.381,ok,overshoot 0.80 dB; room redrawn 4x (near-tied howl frequencies)
+beat5_pair_03,beat5,fader,2,2197.9,8.93,40.4,2195.3,0.000,ok,overshoot 0.45 dB; walk left only 1.3 dB of headroom at the start (need 3); fell back to fader
+beat5_pair_04,beat5,fader,2,155.2,8.85,40.7,156.2,0.281,ok,overshoot 1.08 dB
+beat5_pair_05,beat5,fader,2,75.3,8.90,23.5,74.2,0.078,ok,overshoot 0.64 dB; walk left only 1.9 dB of headroom at the start (need 3); fell back to fader; room redrawn 4x (near-tied howl frequencies)
+beat5_pair_06,beat5,walk,2,481.5,10.80,58.2,480.5,0.197,ok,overshoot 0.39 dB; walk MSG 2.8->-1.3 dB; howl at onset 309.6 Hz; room redrawn 2x (near-tied howl frequencies)
+beat5_pair_07,beat5,fader,2,3344.9,8.90,51.8,3347.7,0.000,ok,overshoot 0.70 dB
+beat5_pair_10,beat5,fader,2,2846.2,8.93,63.1,2843.8,0.292,ok,overshoot 0.43 dB; room redrawn 5x (near-tied howl frequencies)
+beat5_pair_11,beat5,walk,2,4346.0,14.00,86.1,4347.7,0.311,ok,overshoot 0.66 dB; walk MSG 6.6->0.0 dB; howl at onset 4346.0 Hz
+beat5_pair_12,beat5,fader,2,1147.7,8.90,58.7,1148.4,0.266,ok,overshoot 0.69 dB
+beat5_pair_13,beat5,walk,2,4011.7,12.00,29.5,4011.7,0.000,ok,overshoot 0.33 dB; walk MSG 2.0->-1.8 dB; howl at onset 4731.9 Hz; room redrawn 2x (near-tied howl frequencies)
+beat5_pair_14,beat5,fader,2,4578.9,8.89,61.5,4578.1,0.377,ok,overshoot 0.77 dB; walk left only 0.8 dB of headroom at the start (need 3); fell back to fader
+beat5_pair_15,beat5,fader,2,669.7,8.93,45.0,671.9,0.032,ok,overshoot 0.43 dB; walk left only -1.2 dB of headroom at the start (need 3); fell back to fader
+beat5_pair_16,beat5,fader,2,1235.3,8.90,46.0,1234.4,0.301,ok,overshoot 0.67 dB; room redrawn 1x (near-tied howl frequencies)
+beat5_pair_17,beat5,fader,2,3386.7,8.90,62.6,3386.7,0.372,ok,overshoot 0.65 dB; walk left only 0.9 dB of headroom at the start (need 3); fell back to fader
+beat5_pair_20,beat5,fader,2,3133.8,8.93,66.3,3132.8,0.330,ok,overshoot 0.49 dB; walk left only 2.3 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat5_pair_21,beat5,fader,2,96.2,8.86,18.0,97.7,0.000,ok,overshoot 0.96 dB; walk left only 1.0 dB of headroom at the start (need 3); fell back to fader
+beat5_pair_22,beat5,fader,2,3183.8,8.95,50.7,3183.6,0.000,ok,overshoot 0.32 dB; walk left only 2.6 dB of headroom at the start (need 3); fell back to fader
+beat5_pair_23,beat5,walk,2,476.3,14.00,51.8,476.6,0.169,ok,overshoot 0.38 dB; walk MSG 6.3->-1.0 dB; howl at onset 476.3 Hz
+beat5_pair_24,beat5,fader,2,130.7,8.94,31.5,132.8,0.000,ok,overshoot 0.37 dB; walk left only 0.6 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat5_pair_25,beat5,fader,2,794.8,8.89,50.9,793.0,0.356,ok,overshoot 0.73 dB; room redrawn 1x (near-tied howl frequencies)
+beat5_pair_26,beat5,fader,2,1511.5,8.89,55.4,1511.7,0.223,ok,overshoot 0.72 dB; walk left only -0.1 dB of headroom at the start (need 3); fell back to fader
+beat5_pair_27,beat5,fader,2,4325.7,8.91,59.1,4324.2,0.316,ok,overshoot 0.61 dB; walk left only -0.4 dB of headroom at the start (need 3); fell back to fader
+beat6_solo_t0_00,beat6,fader,1,151.3,8.89,43.3,152.3,0.205,ok,overshoot 0.72 dB; walk left only 2.3 dB of headroom at the start (need 3); fell back to fader; room redrawn 5x (near-tied howl frequencies)
+beat6_solo_t0_01,beat6,walk,1,1625.9,14.00,71.6,1625.0,0.445,ok,overshoot 1.05 dB; walk MSG 0.1->-4.1 dB; howl at onset 1625.9 Hz; room redrawn 3x (near-tied howl frequencies)
+beat6_solo_t0_02,beat6,walk,1,3458.1,14.00,81.0,3457.0,0.333,ok,overshoot 0.95 dB; walk MSG 5.9->0.1 dB; howl at onset 3458.1 Hz; room redrawn 2x (near-tied howl frequencies)
+beat6_solo_t0_03,beat6,fader,1,1841.1,8.88,65.8,1839.8,0.355,ok,overshoot 0.84 dB
+beat6_solo_t0_04,beat6,fader,1,1988.7,8.91,46.4,1988.3,0.000,ok,overshoot 0.63 dB; walk left only 0.4 dB of headroom at the start (need 3); fell back to fader
+beat6_solo_t0_05,beat6,fader,1,778.8,8.94,49.8,777.3,0.293,ok,overshoot 0.41 dB; room redrawn 1x (near-tied howl frequencies)
+beat6_solo_t0_06,beat6,fader,1,2636.7,8.91,66.8,2636.7,0.347,ok,overshoot 0.61 dB
+beat6_solo_t0_07,beat6,fader,1,4943.4,8.94,55.9,4941.4,0.000,ok,overshoot 0.38 dB; walk left only 0.8 dB of headroom at the start (need 3); fell back to fader
+beat6_solo_t0_10,beat6,fader,1,2764.4,8.92,68.0,2765.6,0.338,ok,overshoot 0.51 dB; room redrawn 5x (near-tied howl frequencies)
+beat6_solo_t0_11,beat6,fader,1,5020.8,8.86,71.1,5023.4,0.410,ok,overshoot 0.98 dB; room redrawn 1x (near-tied howl frequencies)
+beat6_solo_t0_12,beat6,fader,1,2212.4,8.93,62.0,2210.9,0.136,ok,overshoot 0.42 dB; room redrawn 2x (near-tied howl frequencies)
+beat6_solo_t0_13,beat6,fader,1,2547.7,8.92,64.2,2546.9,0.334,ok,overshoot 0.50 dB; room redrawn 1x (near-tied howl frequencies)
+beat6_solo_t0_14,beat6,fader,1,5114.6,8.88,69.9,5113.3,0.380,ok,overshoot 0.82 dB
+beat6_solo_t0_15,beat6,fader,1,1169.9,8.93,28.9,1168.0,0.000,ok,overshoot 0.45 dB; walk left only 1.4 dB of headroom at the start (need 3); fell back to fader
+beat6_solo_t0_16,beat6,walk,1,1749.7,13.80,69.1,1750.0,0.341,ok,overshoot 0.84 dB; walk MSG 0.1->-4.5 dB; howl at onset 1749.7 Hz
+beat6_solo_t0_17,beat6,walk,1,5671.9,12.20,83.5,5671.9,0.424,ok,overshoot 1.28 dB; walk MSG 1.1->-3.5 dB; howl at onset 4412.8 Hz
+beat6_solo_t0_20,beat6,fader,1,2437.1,8.89,63.4,2437.5,0.376,ok,overshoot 0.72 dB; room redrawn 1x (near-tied howl frequencies)
+beat6_solo_t0_21,beat6,fader,1,513.3,8.88,50.1,511.7,0.407,ok,overshoot 0.81 dB; room redrawn 1x (near-tied howl frequencies)
+beat6_solo_t0_22,beat6,fader,1,4289.3,8.89,75.1,4289.1,0.420,ok,overshoot 0.74 dB
+beat6_solo_t0_23,beat6,fader,1,1254.9,8.95,60.5,1253.9,0.291,ok,overshoot 0.35 dB
+beat6_solo_t0_24,beat6,fader,1,1835.0,8.91,60.9,1835.9,0.327,ok,overshoot 0.57 dB
+beat6_solo_t0_25,beat6,fader,1,1185.9,8.91,54.3,1187.5,0.343,ok,overshoot 0.59 dB; room redrawn 1x (near-tied howl frequencies)
+beat6_solo_t0_26,beat6,fader,1,3571.9,8.92,55.0,3570.3,0.000,ok,overshoot 0.54 dB; walk left only 2.1 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat6_solo_t0_27,beat6,fader,1,1770.1,8.84,63.9,1769.5,0.428,ok,overshoot 1.12 dB; room redrawn 1x (near-tied howl frequencies)
+beat6_solo_t1_00,beat6,fader,1,94.1,8.89,56.2,93.8,0.384,ok,overshoot 0.74 dB
+beat6_solo_t1_01,beat6,fader,1,5670.0,8.90,71.2,5671.9,0.355,ok,overshoot 0.66 dB; room redrawn 1x (near-tied howl frequencies)
+beat6_solo_t1_02,beat6,fader,1,510.5,8.94,30.4,511.7,0.000,ok,overshoot 0.36 dB; room redrawn 1x (near-tied howl frequencies)
+beat6_solo_t1_03,beat6,walk,1,4121.2,10.80,82.9,4121.1,0.142,ok,overshoot 0.45 dB; walk MSG 1.4->-2.4 dB; howl at onset 1650.5 Hz
+beat6_solo_t1_04,beat6,fader,1,3995.0,8.91,71.7,3996.1,0.312,ok,overshoot 0.56 dB; room redrawn 2x (near-tied howl frequencies)
+beat6_solo_t1_05,beat6,fader,1,3493.8,8.94,34.6,3496.1,0.000,ok,overshoot 0.35 dB; room redrawn 1x (near-tied howl frequencies)
+beat6_solo_t1_06,beat6,walk,1,1465.7,12.40,71.0,1464.8,0.152,ok,overshoot 0.31 dB; walk MSG 3.3->-0.0 dB; howl at onset 5203.7 Hz
+beat6_solo_t1_07,beat6,fader,1,3519.0,8.93,36.7,3519.5,0.000,ok,overshoot 0.46 dB; walk left only 1.4 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat6_solo_t1_10,beat6,fader,1,3191.6,8.94,51.8,3191.4,0.000,ok,overshoot 0.35 dB; room redrawn 1x (near-tied howl frequencies)
+beat6_solo_t1_11,beat6,walk,1,4256.2,13.80,84.7,4257.8,0.273,ok,overshoot 1.48 dB; walk MSG -1.1->-5.8 dB; howl at onset 4256.1 Hz
+beat6_solo_t1_12,beat6,fader,1,248.6,8.83,46.2,250.0,0.421,ok,overshoot 1.21 dB
+beat6_solo_t1_13,beat6,fader,1,389.9,8.87,39.0,386.7,0.436,ok,overshoot 0.90 dB
+beat6_solo_t1_14,beat6,fader,1,4510.3,8.94,71.3,4507.8,0.160,ok,overshoot 0.38 dB; walk left only 2.6 dB of headroom at the start (need 3); fell back to fader
+beat6_solo_t1_15,beat6,fader,1,2632.0,8.88,70.3,2632.8,0.377,ok,overshoot 0.83 dB
+beat6_solo_t1_16,beat6,fader,1,5238.8,8.95,21.3,5238.3,0.000,ok,overshoot 0.33 dB; walk left only -1.0 dB of headroom at the start (need 3); fell back to fader
+beat6_solo_t1_17,beat6,fader,1,2958.7,8.91,60.4,2957.0,0.080,ok,overshoot 0.61 dB
+beat6_solo_t1_20,beat6,fader,1,3894.2,8.92,79.5,3894.5,0.311,ok,overshoot 0.53 dB
+beat6_solo_t1_21,beat6,fader,1,3896.6,8.93,75.1,3894.5,0.093,ok,overshoot 0.49 dB
+beat6_solo_t1_22,beat6,fader,1,4064.5,8.93,37.4,4066.4,0.000,ok,overshoot 0.47 dB
+beat6_solo_t1_23,beat6,fader,1,237.6,8.85,50.5,238.3,0.303,ok,overshoot 1.03 dB
+beat6_solo_t1_24,beat6,fader,1,2577.1,8.95,40.4,2578.1,0.000,ok,overshoot 0.32 dB; room redrawn 2x (near-tied howl frequencies)
+beat6_solo_t1_25,beat6,fader,1,3238.8,8.87,72.1,3238.3,0.385,ok,overshoot 0.92 dB; room redrawn 3x (near-tied howl frequencies)
+beat6_solo_t1_26,beat6,fader,1,5773.0,8.88,78.3,5773.4,0.389,ok,overshoot 0.80 dB
+beat6_solo_t1_27,beat6,walk,1,972.2,10.80,63.8,972.7,0.317,ok,overshoot 0.66 dB; walk MSG 0.7->-3.8 dB; howl at onset 789.6 Hz; room redrawn 1x (near-tied howl frequencies)
+beat6_solo_t2_00,beat6,walk,1,3888.5,12.20,83.6,3890.6,0.414,ok,overshoot 0.93 dB; walk MSG 3.2->-1.2 dB; howl at onset 4900.0 Hz
+beat6_solo_t2_01,beat6,fader,1,1647.6,8.85,68.4,1648.4,0.438,ok,overshoot 1.08 dB; room redrawn 2x (near-tied howl frequencies)
+beat6_solo_t2_02,beat6,fader,1,6813.0,8.82,77.2,6812.5,0.432,ok,overshoot 1.33 dB
+beat6_solo_t2_03,beat6,fader,1,3768.9,8.92,70.1,3769.5,0.324,ok,overshoot 0.52 dB
+beat6_solo_t2_04,beat6,fader,1,251.3,8.92,38.3,253.9,0.070,ok,overshoot 0.52 dB; walk left only 1.0 dB of headroom at the start (need 3); fell back to fader; room redrawn 3x (near-tied howl frequencies)
+beat6_solo_t2_05,beat6,fader,1,218.7,8.84,38.2,214.8,0.424,ok,overshoot 1.11 dB
+beat6_solo_t2_06,beat6,fader,1,3160.4,8.86,70.2,3160.2,0.410,ok,overshoot 0.94 dB; room redrawn 4x (near-tied howl frequencies)
+beat6_solo_t2_07,beat6,fader,1,4623.8,8.92,75.4,4625.0,0.290,ok,overshoot 0.50 dB; room redrawn 2x (near-tied howl frequencies)
+beat6_solo_t2_10,beat6,fader,1,2403.4,8.92,54.0,2402.3,0.000,ok,overshoot 0.50 dB
+beat6_solo_t2_11,beat6,fader,1,203.4,8.80,45.4,203.1,0.467,ok,overshoot 1.48 dB
+beat6_solo_t2_12,beat6,walk,1,3888.9,12.40,73.0,3890.6,0.013,ok,overshoot 0.41 dB; walk MSG -0.0->-4.9 dB; howl at onset 2014.6 Hz
+beat6_solo_t2_13,beat6,walk,1,3429.7,14.00,80.9,3429.7,0.285,ok,overshoot 0.52 dB; walk MSG 1.8->-2.7 dB; howl at onset 3429.7 Hz; room redrawn 1x (near-tied howl frequencies)
+beat6_solo_t2_14,beat6,fader,1,711.3,8.93,47.2,710.9,0.054,ok,overshoot 0.44 dB; walk left only 2.8 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat6_solo_t2_15,beat6,fader,1,145.1,8.95,25.3,144.5,0.000,ok,overshoot 0.32 dB
+beat6_solo_t2_16,beat6,fader,1,371.0,8.91,41.4,371.1,0.357,ok,overshoot 0.61 dB; room redrawn 1x (near-tied howl frequencies)
+beat6_solo_t2_17,beat6,fader,1,2118.8,8.86,68.0,2121.1,0.430,ok,overshoot 0.99 dB; room redrawn 2x (near-tied howl frequencies)
+beat6_solo_t2_20,beat6,fader,1,6152.2,8.92,71.3,6152.3,0.340,ok,overshoot 0.51 dB; walk left only 3.0 dB of headroom at the start (need 3); fell back to fader
+beat6_solo_t2_21,beat6,fader,1,1638.3,8.87,62.0,1640.6,0.419,ok,overshoot 0.88 dB; room redrawn 1x (near-tied howl frequencies)
+beat6_solo_t2_22,beat6,fader,1,354.4,8.91,49.5,355.5,0.020,ok,overshoot 0.60 dB
+beat6_solo_t2_23,beat6,fader,1,4463.2,8.95,74.8,4464.8,0.272,ok,overshoot 0.32 dB; room redrawn 2x (near-tied howl frequencies)
+beat6_solo_t2_24,beat6,fader,1,5714.7,8.87,70.5,5714.8,0.322,ok,overshoot 0.88 dB; walk left only 2.4 dB of headroom at the start (need 3); fell back to fader; room redrawn 4x (near-tied howl frequencies)
+beat6_solo_t2_25,beat6,walk,1,3096.1,12.40,82.2,3093.8,0.450,ok,overshoot 1.50 dB; walk MSG 1.2->-3.4 dB; howl at onset 3374.5 Hz
+beat6_solo_t2_26,beat6,fader,1,353.9,8.92,53.7,355.5,0.356,ok,overshoot 0.51 dB
+beat6_solo_t2_27,beat6,walk,1,3166.0,12.00,85.5,3164.1,0.296,ok,overshoot 0.55 dB; walk MSG 7.1->-2.5 dB; howl at onset 5233.3 Hz; room redrawn 3x (near-tied howl frequencies)
+beat6_solo_t3_00,beat6,fader,1,640.8,8.91,46.2,640.6,0.338,ok,overshoot 0.63 dB
+beat6_solo_t3_01,beat6,fader,1,585.1,8.91,34.0,585.9,0.254,ok,overshoot 0.57 dB; room redrawn 2x (near-tied howl frequencies)
+beat6_solo_t3_02,beat6,fader,1,1483.1,8.87,50.6,1484.4,0.414,ok,overshoot 0.93 dB
+beat6_solo_t3_03,beat6,fader,1,193.8,8.93,34.6,191.4,0.276,ok,overshoot 0.48 dB; room redrawn 1x (near-tied howl frequencies)
+beat6_solo_t3_04,beat6,fader,1,394.0,8.90,37.2,394.5,0.343,ok,overshoot 0.69 dB; walk left only -1.9 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat6_solo_t3_05,beat6,fader,1,1169.6,8.91,50.4,1168.0,0.322,ok,overshoot 0.58 dB
+beat6_solo_t3_06,beat6,fader,1,173.0,8.86,51.2,171.9,0.413,ok,overshoot 1.02 dB; walk left only 0.3 dB of headroom at the start (need 3); fell back to fader
+beat6_solo_t3_07,beat6,fader,1,245.8,8.94,32.4,246.1,0.263,ok,overshoot 0.39 dB; walk left only 0.7 dB of headroom at the start (need 3); fell back to fader
+beat6_solo_t3_10,beat6,fader,1,2143.7,8.90,56.7,2144.5,0.047,ok,overshoot 0.69 dB; room redrawn 1x (near-tied howl frequencies)
+beat6_solo_t3_11,beat6,fader,1,1148.4,8.90,54.2,1148.4,0.381,ok,overshoot 0.67 dB; room redrawn 2x (near-tied howl frequencies)
+beat6_solo_t3_12,beat6,walk,1,3175.9,13.80,72.5,3175.8,0.300,ok,overshoot 0.88 dB; walk MSG 0.9->-3.4 dB; howl at onset 3175.8 Hz; room redrawn 1x (near-tied howl frequencies)
+beat6_solo_t3_13,beat6,fader,1,2440.5,8.88,59.5,2441.4,0.259,ok,overshoot 0.80 dB; room redrawn 4x (near-tied howl frequencies)
+beat6_solo_t3_14,beat6,fader,1,3769.9,8.90,72.0,3769.5,0.341,ok,overshoot 0.67 dB; walk left only 2.8 dB of headroom at the start (need 3); fell back to fader
+beat6_solo_t3_15,beat6,fader,1,1375.9,8.90,52.5,1375.0,0.325,ok,overshoot 0.65 dB; room redrawn 1x (near-tied howl frequencies)
+beat6_solo_t3_16,beat6,fader,1,940.1,8.89,50.0,941.4,0.346,ok,overshoot 0.73 dB
+beat6_solo_t3_17,beat6,fader,1,276.7,8.92,46.8,277.3,0.301,ok,overshoot 0.51 dB; room redrawn 3x (near-tied howl frequencies)
+beat6_solo_t3_20,beat6,fader,1,106.5,8.89,51.2,105.5,0.063,ok,overshoot 0.71 dB
+beat6_solo_t3_21,beat6,fader,1,1557.3,8.93,47.7,1558.6,0.087,ok,overshoot 0.46 dB
+beat6_solo_t3_22,beat6,fader,1,6233.3,8.91,69.9,6234.4,0.327,ok,overshoot 0.62 dB; walk left only 1.6 dB of headroom at the start (need 3); fell back to fader
+beat6_solo_t3_23,beat6,fader,1,6745.2,8.95,48.8,6746.1,0.000,ok,overshoot 0.33 dB
+beat6_solo_t3_24,beat6,fader,1,603.9,8.87,43.8,605.5,0.411,ok,overshoot 0.93 dB; room redrawn 3x (near-tied howl frequencies)
+beat6_solo_t3_25,beat6,fader,1,685.0,8.91,49.0,683.6,0.345,ok,overshoot 0.61 dB; room redrawn 1x (near-tied howl frequencies)
+beat6_solo_t3_26,beat6,fader,1,112.2,8.93,31.4,113.3,0.000,ok,overshoot 0.48 dB; walk left only -0.6 dB of headroom at the start (need 3); fell back to fader; room redrawn 2x (near-tied howl frequencies)
+beat6_solo_t3_27,beat6,fader,1,3472.0,8.91,62.9,3472.7,0.180,ok,overshoot 0.58 dB; walk left only -0.3 dB of headroom at the start (need 3); fell back to fader
+beat6_pair_00,beat6,fader,2,89.2,8.89,43.6,89.8,0.000,ok,overshoot 0.71 dB; walk left only -3.1 dB of headroom at the start (need 3); fell back to fader
+beat6_pair_01,beat6,fader,2,5107.2,8.90,69.5,5105.5,0.316,ok,overshoot 0.66 dB
+beat6_pair_02,beat6,fader,2,142.5,8.82,49.1,140.6,0.115,ok,overshoot 1.31 dB; room redrawn 1x (near-tied howl frequencies)
+beat6_pair_03,beat6,fader,2,3392.8,8.94,47.0,3390.6,0.000,ok,overshoot 0.40 dB
+beat6_pair_04,beat6,walk,2,1315.9,12.20,71.3,1316.4,0.459,ok,overshoot 1.00 dB; walk MSG 4.4->-1.9 dB; howl at onset 945.2 Hz
+beat6_pair_05,beat6,fader,2,563.7,8.92,50.6,562.5,0.340,ok,overshoot 0.54 dB
+beat6_pair_06,beat6,walk,2,3556.4,11.60,77.4,3554.7,0.108,ok,overshoot 0.42 dB; walk MSG 0.7->-3.3 dB; howl at onset 2742.0 Hz
+beat6_pair_07,beat6,fader,2,3128.0,8.87,72.0,3128.9,0.400,ok,overshoot 0.88 dB; walk left only 0.7 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat6_pair_10,beat6,fader,2,718.0,8.94,48.1,718.8,0.171,ok,overshoot 0.35 dB
+beat6_pair_11,beat6,walk,2,6820.1,10.80,73.0,6820.3,0.009,ok,overshoot 0.57 dB; walk MSG 1.4->-2.6 dB; howl at onset 3224.5 Hz
+beat6_pair_12,beat6,fader,2,5782.2,8.84,69.2,5781.2,0.447,ok,overshoot 1.15 dB; room redrawn 1x (near-tied howl frequencies)
+beat6_pair_13,beat6,fader,2,5327.1,8.90,74.6,5328.1,0.340,ok,overshoot 0.67 dB
+beat6_pair_14,beat6,fader,2,131.3,8.89,33.6,132.8,0.364,ok,overshoot 0.78 dB; room redrawn 4x (near-tied howl frequencies)
+beat6_pair_15,beat6,fader,2,113.9,8.88,41.0,113.3,0.161,ok,overshoot 0.83 dB; room redrawn 1x (near-tied howl frequencies)
+beat6_pair_16,beat6,fader,2,4020.4,8.87,62.6,4019.5,0.356,ok,overshoot 0.89 dB; walk left only 2.8 dB of headroom at the start (need 3); fell back to fader
+beat6_pair_17,beat6,fader,2,1428.1,8.80,59.1,1425.8,0.508,ok,overshoot 1.48 dB
+beat6_pair_20,beat6,fader,2,6487.0,8.86,78.3,6488.3,0.337,ok,overshoot 0.95 dB; walk left only 1.0 dB of headroom at the start (need 3); fell back to fader
+beat6_pair_21,beat6,fader,2,64.3,8.86,28.6,62.5,0.000,ok,overshoot 0.96 dB; room redrawn 4x (near-tied howl frequencies)
+beat6_pair_22,beat6,fader,2,1474.4,8.92,54.1,1472.7,0.303,ok,overshoot 0.54 dB
+beat6_pair_23,beat6,fader,2,1636.0,8.94,52.8,1636.7,0.044,ok,overshoot 0.38 dB; walk left only 2.7 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat6_pair_24,beat6,walk,2,5133.2,12.20,80.0,5132.8,0.180,ok,overshoot 0.55 dB; walk MSG 2.0->-2.9 dB; howl at onset 2591.5 Hz
+beat6_pair_25,beat6,fader,2,2917.7,8.91,70.2,2918.0,0.313,ok,overshoot 0.59 dB; room redrawn 1x (near-tied howl frequencies)
+beat6_pair_26,beat6,fader,2,3301.4,8.84,71.0,3300.8,0.399,ok,overshoot 1.14 dB
+beat6_pair_27,beat6,fader,2,2141.8,8.92,71.6,2140.6,0.326,ok,overshoot 0.50 dB
+beat7_solo_t0_00,beat7,fader,1,3388.1,8.91,70.4,3386.7,0.256,ok,overshoot 0.57 dB; room redrawn 1x (near-tied howl frequencies)
+beat7_solo_t0_01,beat7,fader,1,135.4,8.92,40.0,136.7,0.000,ok,overshoot 0.50 dB; room redrawn 1x (near-tied howl frequencies)
+beat7_solo_t0_02,beat7,fader,1,4845.0,8.88,75.6,4843.8,0.392,ok,overshoot 0.84 dB
+beat7_solo_t0_03,beat7,fader,1,171.0,8.95,46.1,171.9,0.060,ok,overshoot 0.34 dB; room redrawn 2x (near-tied howl frequencies)
+beat7_solo_t0_04,beat7,walk,1,2719.0,10.80,78.4,2718.8,0.202,ok,overshoot 0.62 dB; walk MSG -0.8->-4.6 dB; howl at onset 1950.5 Hz
+beat7_solo_t0_05,beat7,fader,1,174.4,8.95,34.1,175.8,0.000,ok,overshoot 0.32 dB; room redrawn 1x (near-tied howl frequencies)
+beat7_solo_t0_06,beat7,fader,1,3016.2,8.91,68.2,3015.6,0.333,ok,overshoot 0.62 dB; room redrawn 2x (near-tied howl frequencies)
+beat7_solo_t0_07,beat7,fader,1,4628.9,8.85,78.1,4628.9,0.407,ok,overshoot 1.03 dB; walk left only 0.2 dB of headroom at the start (need 3); fell back to fader
+beat7_solo_t0_10,beat7,fader,1,144.6,8.98,21.9,976.6,0.000,wrong_peak,overshoot 0.13 dB; walk left only 1.2 dB of headroom at the start (need 3); fell back to fader; room redrawn 5x (near-tied howl frequencies)
+beat7_solo_t0_11,beat7,fader,1,528.4,8.94,54.9,527.3,0.273,ok,overshoot 0.41 dB; room redrawn 2x (near-tied howl frequencies)
+beat7_solo_t0_12,beat7,fader,1,697.9,8.92,50.5,695.3,0.044,ok,overshoot 0.53 dB
+beat7_solo_t0_13,beat7,walk,1,3921.8,14.00,81.7,3921.9,0.268,ok,overshoot 0.97 dB; walk MSG 0.8->-4.5 dB; howl at onset 3921.8 Hz
+beat7_solo_t0_14,beat7,fader,1,6768.2,8.94,79.3,6765.6,0.050,ok,overshoot 0.36 dB; room redrawn 2x (near-tied howl frequencies)
+beat7_solo_t0_15,beat7,fader,1,420.0,8.94,34.3,421.9,0.000,ok,overshoot 0.38 dB; walk left only 2.6 dB of headroom at the start (need 3); fell back to fader
+beat7_solo_t0_16,beat7,fader,1,5374.6,8.95,23.7,5375.0,0.000,ok,overshoot 0.30 dB
+beat7_solo_t0_17,beat7,fader,1,4538.9,8.94,64.2,4539.1,0.001,ok,overshoot 0.38 dB
+beat7_solo_t0_20,beat7,fader,1,146.9,8.90,30.9,144.5,0.000,ok,overshoot 0.64 dB
+beat7_solo_t0_21,beat7,fader,1,3064.8,8.91,74.3,3066.4,0.343,ok,overshoot 0.58 dB; room redrawn 2x (near-tied howl frequencies)
+beat7_solo_t0_22,beat7,fader,1,2946.8,8.82,68.7,2945.3,0.459,ok,overshoot 1.31 dB
+beat7_solo_t0_23,beat7,fader,1,924.8,8.84,55.5,921.9,0.433,ok,overshoot 1.16 dB
+beat7_solo_t0_24,beat7,fader,1,931.5,8.95,47.9,929.7,0.177,ok,overshoot 0.33 dB; room redrawn 3x (near-tied howl frequencies)
+beat7_solo_t0_25,beat7,fader,1,2892.8,8.90,66.9,2890.6,0.324,ok,overshoot 0.69 dB; room redrawn 1x (near-tied howl frequencies)
+beat7_solo_t0_26,beat7,walk,1,2818.6,12.40,80.0,2820.3,0.320,ok,overshoot 1.19 dB; walk MSG -0.1->-4.7 dB; howl at onset 3863.0 Hz
+beat7_solo_t0_27,beat7,fader,1,199.8,8.92,37.6,199.2,0.000,ok,overshoot 0.51 dB; room redrawn 3x (near-tied howl frequencies)
+beat7_solo_t1_00,beat7,fader,1,4037.3,8.95,14.5,4039.1,0.000,ok,overshoot 0.35 dB; walk left only -0.8 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat7_solo_t1_01,beat7,fader,1,1838.2,8.94,56.9,1835.9,0.000,ok,overshoot 0.37 dB; walk left only 1.8 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat7_solo_t1_02,beat7,walk,1,4185.3,12.40,78.3,4187.5,0.396,ok,overshoot 1.17 dB; walk MSG 4.5->-1.9 dB; howl at onset 2969.4 Hz
+beat7_solo_t1_03,beat7,fader,1,1475.8,8.90,59.5,1476.6,0.153,ok,overshoot 0.67 dB; room redrawn 3x (near-tied howl frequencies)
+beat7_solo_t1_04,beat7,fader,1,1520.3,8.90,65.3,1519.5,0.340,ok,overshoot 0.70 dB; walk left only 2.4 dB of headroom at the start (need 3); fell back to fader; room redrawn 2x (near-tied howl frequencies)
+beat7_solo_t1_05,beat7,fader,1,3921.2,8.93,20.7,3921.9,0.000,ok,overshoot 0.43 dB; walk left only -0.3 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat7_solo_t1_06,beat7,fader,1,456.9,8.91,55.2,457.0,0.327,ok,overshoot 0.61 dB; room redrawn 1x (near-tied howl frequencies)
+beat7_solo_t1_07,beat7,fader,1,438.7,8.80,55.8,437.5,0.231,ok,overshoot 1.48 dB
+beat7_solo_t1_10,beat7,fader,1,401.2,8.94,56.9,402.3,0.262,ok,overshoot 0.38 dB
+beat7_solo_t1_11,beat7,fader,1,750.0,8.83,60.6,750.0,0.429,ok,overshoot 1.25 dB
+beat7_solo_t1_12,beat7,walk,1,2065.8,14.00,71.9,2066.4,0.165,ok,overshoot 0.60 dB; walk MSG -0.6->-4.6 dB; howl at onset 2065.8 Hz
+beat7_solo_t1_13,beat7,fader,1,86.8,8.95,14.9,128.9,0.000,wrong_peak,overshoot 0.33 dB; walk left only -0.0 dB of headroom at the start (need 3); fell back to fader; room redrawn 5x (near-tied howl frequencies)
+beat7_solo_t1_14,beat7,fader,1,115.9,8.93,28.2,117.2,0.000,ok,overshoot 0.44 dB; walk left only -2.7 dB of headroom at the start (need 3); fell back to fader
+beat7_solo_t1_15,beat7,walk,1,849.6,14.00,71.1,851.6,0.195,ok,overshoot 0.57 dB; walk MSG -0.1->-4.5 dB; howl at onset 849.6 Hz; room redrawn 1x (near-tied howl frequencies)
+beat7_solo_t1_16,beat7,fader,1,646.2,8.90,62.5,648.4,0.277,ok,overshoot 0.67 dB
+beat7_solo_t1_17,beat7,fader,1,167.4,8.91,15.5,168.0,0.000,ok,overshoot 0.63 dB; room redrawn 1x (near-tied howl frequencies)
+beat7_solo_t1_20,beat7,fader,1,1382.4,8.88,64.0,1382.8,0.360,ok,overshoot 0.78 dB; room redrawn 1x (near-tied howl frequencies)
+beat7_solo_t1_21,beat7,walk,1,3482.2,14.00,77.5,3480.5,0.268,ok,overshoot 0.89 dB; walk MSG 0.8->-5.4 dB; howl at onset 3482.2 Hz
+beat7_solo_t1_22,beat7,fader,1,2682.7,8.91,70.2,2683.6,0.326,ok,overshoot 0.60 dB; walk left only 1.5 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat7_solo_t1_23,beat7,fader,1,1214.9,8.86,63.7,1214.8,0.423,ok,overshoot 1.01 dB
+beat7_solo_t1_24,beat7,fader,1,4869.4,8.90,65.8,4867.2,0.092,ok,overshoot 0.66 dB; walk left only 2.1 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat7_solo_t1_25,beat7,walk,1,1105.1,12.40,65.7,1105.5,0.378,ok,overshoot 0.75 dB; walk MSG 3.3->-0.8 dB; howl at onset 2118.9 Hz
+beat7_solo_t1_26,beat7,fader,1,584.1,8.88,61.6,585.9,0.371,ok,overshoot 0.79 dB
+beat7_solo_t1_27,beat7,fader,1,1552.1,8.89,61.7,1550.8,0.266,ok,overshoot 0.74 dB
+beat7_solo_t2_00,beat7,fader,1,2974.2,8.91,39.7,2972.7,0.000,ok,overshoot 0.58 dB
+beat7_solo_t2_01,beat7,fader,1,809.4,8.95,29.8,808.6,0.000,ok,overshoot 0.31 dB; room redrawn 2x (near-tied howl frequencies)
+beat7_solo_t2_02,beat7,fader,1,2502.9,8.88,62.2,2503.9,0.362,ok,overshoot 0.78 dB
+beat7_solo_t2_03,beat7,walk,1,4301.3,12.40,81.7,4300.8,0.098,ok,overshoot 0.52 dB; walk MSG 5.5->1.1 dB; howl at onset 3094.7 Hz; room redrawn 3x (near-tied howl frequencies)
+beat7_solo_t2_04,beat7,fader,1,4007.3,8.92,71.1,4007.8,0.303,ok,overshoot 0.51 dB
+beat7_solo_t2_05,beat7,walk,1,1804.3,13.80,74.3,1804.7,0.107,ok,overshoot 0.82 dB; walk MSG -0.5->-5.1 dB; howl at onset 1804.4 Hz; room redrawn 1x (near-tied howl frequencies)
+beat7_solo_t2_06,beat7,fader,1,5726.0,8.92,71.3,5726.6,0.028,ok,overshoot 0.51 dB
+beat7_solo_t2_07,beat7,fader,1,1188.9,8.95,33.3,1187.5,0.000,ok,overshoot 0.35 dB; room redrawn 1x (near-tied howl frequencies)
+beat7_solo_t2_10,beat7,fader,1,2726.7,8.82,74.3,2726.6,0.437,ok,overshoot 1.30 dB
+beat7_solo_t2_11,beat7,fader,1,4251.7,8.92,73.3,4250.0,0.275,ok,overshoot 0.52 dB
+beat7_solo_t2_12,beat7,walk,1,1643.1,12.20,73.2,1644.5,0.158,ok,overshoot 0.33 dB; walk MSG 5.5->0.7 dB; howl at onset 3210.5 Hz; room redrawn 1x (near-tied howl frequencies)
+beat7_solo_t2_13,beat7,walk,1,3595.4,14.00,80.1,3597.7,0.205,ok,overshoot 0.43 dB; walk MSG 2.3->-1.5 dB; howl at onset 3595.4 Hz; room redrawn 3x (near-tied howl frequencies)
+beat7_solo_t2_14,beat7,walk,1,772.0,10.80,75.2,769.5,0.284,ok,overshoot 0.64 dB; walk MSG 6.5->0.4 dB; howl at onset 1768.6 Hz
+beat7_solo_t2_15,beat7,fader,1,352.4,8.88,57.3,351.6,0.185,ok,overshoot 0.79 dB; room redrawn 2x (near-tied howl frequencies)
+beat7_solo_t2_16,beat7,fader,1,678.8,8.94,50.9,679.7,0.000,ok,overshoot 0.39 dB; room redrawn 1x (near-tied howl frequencies)
+beat7_solo_t2_17,beat7,fader,1,1769.5,8.93,69.1,1769.5,0.195,ok,overshoot 0.46 dB; room redrawn 1x (near-tied howl frequencies)
+beat7_solo_t2_20,beat7,fader,1,4022.5,8.90,73.1,4023.4,0.340,ok,overshoot 0.65 dB
+beat7_solo_t2_21,beat7,fader,1,4375.2,8.88,79.2,4375.0,0.076,ok,overshoot 0.84 dB; walk left only 0.7 dB of headroom at the start (need 3); fell back to fader
+beat7_solo_t2_22,beat7,fader,1,113.8,8.93,47.0,113.3,0.012,ok,overshoot 0.48 dB; walk left only 1.3 dB of headroom at the start (need 3); fell back to fader; room redrawn 3x (near-tied howl frequencies)
+beat7_solo_t2_23,beat7,fader,1,6514.6,8.93,64.3,6515.6,0.000,ok,overshoot 0.42 dB; room redrawn 5x (near-tied howl frequencies)
+beat7_solo_t2_24,beat7,fader,1,5186.7,8.86,79.6,5187.5,0.386,ok,overshoot 1.01 dB; room redrawn 1x (near-tied howl frequencies)
+beat7_solo_t2_25,beat7,fader,1,135.4,8.91,57.9,136.7,0.205,ok,overshoot 0.61 dB
+beat7_solo_t2_26,beat7,fader,1,340.6,8.92,31.2,339.8,0.000,ok,overshoot 0.50 dB; walk left only 1.7 dB of headroom at the start (need 3); fell back to fader
+beat7_solo_t2_27,beat7,fader,1,3863.1,8.94,49.7,3863.3,0.000,ok,overshoot 0.36 dB; walk left only 2.0 dB of headroom at the start (need 3); fell back to fader; room redrawn 2x (near-tied howl frequencies)
+beat7_solo_t3_00,beat7,fader,1,1977.9,8.85,64.0,1976.6,0.384,ok,overshoot 1.08 dB
+beat7_solo_t3_01,beat7,fader,1,4424.4,8.94,77.0,4425.8,0.152,ok,overshoot 0.40 dB; room redrawn 2x (near-tied howl frequencies)
+beat7_solo_t3_02,beat7,walk,1,1480.1,12.20,75.7,1480.5,0.495,ok,overshoot 1.34 dB; walk MSG -0.2->-4.6 dB; howl at onset 1011.9 Hz
+beat7_solo_t3_03,beat7,fader,1,409.2,8.87,48.6,406.2,0.210,ok,overshoot 0.90 dB
+beat7_solo_t3_04,beat7,walk,1,3706.8,12.20,64.9,3707.0,0.000,ok,overshoot 0.43 dB; walk MSG -0.9->-4.7 dB; howl at onset 4571.2 Hz; room redrawn 2x (near-tied howl frequencies)
+beat7_solo_t3_05,beat7,walk,1,3702.6,14.00,79.5,3703.1,0.099,ok,overshoot 0.61 dB; walk MSG 4.6->-1.2 dB; howl at onset 3702.6 Hz; room redrawn 2x (near-tied howl frequencies)
+beat7_solo_t3_06,beat7,fader,1,682.5,8.89,70.1,683.6,0.330,ok,overshoot 0.76 dB; room redrawn 1x (near-tied howl frequencies)
+beat7_solo_t3_07,beat7,fader,1,5456.0,8.92,82.9,5457.0,0.310,ok,overshoot 0.54 dB
+beat7_solo_t3_10,beat7,fader,1,4542.7,8.93,37.4,4543.0,0.000,ok,overshoot 0.44 dB
+beat7_solo_t3_11,beat7,fader,1,3356.0,8.88,69.4,3355.5,0.110,ok,overshoot 0.84 dB; room redrawn 5x (near-tied howl frequencies)
+beat7_solo_t3_12,beat7,walk,1,2069.4,12.40,74.9,2070.3,0.174,ok,overshoot 0.72 dB; walk MSG 0.6->-3.6 dB; howl at onset 3856.7 Hz; room redrawn 1x (near-tied howl frequencies)
+beat7_solo_t3_13,beat7,fader,1,2815.2,8.91,67.3,2816.4,0.086,ok,overshoot 0.60 dB; walk left only 0.6 dB of headroom at the start (need 3); fell back to fader; room redrawn 3x (near-tied howl frequencies)
+beat7_solo_t3_14,beat7,fader,1,3833.1,8.91,74.2,3832.0,0.322,ok,overshoot 0.63 dB; walk left only 2.3 dB of headroom at the start (need 3); fell back to fader
+beat7_solo_t3_15,beat7,fader,1,132.7,8.91,43.6,132.8,0.217,ok,overshoot 0.57 dB; walk left only -1.1 dB of headroom at the start (need 3); fell back to fader
+beat7_solo_t3_16,beat7,fader,1,156.4,8.94,34.5,156.2,0.261,ok,overshoot 0.40 dB
+beat7_solo_t3_17,beat7,fader,1,290.7,8.83,53.3,289.1,0.397,ok,overshoot 1.22 dB
+beat7_solo_t3_20,beat7,fader,1,6889.5,8.95,80.5,6890.6,0.165,ok,overshoot 0.32 dB
+beat7_solo_t3_21,beat7,fader,1,866.3,8.92,44.2,867.2,0.000,ok,overshoot 0.55 dB; walk left only 0.9 dB of headroom at the start (need 3); fell back to fader
+beat7_solo_t3_22,beat7,fader,1,1513.5,8.92,67.2,1515.6,0.260,ok,overshoot 0.49 dB
+beat7_solo_t3_23,beat7,fader,1,2136.3,8.94,46.7,2136.7,0.000,ok,overshoot 0.35 dB; walk left only 2.0 dB of headroom at the start (need 3); fell back to fader
+beat7_solo_t3_24,beat7,fader,1,304.3,8.85,43.6,304.7,0.403,ok,overshoot 1.08 dB; room redrawn 1x (near-tied howl frequencies)
+beat7_solo_t3_25,beat7,fader,1,275.5,8.92,49.0,273.4,0.182,ok,overshoot 0.50 dB
+beat7_solo_t3_26,beat7,walk,1,3682.5,12.40,85.6,3679.7,0.356,ok,overshoot 0.94 dB; walk MSG -1.3->-5.9 dB; howl at onset 4301.8 Hz
+beat7_solo_t3_27,beat7,fader,1,6342.5,8.94,63.2,6343.8,0.000,ok,overshoot 0.36 dB; walk left only 1.3 dB of headroom at the start (need 3); fell back to fader
+beat7_solo_t4_00,beat7,fader,1,1111.6,8.88,49.6,1109.4,0.379,ok,overshoot 0.85 dB; room redrawn 1x (near-tied howl frequencies)
+beat7_solo_t4_01,beat7,fader,1,110.4,8.90,23.8,113.3,0.000,ok,overshoot 0.69 dB
+beat7_solo_t4_02,beat7,fader,1,3167.8,8.94,49.2,3168.0,0.000,ok,overshoot 0.36 dB
+beat7_solo_t4_03,beat7,walk,1,6459.6,12.40,93.2,6460.9,0.258,ok,overshoot 0.55 dB; walk MSG -0.4->-5.6 dB; howl at onset 2783.5 Hz
+beat7_solo_t4_04,beat7,fader,1,1254.4,8.87,51.6,1257.8,0.386,ok,overshoot 0.92 dB
+beat7_solo_t4_05,beat7,fader,1,100.0,8.91,32.2,97.7,0.000,ok,overshoot 0.60 dB; walk left only -0.3 dB of headroom at the start (need 3); fell back to fader; room redrawn 3x (near-tied howl frequencies)
+beat7_solo_t4_06,beat7,walk,1,2149.2,12.40,57.2,2148.4,0.000,ok,overshoot 0.36 dB; walk MSG 1.5->-2.1 dB; howl at onset 2755.3 Hz
+beat7_solo_t4_07,beat7,fader,1,3101.5,8.88,71.3,3101.6,0.373,ok,overshoot 0.79 dB
+beat7_solo_t4_10,beat7,fader,1,3670.5,8.94,49.8,3671.9,0.000,ok,overshoot 0.41 dB; walk left only 1.0 dB of headroom at the start (need 3); fell back to fader
+beat7_solo_t4_11,beat7,fader,1,142.4,8.86,52.9,144.5,0.101,ok,overshoot 1.01 dB; walk left only -0.8 dB of headroom at the start (need 3); fell back to fader
+beat7_solo_t4_12,beat7,fader,1,2048.9,8.88,73.3,2050.8,0.377,ok,overshoot 0.78 dB; room redrawn 1x (near-tied howl frequencies)
+beat7_solo_t4_13,beat7,walk,1,2548.3,12.40,64.7,2546.9,0.010,ok,overshoot 0.39 dB; walk MSG 0.4->-3.0 dB; howl at onset 3588.7 Hz; room redrawn 1x (near-tied howl frequencies)
+beat7_solo_t4_14,beat7,fader,1,4336.8,8.92,77.8,4339.8,0.295,ok,overshoot 0.49 dB
+beat7_solo_t4_15,beat7,fader,1,2819.1,8.91,67.5,2820.3,0.153,ok,overshoot 0.58 dB; walk left only -0.7 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat7_solo_t4_16,beat7,fader,1,1491.8,8.93,44.3,1492.2,0.000,ok,overshoot 0.44 dB
+beat7_solo_t4_17,beat7,fader,1,2933.5,8.86,75.0,2933.6,0.404,ok,overshoot 1.01 dB; room redrawn 1x (near-tied howl frequencies)
+beat7_solo_t4_20,beat7,fader,1,103.0,8.94,24.6,101.6,0.000,ok,overshoot 0.35 dB; walk left only 0.1 dB of headroom at the start (need 3); fell back to fader
+beat7_solo_t4_21,beat7,fader,1,721.1,8.96,65.1,718.8,0.231,ok,overshoot 0.28 dB; walk left only 2.6 dB of headroom at the start (need 3); fell back to fader; room redrawn 5x (near-tied howl frequencies)
+beat7_solo_t4_22,beat7,fader,1,3462.6,8.88,72.0,3460.9,0.383,ok,overshoot 0.80 dB; room redrawn 1x (near-tied howl frequencies)
+beat7_solo_t4_23,beat7,fader,1,93.4,8.88,30.1,93.8,0.000,ok,overshoot 0.85 dB
+beat7_solo_t4_24,beat7,walk,1,3595.7,14.00,70.3,3597.7,0.045,ok,overshoot 0.32 dB; walk MSG 5.7->-1.6 dB; howl at onset 3595.7 Hz; room redrawn 1x (near-tied howl frequencies)
+beat7_solo_t4_25,beat7,fader,1,513.7,8.91,43.5,515.6,0.000,ok,overshoot 0.62 dB; room redrawn 3x (near-tied howl frequencies)
+beat7_solo_t4_26,beat7,fader,1,155.6,8.87,42.0,156.2,0.182,ok,overshoot 0.87 dB
+beat7_solo_t4_27,beat7,fader,1,1388.2,8.93,51.2,6941.4,0.288,wrong_peak,overshoot 0.43 dB
+beat7_pair_00,beat7,fader,2,3434.3,8.94,69.5,3433.6,0.171,ok,overshoot 0.41 dB; walk left only 2.8 dB of headroom at the start (need 3); fell back to fader
+beat7_pair_01,beat7,fader,2,2084.1,8.92,60.0,2082.0,0.301,ok,overshoot 0.51 dB; room redrawn 1x (near-tied howl frequencies)
+beat7_pair_02,beat7,fader,2,2232.5,8.91,64.1,2230.5,0.324,ok,overshoot 0.60 dB
+beat7_pair_03,beat7,fader,2,4803.2,8.92,50.8,4804.7,0.000,ok,overshoot 0.52 dB; walk left only 0.7 dB of headroom at the start (need 3); fell back to fader
+beat7_pair_04,beat7,fader,2,5247.5,8.90,72.9,5246.1,0.173,ok,overshoot 0.65 dB
+beat7_pair_05,beat7,fader,2,382.1,8.92,48.3,382.8,0.291,ok,overshoot 0.53 dB
+beat7_pair_06,beat7,fader,2,4418.2,8.84,78.8,4418.0,0.389,ok,overshoot 1.18 dB
+beat7_pair_07,beat7,fader,2,1900.3,8.93,49.2,1898.4,0.000,ok,overshoot 0.42 dB; walk left only 0.4 dB of headroom at the start (need 3); fell back to fader
+beat7_pair_10,beat7,fader,2,2655.5,8.92,74.3,2656.2,0.293,ok,overshoot 0.56 dB
+beat7_pair_11,beat7,fader,2,2414.7,8.95,65.9,2414.1,0.127,ok,overshoot 0.33 dB; walk left only 2.7 dB of headroom at the start (need 3); fell back to fader; room redrawn 3x (near-tied howl frequencies)
+beat7_pair_12,beat7,fader,2,3314.6,8.90,59.3,3312.5,0.017,ok,overshoot 0.63 dB; room redrawn 1x (near-tied howl frequencies)
+beat7_pair_13,beat7,fader,2,6414.3,8.94,70.5,6414.1,0.152,ok,overshoot 0.35 dB; walk left only 2.1 dB of headroom at the start (need 3); fell back to fader
+beat7_pair_14,beat7,fader,2,2043.3,8.93,48.2,2043.0,0.000,ok,overshoot 0.42 dB; walk left only 2.8 dB of headroom at the start (need 3); fell back to fader
+beat7_pair_15,beat7,fader,2,1475.4,8.94,53.4,1472.7,0.022,ok,overshoot 0.39 dB; walk left only 0.6 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat7_pair_16,beat7,walk,2,77.4,13.80,20.7,74.2,0.000,ok,overshoot 0.61 dB; walk MSG -7.2->-12.0 dB; howl at onset 77.4 Hz; room redrawn 1x (near-tied howl frequencies)
+beat7_pair_17,beat7,walk,2,2888.1,14.00,68.3,2886.7,0.143,ok,overshoot 0.38 dB; walk MSG 4.5->-2.5 dB; howl at onset 2888.1 Hz
+beat7_pair_20,beat7,fader,2,2668.5,8.88,82.2,2668.0,0.256,ok,overshoot 0.84 dB; walk left only 2.9 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat7_pair_21,beat7,fader,2,2541.5,8.93,58.6,2543.0,0.243,ok,overshoot 0.47 dB; room redrawn 1x (near-tied howl frequencies)
+beat7_pair_22,beat7,fader,2,83.2,8.85,33.6,85.9,0.359,ok,overshoot 1.10 dB; room redrawn 1x (near-tied howl frequencies)
+beat7_pair_23,beat7,fader,2,154.0,8.85,30.4,152.3,0.000,ok,overshoot 1.07 dB; walk left only 2.8 dB of headroom at the start (need 3); fell back to fader
+beat7_pair_24,beat7,walk,2,945.0,12.40,57.5,945.3,0.048,ok,overshoot 0.51 dB; walk MSG -1.7->-5.6 dB; howl at onset 4914.2 Hz; room redrawn 1x (near-tied howl frequencies)
+beat7_pair_25,beat7,walk,2,5886.4,14.00,77.7,5886.7,0.168,ok,overshoot 0.78 dB; walk MSG 1.6->-3.8 dB; howl at onset 5886.4 Hz
+beat7_pair_26,beat7,fader,2,680.4,8.94,65.3,679.7,0.230,ok,overshoot 0.40 dB
+beat7_pair_27,beat7,fader,2,87.0,8.92,25.1,85.9,0.000,ok,overshoot 0.56 dB
+beat8_solo_t0_00,beat8,fader,1,1745.4,8.91,71.8,1746.1,0.338,ok,overshoot 0.60 dB
+beat8_solo_t0_01,beat8,fader,1,148.3,8.92,58.6,148.4,0.157,ok,overshoot 0.55 dB; walk left only 1.2 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t0_02,beat8,fader,1,1294.0,8.90,69.3,1293.0,0.380,ok,overshoot 0.70 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t0_03,beat8,fader,1,132.5,8.92,37.4,132.8,0.000,ok,overshoot 0.55 dB
+beat8_solo_t0_04,beat8,fader,1,1263.6,8.98,35.9,1265.6,0.000,ok,overshoot 0.15 dB; walk left only 1.9 dB of headroom at the start (need 3); fell back to fader; room redrawn 5x (near-tied howl frequencies)
+beat8_solo_t0_05,beat8,walk,1,3598.2,12.40,89.3,3597.7,0.213,ok,overshoot 0.59 dB; walk MSG 2.8->-3.4 dB; howl at onset 3569.8 Hz
+beat8_solo_t0_06,beat8,fader,1,1926.3,8.94,31.5,1925.8,0.000,ok,overshoot 0.38 dB
+beat8_solo_t0_07,beat8,fader,1,1972.3,8.95,46.4,1972.7,0.000,ok,overshoot 0.30 dB
+beat8_solo_t0_10,beat8,fader,1,5034.2,8.86,85.9,5035.2,0.334,ok,overshoot 0.97 dB
+beat8_solo_t0_11,beat8,fader,1,1921.3,8.87,80.9,1921.9,0.361,ok,overshoot 0.87 dB
+beat8_solo_t0_12,beat8,fader,1,3346.4,8.91,56.2,3347.7,0.000,ok,overshoot 0.56 dB
+beat8_solo_t0_13,beat8,fader,1,1704.0,8.90,73.8,1703.1,0.334,ok,overshoot 0.65 dB; walk left only 0.5 dB of headroom at the start (need 3); fell back to fader; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t0_14,beat8,fader,1,523.5,8.86,69.0,523.4,0.394,ok,overshoot 1.01 dB; walk left only 2.9 dB of headroom at the start (need 3); fell back to fader; room redrawn 3x (near-tied howl frequencies)
+beat8_solo_t0_15,beat8,walk,1,1341.5,12.40,72.6,1339.8,0.216,ok,overshoot 0.50 dB; walk MSG 2.2->-2.9 dB; howl at onset 2461.0 Hz; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t0_16,beat8,fader,1,3587.4,8.95,75.5,3585.9,0.132,ok,overshoot 0.31 dB; walk left only 1.1 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t0_17,beat8,fader,1,1391.6,8.94,67.7,1394.5,0.270,ok,overshoot 0.38 dB; walk left only 2.4 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t0_20,beat8,walk,1,4194.6,14.00,68.8,4195.3,0.028,ok,overshoot 1.28 dB; walk MSG 1.0->-3.8 dB; howl at onset 4194.6 Hz; room redrawn 3x (near-tied howl frequencies)
+beat8_solo_t0_21,beat8,fader,1,2104.0,8.91,78.6,2105.5,0.355,ok,overshoot 0.57 dB; room redrawn 4x (near-tied howl frequencies)
+beat8_solo_t0_22,beat8,fader,1,1924.0,8.94,35.4,1921.9,0.000,ok,overshoot 0.36 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t0_23,beat8,walk,1,1814.6,12.40,79.4,1812.5,0.196,ok,overshoot 0.65 dB; walk MSG 3.3->-1.8 dB; howl at onset 5566.4 Hz; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t0_24,beat8,walk,1,5481.8,12.20,83.5,5480.5,0.102,ok,overshoot 0.74 dB; walk MSG 1.1->-3.6 dB; howl at onset 1404.5 Hz
+beat8_solo_t0_25,beat8,walk,1,4745.3,11.80,91.1,4746.1,0.203,ok,overshoot 0.54 dB; walk MSG 3.3->-0.5 dB; howl at onset 2819.6 Hz
+beat8_solo_t0_26,beat8,walk,1,109.5,14.00,42.1,109.4,0.000,ok,overshoot 0.70 dB; walk MSG -1.1->-6.4 dB; howl at onset 109.5 Hz
+beat8_solo_t0_27,beat8,fader,1,3415.9,8.91,75.1,3418.0,0.376,ok,overshoot 0.57 dB
+beat8_solo_t1_00,beat8,fader,1,684.8,8.80,71.8,683.6,0.484,ok,overshoot 1.49 dB
+beat8_solo_t1_01,beat8,fader,1,5183.5,8.90,76.4,5183.6,0.227,ok,overshoot 0.65 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t1_02,beat8,walk,1,3417.9,12.40,77.4,3418.0,0.119,ok,overshoot 0.58 dB; walk MSG 1.3->-2.5 dB; howl at onset 2034.3 Hz; room redrawn 4x (near-tied howl frequencies)
+beat8_solo_t1_03,beat8,fader,1,1326.6,8.92,57.9,1328.1,0.209,ok,overshoot 0.51 dB
+beat8_solo_t1_04,beat8,walk,1,2509.3,12.40,74.9,2511.7,0.101,ok,overshoot 0.38 dB; walk MSG 1.9->-2.9 dB; howl at onset 780.7 Hz; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t1_05,beat8,fader,1,3602.7,8.90,53.9,3601.6,0.000,ok,overshoot 0.67 dB; walk left only 0.9 dB of headroom at the start (need 3); fell back to fader; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t1_06,beat8,fader,1,3446.4,8.91,78.5,3445.3,0.242,ok,overshoot 0.61 dB; walk left only 1.2 dB of headroom at the start (need 3); fell back to fader; room redrawn 3x (near-tied howl frequencies)
+beat8_solo_t1_07,beat8,fader,1,4897.4,8.91,82.0,4898.4,0.339,ok,overshoot 0.56 dB; walk left only 1.9 dB of headroom at the start (need 3); fell back to fader; room redrawn 5x (near-tied howl frequencies)
+beat8_solo_t1_10,beat8,fader,1,4646.1,8.92,82.2,4644.5,0.162,ok,overshoot 0.52 dB; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t1_11,beat8,fader,1,3222.4,8.90,78.8,3222.7,0.333,ok,overshoot 0.69 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t1_12,beat8,fader,1,2213.1,8.95,68.3,2210.9,0.270,ok,overshoot 0.34 dB; walk left only 2.2 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t1_13,beat8,fader,1,288.2,8.90,46.7,289.1,0.342,ok,overshoot 0.65 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t1_14,beat8,fader,1,1179.0,8.80,63.9,3535.2,0.475,wrong_peak,overshoot 1.49 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t1_15,beat8,fader,1,3364.7,8.94,78.6,3363.3,0.237,ok,overshoot 0.36 dB; walk left only 2.5 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t1_16,beat8,fader,1,1809.7,9.00,21.8,1652.3,0.000,wrong_peak,overshoot 0.00 dB; room redrawn 5x (near-tied howl frequencies)
+beat8_solo_t1_17,beat8,fader,1,117.5,8.90,57.7,117.2,0.364,ok,overshoot 0.67 dB
+beat8_solo_t1_20,beat8,walk,1,3451.2,13.80,75.2,3449.2,0.074,ok,overshoot 0.32 dB; walk MSG 6.9->-0.9 dB; howl at onset 3451.4 Hz
+beat8_solo_t1_21,beat8,fader,1,5797.0,8.93,56.7,5796.9,0.000,ok,overshoot 0.48 dB; walk left only 1.5 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t1_22,beat8,walk,1,3277.3,12.20,89.6,3277.3,0.250,ok,overshoot 0.54 dB; walk MSG 1.4->-2.9 dB; howl at onset 2958.4 Hz; room redrawn 5x (near-tied howl frequencies)
+beat8_solo_t1_23,beat8,fader,1,329.2,8.90,47.4,328.1,0.261,ok,overshoot 0.67 dB
+beat8_solo_t1_24,beat8,fader,1,1833.8,8.92,66.4,1832.0,0.116,ok,overshoot 0.52 dB; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t1_25,beat8,fader,1,365.8,8.89,49.2,363.3,0.321,ok,overshoot 0.74 dB
+beat8_solo_t1_26,beat8,fader,1,5222.6,8.82,89.5,5222.7,0.482,ok,overshoot 1.33 dB
+beat8_solo_t1_27,beat8,fader,1,838.8,8.92,50.8,839.8,0.154,ok,overshoot 0.52 dB; walk left only 0.4 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t2_00,beat8,fader,1,222.3,8.94,39.5,222.7,0.108,ok,overshoot 0.41 dB; walk left only -1.0 dB of headroom at the start (need 3); fell back to fader; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t2_01,beat8,fader,1,245.9,8.90,30.4,246.1,0.000,ok,overshoot 0.64 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t2_02,beat8,fader,1,1734.7,8.89,68.7,1734.4,0.208,ok,overshoot 0.74 dB
+beat8_solo_t2_03,beat8,fader,1,4750.2,8.93,79.0,4750.0,0.283,ok,overshoot 0.45 dB; walk left only 1.0 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t2_04,beat8,walk,1,722.9,13.80,65.7,722.7,0.377,ok,overshoot 0.74 dB; walk MSG 4.8->-2.2 dB; howl at onset 723.0 Hz; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t2_05,beat8,fader,1,408.0,8.93,41.6,406.2,0.182,ok,overshoot 0.49 dB
+beat8_solo_t2_06,beat8,fader,1,4481.3,8.82,80.8,4480.5,0.460,ok,overshoot 1.34 dB
+beat8_solo_t2_07,beat8,fader,1,4650.6,8.95,34.5,4652.3,0.000,ok,overshoot 0.33 dB; walk left only 0.8 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t2_10,beat8,fader,1,6012.7,8.94,75.9,6015.6,0.189,ok,overshoot 0.41 dB
+beat8_solo_t2_11,beat8,fader,1,123.0,8.85,55.3,121.1,0.399,ok,overshoot 1.06 dB
+beat8_solo_t2_12,beat8,fader,1,145.2,8.88,26.8,144.5,0.000,ok,overshoot 0.84 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t2_13,beat8,fader,1,3747.0,8.93,76.5,3746.1,0.182,ok,overshoot 0.42 dB; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t2_14,beat8,walk,1,2061.1,14.00,82.8,2062.5,0.241,ok,overshoot 0.49 dB; walk MSG 9.5->-0.3 dB; howl at onset 2061.1 Hz; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t2_15,beat8,fader,1,699.1,8.94,49.2,699.2,0.058,ok,overshoot 0.39 dB
+beat8_solo_t2_16,beat8,fader,1,3435.4,8.87,75.2,3437.5,0.213,ok,overshoot 0.86 dB
+beat8_solo_t2_17,beat8,fader,1,671.1,8.90,56.6,671.9,0.330,ok,overshoot 0.66 dB; room redrawn 5x (near-tied howl frequencies)
+beat8_solo_t2_20,beat8,fader,1,1197.0,8.91,67.0,1199.2,0.358,ok,overshoot 0.62 dB
+beat8_solo_t2_21,beat8,walk,1,3538.7,10.80,85.9,3539.1,0.229,ok,overshoot 0.71 dB; walk MSG 5.4->-1.9 dB; howl at onset 4299.3 Hz; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t2_22,beat8,fader,1,3852.0,8.82,84.8,3851.6,0.436,ok,overshoot 1.31 dB; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t2_23,beat8,fader,1,4922.0,8.87,77.9,4921.9,0.413,ok,overshoot 0.93 dB
+beat8_solo_t2_24,beat8,fader,1,463.2,8.95,21.5,460.9,0.000,ok,overshoot 0.33 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t2_25,beat8,fader,1,2548.5,8.88,73.0,2550.8,0.360,ok,overshoot 0.83 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t2_26,beat8,fader,1,3214.5,8.95,52.0,3214.8,0.000,ok,overshoot 0.31 dB; walk left only -0.7 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t2_27,beat8,fader,1,5070.1,8.92,80.4,5070.3,0.127,ok,overshoot 0.53 dB; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t3_00,beat8,fader,1,1730.4,8.94,66.5,1730.5,0.164,ok,overshoot 0.36 dB
+beat8_solo_t3_01,beat8,fader,1,148.1,8.88,49.4,148.4,0.039,ok,overshoot 0.78 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t3_02,beat8,fader,1,569.1,8.92,61.4,570.3,0.211,ok,overshoot 0.56 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t3_03,beat8,fader,1,462.4,8.89,45.9,460.9,0.359,ok,overshoot 0.78 dB
+beat8_solo_t3_04,beat8,fader,1,1651.1,8.92,73.9,1652.3,0.331,ok,overshoot 0.50 dB
+beat8_solo_t3_05,beat8,fader,1,3070.2,8.91,79.3,3070.3,0.141,ok,overshoot 0.60 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t3_06,beat8,fader,1,1482.1,8.93,68.3,1480.5,0.300,ok,overshoot 0.48 dB; walk left only 1.2 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t3_07,beat8,fader,1,1910.1,8.85,84.0,1910.2,0.444,ok,overshoot 1.06 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t3_10,beat8,fader,1,288.3,8.94,47.4,289.1,0.280,ok,overshoot 0.37 dB
+beat8_solo_t3_11,beat8,fader,1,509.1,8.94,37.1,511.7,0.000,ok,overshoot 0.39 dB; walk left only 2.2 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t3_12,beat8,walk,1,5590.4,14.00,87.2,5589.8,0.275,ok,overshoot 0.83 dB; walk MSG 4.3->-1.2 dB; howl at onset 5590.4 Hz
+beat8_solo_t3_13,beat8,fader,1,3227.3,8.91,79.1,3226.6,0.331,ok,overshoot 0.58 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t3_14,beat8,fader,1,1855.4,8.89,66.4,1855.5,0.390,ok,overshoot 0.78 dB
+beat8_solo_t3_15,beat8,walk,1,1732.1,14.00,80.0,1730.5,0.292,ok,overshoot 0.93 dB; walk MSG 4.4->-2.6 dB; howl at onset 1732.1 Hz
+beat8_solo_t3_16,beat8,fader,1,105.4,8.85,54.7,109.4,0.387,ok,overshoot 1.02 dB
+beat8_solo_t3_17,beat8,fader,1,4483.4,8.94,66.8,4484.4,0.000,ok,overshoot 0.38 dB; walk left only 1.5 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t3_20,beat8,fader,1,469.1,8.85,43.6,472.7,0.450,ok,overshoot 1.04 dB; room redrawn 3x (near-tied howl frequencies)
+beat8_solo_t3_21,beat8,fader,1,455.4,8.91,32.9,453.1,0.000,ok,overshoot 0.59 dB; walk left only -1.7 dB of headroom at the start (need 3); fell back to fader; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t3_22,beat8,fader,1,209.8,8.93,32.1,214.8,0.000,ok,overshoot 0.42 dB; walk left only 0.3 dB of headroom at the start (need 3); fell back to fader; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t3_23,beat8,fader,1,1458.3,8.88,60.8,1460.9,0.386,ok,overshoot 0.86 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t3_24,beat8,fader,1,1784.4,8.87,64.0,1785.2,0.385,ok,overshoot 0.86 dB
+beat8_solo_t3_25,beat8,fader,1,121.9,8.84,65.0,121.1,0.447,ok,overshoot 1.18 dB
+beat8_solo_t3_26,beat8,fader,1,1849.2,8.95,52.0,1847.7,0.000,ok,overshoot 0.31 dB
+beat8_solo_t3_27,beat8,fader,1,155.6,8.90,36.9,152.3,0.136,ok,overshoot 0.64 dB; walk left only 2.8 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t4_00,beat8,fader,1,1266.8,8.95,55.9,1269.5,0.018,ok,overshoot 0.31 dB; walk left only 0.5 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t4_01,beat8,walk,1,3294.1,13.80,83.9,3293.0,0.273,ok,overshoot 0.82 dB; walk MSG 0.9->-3.5 dB; howl at onset 3294.0 Hz; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t4_02,beat8,fader,1,85.7,8.88,39.3,89.8,0.438,ok,overshoot 0.79 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t4_03,beat8,fader,1,811.3,8.92,64.5,808.6,0.260,ok,overshoot 0.53 dB
+beat8_solo_t4_04,beat8,fader,1,871.2,8.90,65.1,871.1,0.355,ok,overshoot 0.63 dB
+beat8_solo_t4_05,beat8,fader,1,274.7,8.92,41.1,269.5,0.132,ok,overshoot 0.52 dB; walk left only 0.4 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t4_06,beat8,fader,1,102.0,8.83,41.8,101.6,0.441,ok,overshoot 1.22 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t4_07,beat8,fader,1,653.7,8.93,65.3,652.3,0.245,ok,overshoot 0.44 dB; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t4_10,beat8,fader,1,1661.7,8.91,68.8,1660.2,0.396,ok,overshoot 0.61 dB; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t4_11,beat8,fader,1,432.9,8.95,63.5,433.6,0.098,ok,overshoot 0.34 dB; walk left only 1.7 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t4_12,beat8,fader,1,384.7,8.90,52.7,386.7,0.059,ok,overshoot 0.69 dB
+beat8_solo_t4_13,beat8,fader,1,5477.6,8.91,57.9,5476.6,0.000,ok,overshoot 0.57 dB; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t4_14,beat8,fader,1,4271.2,8.84,83.7,4269.5,0.444,ok,overshoot 1.14 dB
+beat8_solo_t4_15,beat8,fader,1,844.1,8.91,57.6,843.8,0.194,ok,overshoot 0.60 dB
+beat8_solo_t4_16,beat8,fader,1,108.4,8.84,45.2,109.4,0.431,ok,overshoot 1.15 dB
+beat8_solo_t4_17,beat8,fader,1,2356.5,8.93,72.2,2355.5,0.254,ok,overshoot 0.44 dB; walk left only 2.9 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t4_20,beat8,fader,1,1514.7,8.90,79.7,1515.6,0.383,ok,overshoot 0.68 dB; walk left only 1.9 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t4_21,beat8,fader,1,3496.2,8.95,46.6,3496.1,0.000,ok,overshoot 0.29 dB; walk left only 2.9 dB of headroom at the start (need 3); fell back to fader; room redrawn 5x (near-tied howl frequencies)
+beat8_solo_t4_22,beat8,walk,1,1370.0,10.60,74.7,1371.1,0.179,ok,overshoot 0.36 dB; walk MSG 4.0->-1.4 dB; howl at onset 2382.6 Hz
+beat8_solo_t4_23,beat8,fader,1,1405.7,8.95,52.3,1406.2,0.000,ok,overshoot 0.34 dB; walk left only 2.3 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t4_24,beat8,fader,1,4944.5,8.87,82.3,4945.3,0.265,ok,overshoot 0.90 dB
+beat8_solo_t4_25,beat8,fader,1,725.7,8.87,57.4,722.7,0.373,ok,overshoot 0.88 dB
+beat8_solo_t4_26,beat8,fader,1,1087.4,8.86,67.0,1085.9,0.397,ok,overshoot 1.00 dB
+beat8_solo_t4_27,beat8,fader,1,374.6,8.92,49.4,375.0,0.004,ok,overshoot 0.51 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t5_00,beat8,fader,1,93.2,8.80,52.4,93.8,0.474,ok,overshoot 1.48 dB; room redrawn 4x (near-tied howl frequencies)
+beat8_solo_t5_01,beat8,fader,1,99.4,8.83,50.3,97.7,0.406,ok,overshoot 1.20 dB
+beat8_solo_t5_02,beat8,fader,1,6443.3,8.92,85.0,6441.4,0.285,ok,overshoot 0.53 dB; room redrawn 3x (near-tied howl frequencies)
+beat8_solo_t5_03,beat8,fader,1,731.8,8.88,51.3,730.5,0.385,ok,overshoot 0.80 dB
+beat8_solo_t5_04,beat8,fader,1,7172.7,8.92,87.2,7171.9,0.234,ok,overshoot 0.55 dB
+beat8_solo_t5_05,beat8,fader,1,4610.4,8.92,82.6,4609.4,0.252,ok,overshoot 0.50 dB; walk left only 0.3 dB of headroom at the start (need 3); fell back to fader; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t5_06,beat8,walk,1,2787.5,10.80,82.6,2789.1,0.090,ok,overshoot 0.31 dB; walk MSG 2.0->-2.1 dB; howl at onset 3438.8 Hz; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t5_07,beat8,walk,1,3334.6,13.80,74.1,3332.0,0.350,ok,overshoot 0.83 dB; walk MSG 5.2->-0.3 dB; howl at onset 3335.2 Hz; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t5_10,beat8,walk,1,1107.9,14.00,60.6,1105.5,0.494,ok,overshoot 0.98 dB; walk MSG 8.9->0.3 dB; howl at onset 1107.9 Hz
+beat8_solo_t5_11,beat8,fader,1,336.7,8.90,49.2,339.8,0.238,ok,overshoot 0.66 dB; walk left only 1.5 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t5_12,beat8,fader,1,187.9,8.93,40.6,191.4,0.282,ok,overshoot 0.43 dB; walk left only 2.0 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t5_13,beat8,fader,1,80.4,8.91,35.6,78.1,0.000,ok,overshoot 0.61 dB
+beat8_solo_t5_14,beat8,fader,1,1682.9,8.91,73.3,1683.6,0.341,ok,overshoot 0.61 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t5_15,beat8,fader,1,120.9,8.86,56.0,121.1,0.266,ok,overshoot 1.00 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t5_16,beat8,fader,1,4184.5,8.89,78.8,4183.6,0.353,ok,overshoot 0.71 dB; walk left only 0.3 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t5_17,beat8,walk,1,3274.9,12.40,79.6,3273.4,0.057,ok,overshoot 0.32 dB; walk MSG 3.7->-1.3 dB; howl at onset 3606.2 Hz; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t5_20,beat8,fader,1,121.3,8.88,59.5,121.1,0.366,ok,overshoot 0.85 dB; room redrawn 5x (near-tied howl frequencies)
+beat8_solo_t5_21,beat8,fader,1,93.6,8.81,56.2,93.8,0.446,ok,overshoot 1.39 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t5_22,beat8,fader,1,463.2,8.86,42.0,2316.4,0.445,wrong_peak,overshoot 0.95 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t5_23,beat8,fader,1,1488.0,8.89,65.9,1488.3,0.283,ok,overshoot 0.73 dB; walk left only 0.4 dB of headroom at the start (need 3); fell back to fader; room redrawn 3x (near-tied howl frequencies)
+beat8_solo_t5_24,beat8,walk,1,5768.1,12.40,79.6,5769.5,0.195,ok,overshoot 0.53 dB; walk MSG 7.3->-0.5 dB; howl at onset 3996.6 Hz
+beat8_solo_t5_25,beat8,walk,1,2630.3,10.60,81.6,2628.9,0.179,ok,overshoot 0.55 dB; walk MSG 1.5->-2.4 dB; howl at onset 4355.2 Hz
+beat8_solo_t5_26,beat8,fader,1,1583.8,8.86,68.8,1585.9,0.537,ok,overshoot 1.00 dB; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t5_27,beat8,fader,1,1512.3,8.84,79.7,1511.7,0.239,ok,overshoot 1.13 dB
+beat8_solo_t6_00,beat8,fader,1,102.1,8.86,48.9,101.6,0.427,ok,overshoot 0.97 dB; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t6_01,beat8,fader,1,287.9,8.92,33.7,289.1,0.000,ok,overshoot 0.53 dB
+beat8_solo_t6_02,beat8,fader,1,2147.8,8.94,70.8,2148.4,0.063,ok,overshoot 0.38 dB
+beat8_solo_t6_03,beat8,fader,1,680.8,8.95,65.8,679.7,0.257,ok,overshoot 0.32 dB; walk left only 2.1 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t6_04,beat8,fader,1,593.0,8.93,67.7,593.8,0.181,ok,overshoot 0.45 dB; walk left only -1.2 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t6_05,beat8,fader,1,4460.0,8.93,75.3,4460.9,0.210,ok,overshoot 0.47 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t6_06,beat8,fader,1,116.4,8.95,32.0,117.2,0.000,ok,overshoot 0.32 dB; walk left only 1.5 dB of headroom at the start (need 3); fell back to fader; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t6_07,beat8,fader,1,603.8,8.85,67.3,601.6,0.477,ok,overshoot 1.02 dB; walk left only 1.2 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t6_10,beat8,fader,1,1829.0,8.92,64.7,1828.1,0.098,ok,overshoot 0.51 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t6_11,beat8,walk,1,2854.6,12.20,75.3,2855.5,0.079,ok,overshoot 0.34 dB; walk MSG 3.4->-1.6 dB; howl at onset 2823.8 Hz; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t6_12,beat8,walk,1,1106.0,12.40,66.4,1105.5,0.356,ok,overshoot 0.54 dB; walk MSG 10.2->-0.2 dB; howl at onset 138.2 Hz; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t6_13,beat8,fader,1,2038.6,8.93,57.1,2039.1,0.000,ok,overshoot 0.43 dB
+beat8_solo_t6_14,beat8,fader,1,3471.6,8.93,77.2,3472.7,0.312,ok,overshoot 0.44 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t6_15,beat8,fader,1,689.2,8.90,61.8,687.5,0.362,ok,overshoot 0.63 dB; walk left only 2.3 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t6_16,beat8,walk,1,2711.6,14.00,79.9,2710.9,0.301,ok,overshoot 0.71 dB; walk MSG 5.8->0.3 dB; howl at onset 2711.6 Hz; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t6_17,beat8,fader,1,4041.7,8.83,71.7,4039.1,0.461,ok,overshoot 1.26 dB; room redrawn 3x (near-tied howl frequencies)
+beat8_solo_t6_20,beat8,walk,1,3666.3,13.80,77.4,3668.0,0.228,ok,overshoot 0.74 dB; walk MSG 5.8->0.2 dB; howl at onset 3666.2 Hz; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t6_21,beat8,fader,1,768.3,8.92,58.9,769.5,0.227,ok,overshoot 0.54 dB
+beat8_solo_t6_22,beat8,fader,1,1204.6,8.88,72.8,1203.1,0.368,ok,overshoot 0.78 dB; walk left only 0.2 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t6_23,beat8,fader,1,4043.6,8.92,79.1,4043.0,0.216,ok,overshoot 0.53 dB
+beat8_solo_t6_24,beat8,walk,1,1324.8,12.40,70.4,1324.2,0.241,ok,overshoot 0.40 dB; walk MSG 2.4->-2.0 dB; howl at onset 4913.6 Hz; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t6_25,beat8,fader,1,1945.4,8.92,77.8,1949.2,0.318,ok,overshoot 0.51 dB
+beat8_solo_t6_26,beat8,fader,1,4078.7,8.95,56.2,4078.1,0.000,ok,overshoot 0.32 dB; walk left only 0.9 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t6_27,beat8,fader,1,2705.7,8.89,71.3,2707.0,0.371,ok,overshoot 0.74 dB; walk left only 0.9 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t7_00,beat8,fader,1,1497.0,8.93,67.4,1496.1,0.298,ok,overshoot 0.47 dB
+beat8_solo_t7_01,beat8,fader,1,1800.1,8.94,60.9,1800.8,0.000,ok,overshoot 0.40 dB; walk left only 1.0 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t7_02,beat8,fader,1,1267.0,8.94,36.9,1269.5,0.000,ok,overshoot 0.35 dB; walk left only 1.3 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t7_03,beat8,walk,1,4855.2,12.40,80.4,4855.5,0.265,ok,overshoot 0.78 dB; walk MSG 0.6->-5.0 dB; howl at onset 4866.5 Hz
+beat8_solo_t7_04,beat8,fader,1,98.7,8.89,51.4,97.7,0.229,ok,overshoot 0.71 dB; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t7_05,beat8,walk,1,5820.4,12.20,78.6,5820.3,0.138,ok,overshoot 0.54 dB; walk MSG 4.0->-0.7 dB; howl at onset 5442.5 Hz; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t7_06,beat8,fader,1,1340.4,8.94,61.7,1343.8,0.287,ok,overshoot 0.38 dB; walk left only 2.1 dB of headroom at the start (need 3); fell back to fader; room redrawn 4x (near-tied howl frequencies)
+beat8_solo_t7_07,beat8,fader,1,3494.3,8.82,78.6,3496.1,0.457,ok,overshoot 1.27 dB
+beat8_solo_t7_10,beat8,walk,1,850.6,12.40,71.3,851.6,0.145,ok,overshoot 0.79 dB; walk MSG 2.5->-4.4 dB; howl at onset 4680.8 Hz; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t7_11,beat8,fader,1,153.6,8.89,53.1,152.3,0.331,ok,overshoot 0.75 dB; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t7_12,beat8,fader,1,5179.3,8.93,81.0,5179.7,0.304,ok,overshoot 0.47 dB
+beat8_solo_t7_13,beat8,walk,1,4782.9,14.00,87.5,4781.2,0.250,ok,overshoot 0.68 dB; walk MSG 6.7->-0.2 dB; howl at onset 4782.9 Hz
+beat8_solo_t7_14,beat8,fader,1,5137.5,8.94,73.4,5136.7,0.042,ok,overshoot 0.37 dB; walk left only 2.1 dB of headroom at the start (need 3); fell back to fader; room redrawn 3x (near-tied howl frequencies)
+beat8_solo_t7_15,beat8,fader,1,764.8,8.90,70.4,765.6,0.377,ok,overshoot 0.69 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t7_16,beat8,fader,1,259.4,8.93,48.2,261.7,0.302,ok,overshoot 0.47 dB; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t7_17,beat8,fader,1,317.0,8.88,49.8,320.3,0.376,ok,overshoot 0.79 dB
+beat8_solo_t7_20,beat8,fader,1,706.6,8.88,60.4,707.0,0.031,ok,overshoot 0.80 dB
+beat8_solo_t7_21,beat8,fader,1,6342.1,8.84,90.8,6343.8,0.405,ok,overshoot 1.13 dB; walk left only 0.7 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t7_22,beat8,fader,1,2438.6,8.86,77.5,2437.5,0.399,ok,overshoot 0.95 dB
+beat8_solo_t7_23,beat8,walk,1,1954.1,13.80,79.8,1953.1,0.312,ok,overshoot 0.72 dB; walk MSG 5.5->-1.1 dB; howl at onset 1954.1 Hz; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t7_24,beat8,walk,1,1980.9,12.20,80.6,1980.5,0.356,ok,overshoot 0.93 dB; walk MSG 2.8->-1.2 dB; howl at onset 3702.4 Hz; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t7_25,beat8,fader,1,4149.8,8.94,75.0,4148.4,0.294,ok,overshoot 0.41 dB
+beat8_solo_t7_26,beat8,walk,1,3627.0,12.00,88.9,3628.9,0.220,ok,overshoot 0.51 dB; walk MSG 4.2->-0.3 dB; howl at onset 3216.0 Hz; room redrawn 4x (near-tied howl frequencies)
+beat8_solo_t7_27,beat8,fader,1,1427.5,8.89,60.2,1429.7,0.350,ok,overshoot 0.71 dB
+beat8_solo_t8_00,beat8,fader,1,3624.5,8.92,80.7,3625.0,0.294,ok,overshoot 0.51 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t8_01,beat8,fader,1,3798.6,8.89,74.0,3796.9,0.337,ok,overshoot 0.75 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t8_02,beat8,fader,1,1107.9,8.90,46.1,3324.2,0.339,wrong_peak,overshoot 0.64 dB
+beat8_solo_t8_03,beat8,fader,1,147.0,8.88,43.1,144.5,0.423,ok,overshoot 0.84 dB
+beat8_solo_t8_04,beat8,fader,1,562.7,8.90,48.6,566.4,0.348,ok,overshoot 0.69 dB; walk left only 0.6 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t8_05,beat8,fader,1,2839.7,8.91,65.6,2839.8,0.039,ok,overshoot 0.56 dB; room redrawn 3x (near-tied howl frequencies)
+beat8_solo_t8_06,beat8,fader,1,1500.0,8.88,70.9,1500.0,0.435,ok,overshoot 0.83 dB
+beat8_solo_t8_07,beat8,fader,1,1997.3,8.92,74.0,2000.0,0.301,ok,overshoot 0.52 dB; walk left only 3.0 dB of headroom at the start (need 3); fell back to fader; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t8_10,beat8,fader,1,163.4,8.94,34.1,1144.5,0.287,wrong_peak,overshoot 0.39 dB; walk left only 1.4 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t8_11,beat8,walk,1,1316.6,14.00,73.7,1316.4,0.466,ok,overshoot 0.99 dB; walk MSG 8.4->0.5 dB; howl at onset 1316.6 Hz; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t8_12,beat8,fader,1,2533.3,8.93,69.4,2531.2,0.212,ok,overshoot 0.46 dB
+beat8_solo_t8_13,beat8,fader,1,4176.7,8.87,81.7,4175.8,0.340,ok,overshoot 0.93 dB
+beat8_solo_t8_14,beat8,fader,1,5206.6,8.95,71.8,5207.0,0.078,ok,overshoot 0.34 dB; walk left only 1.4 dB of headroom at the start (need 3); fell back to fader; room redrawn 3x (near-tied howl frequencies)
+beat8_solo_t8_15,beat8,fader,1,1984.7,8.89,67.1,1984.4,0.387,ok,overshoot 0.78 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t8_16,beat8,walk,1,2939.2,12.40,83.2,2937.5,0.330,ok,overshoot 1.10 dB; walk MSG 5.4->-1.9 dB; howl at onset 1696.3 Hz; room redrawn 3x (near-tied howl frequencies)
+beat8_solo_t8_17,beat8,fader,1,792.4,8.89,63.8,793.0,0.223,ok,overshoot 0.76 dB
+beat8_solo_t8_20,beat8,fader,1,1931.8,8.89,69.9,1929.7,0.365,ok,overshoot 0.76 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t8_21,beat8,fader,1,2799.3,8.93,61.5,2800.8,0.002,ok,overshoot 0.43 dB; walk left only -0.1 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t8_22,beat8,fader,1,290.6,8.86,38.7,293.0,0.372,ok,overshoot 0.99 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t8_23,beat8,fader,1,974.8,8.93,58.9,972.7,0.194,ok,overshoot 0.43 dB; walk left only 2.8 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t8_24,beat8,fader,1,4337.8,8.88,77.6,4339.8,0.309,ok,overshoot 0.78 dB
+beat8_solo_t8_25,beat8,fader,1,3334.3,8.87,71.5,3335.9,0.371,ok,overshoot 0.87 dB
+beat8_solo_t8_26,beat8,walk,1,4672.7,14.00,55.6,4671.9,0.000,ok,overshoot 0.51 dB; walk MSG 0.2->-4.9 dB; howl at onset 4672.7 Hz; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t8_27,beat8,fader,1,144.7,8.84,16.6,144.5,0.000,ok,overshoot 1.12 dB; walk left only 1.4 dB of headroom at the start (need 3); fell back to fader; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t9_00,beat8,fader,1,1432.1,8.91,69.8,1433.6,0.332,ok,overshoot 0.58 dB
+beat8_solo_t9_01,beat8,walk,1,1167.3,14.00,77.8,1168.0,0.230,ok,overshoot 0.43 dB; walk MSG 6.8->0.9 dB; howl at onset 1167.3 Hz; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t9_02,beat8,fader,1,1087.6,8.91,62.2,1085.9,0.331,ok,overshoot 0.62 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t9_03,beat8,walk,1,3111.3,14.00,76.5,3109.4,0.141,ok,overshoot 0.46 dB; walk MSG 5.3->-2.9 dB; howl at onset 3111.3 Hz; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t9_04,beat8,fader,1,252.2,8.85,50.6,253.9,0.263,ok,overshoot 1.04 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t9_05,beat8,fader,1,742.1,8.88,50.1,742.2,0.390,ok,overshoot 0.78 dB
+beat8_solo_t9_06,beat8,fader,1,3039.1,8.95,46.8,3039.1,0.000,ok,overshoot 0.33 dB; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t9_07,beat8,fader,1,1698.6,8.91,73.8,1699.2,0.346,ok,overshoot 0.61 dB
+beat8_solo_t9_10,beat8,fader,1,172.8,8.94,24.9,175.8,0.000,ok,overshoot 0.38 dB; walk left only 1.9 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t9_11,beat8,fader,1,151.3,8.85,61.4,152.3,0.340,ok,overshoot 1.03 dB
+beat8_solo_t9_12,beat8,fader,1,5490.8,8.82,77.6,5492.2,0.523,ok,overshoot 1.35 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t9_13,beat8,fader,1,5653.6,8.95,78.1,5656.2,0.172,ok,overshoot 0.30 dB; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t9_14,beat8,fader,1,1530.3,8.90,68.7,1531.2,0.206,ok,overshoot 0.64 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t9_15,beat8,fader,1,835.9,8.92,46.5,4179.7,0.308,wrong_peak,overshoot 0.55 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t9_16,beat8,fader,1,400.5,8.83,60.9,398.4,0.421,ok,overshoot 1.24 dB
+beat8_solo_t9_17,beat8,fader,1,1664.4,8.88,64.9,4996.1,0.447,wrong_peak,overshoot 0.84 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t9_20,beat8,fader,1,4302.8,8.94,82.2,4304.7,0.054,ok,overshoot 0.40 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t9_21,beat8,fader,1,3462.4,8.84,77.5,3460.9,0.426,ok,overshoot 1.14 dB
+beat8_solo_t9_22,beat8,fader,1,3972.4,8.90,86.2,3972.7,0.351,ok,overshoot 0.69 dB; walk left only 1.7 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t9_23,beat8,walk,1,4971.4,14.00,83.8,4972.7,0.201,ok,overshoot 0.61 dB; walk MSG 4.4->-2.7 dB; howl at onset 4971.4 Hz
+beat8_solo_t9_24,beat8,fader,1,115.2,8.89,56.4,117.2,0.389,ok,overshoot 0.75 dB; room redrawn 4x (near-tied howl frequencies)
+beat8_solo_t9_25,beat8,fader,1,2616.2,8.88,83.9,2617.2,0.380,ok,overshoot 0.79 dB; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t9_26,beat8,fader,1,644.2,8.91,64.5,644.5,0.343,ok,overshoot 0.57 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t9_27,beat8,fader,1,1465.9,8.87,69.2,1464.8,0.385,ok,overshoot 0.89 dB
+beat8_solo_t10_00,beat8,fader,1,87.4,8.84,52.9,89.8,0.327,ok,overshoot 1.16 dB
+beat8_solo_t10_01,beat8,fader,1,126.7,8.95,39.4,128.9,0.000,ok,overshoot 0.30 dB; walk left only 0.6 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t10_02,beat8,fader,1,285.5,8.95,9.8,3007.8,0.000,no_howl,overshoot 0.32 dB
+beat8_solo_t10_03,beat8,fader,1,1405.3,8.94,44.4,1402.3,0.000,ok,overshoot 0.37 dB; room redrawn 5x (near-tied howl frequencies)
+beat8_solo_t10_04,beat8,fader,1,3815.6,8.91,73.9,3816.4,0.289,ok,overshoot 0.61 dB
+beat8_solo_t10_05,beat8,fader,1,105.5,8.92,26.0,105.5,0.000,ok,overshoot 0.52 dB; walk left only -0.8 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t10_06,beat8,fader,1,1106.6,8.95,19.2,1105.5,0.000,ok,overshoot 0.33 dB; walk left only -0.2 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t10_07,beat8,fader,1,1516.0,8.94,65.4,1515.6,0.088,ok,overshoot 0.41 dB; walk left only 0.1 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t10_10,beat8,fader,1,631.3,8.95,46.2,632.8,0.268,ok,overshoot 0.35 dB
+beat8_solo_t10_11,beat8,walk,1,3330.4,14.00,38.4,3328.1,0.000,ok,overshoot 0.36 dB; walk MSG -0.6->-4.7 dB; howl at onset 3330.4 Hz
+beat8_solo_t10_12,beat8,fader,1,2593.0,8.92,76.1,2593.8,0.207,ok,overshoot 0.55 dB; walk left only 0.5 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t10_13,beat8,fader,1,1748.6,8.89,67.3,1750.0,0.354,ok,overshoot 0.71 dB; walk left only 1.5 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t10_14,beat8,walk,1,3140.1,10.80,82.9,3140.6,0.161,ok,overshoot 0.74 dB; walk MSG 2.9->-1.1 dB; howl at onset 3291.9 Hz
+beat8_solo_t10_15,beat8,fader,1,105.3,8.86,49.9,109.4,0.399,ok,overshoot 0.97 dB
+beat8_solo_t10_16,beat8,fader,1,1770.4,8.90,70.8,1769.5,0.352,ok,overshoot 0.69 dB; room redrawn 3x (near-tied howl frequencies)
+beat8_solo_t10_17,beat8,fader,1,1443.9,8.92,48.1,1445.3,0.000,ok,overshoot 0.49 dB
+beat8_solo_t10_20,beat8,fader,1,113.2,8.91,17.5,113.3,0.000,ok,overshoot 0.60 dB
+beat8_solo_t10_21,beat8,fader,1,731.9,8.88,57.3,730.5,0.362,ok,overshoot 0.83 dB
+beat8_solo_t10_22,beat8,fader,1,437.5,8.81,69.3,437.5,0.468,ok,overshoot 1.41 dB; room redrawn 3x (near-tied howl frequencies)
+beat8_solo_t10_23,beat8,walk,1,139.7,13.60,46.9,140.6,0.000,ok,overshoot 1.15 dB; walk MSG -4.8->-9.4 dB; howl at onset 139.9 Hz; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t10_24,beat8,fader,1,1087.7,8.94,52.7,1085.9,0.012,ok,overshoot 0.39 dB
+beat8_solo_t10_25,beat8,fader,1,225.6,8.92,59.0,222.7,0.316,ok,overshoot 0.55 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t10_26,beat8,fader,1,664.2,8.93,50.9,664.1,0.322,ok,overshoot 0.46 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t10_27,beat8,fader,1,3600.8,8.92,80.5,3601.6,0.231,ok,overshoot 0.51 dB; walk left only 2.3 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t11_00,beat8,fader,1,108.3,8.93,46.7,109.4,0.000,ok,overshoot 0.47 dB
+beat8_solo_t11_01,beat8,fader,1,1671.7,8.84,68.2,1671.9,0.424,ok,overshoot 1.13 dB
+beat8_solo_t11_02,beat8,fader,1,1981.2,8.92,73.8,1984.4,0.312,ok,overshoot 0.55 dB
+beat8_solo_t11_03,beat8,fader,1,1839.0,8.95,74.5,1839.8,0.275,ok,overshoot 0.34 dB
+beat8_solo_t11_04,beat8,fader,1,2260.2,8.90,68.5,2261.7,0.336,ok,overshoot 0.65 dB; walk left only 3.0 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t11_05,beat8,fader,1,247.5,8.94,41.6,250.0,0.281,ok,overshoot 0.36 dB
+beat8_solo_t11_06,beat8,walk,1,6338.7,12.20,93.1,6339.8,0.246,ok,overshoot 0.84 dB; walk MSG 3.7->-1.6 dB; howl at onset 3397.9 Hz
+beat8_solo_t11_07,beat8,fader,1,263.9,8.91,51.1,265.6,0.330,ok,overshoot 0.62 dB; walk left only 1.5 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t11_10,beat8,fader,1,4585.8,8.85,79.4,4585.9,0.434,ok,overshoot 1.10 dB; walk left only 1.4 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t11_11,beat8,fader,1,4834.9,8.88,63.3,4835.9,0.002,ok,overshoot 0.81 dB
+beat8_solo_t11_12,beat8,fader,1,3473.8,8.88,77.3,3472.7,0.333,ok,overshoot 0.81 dB
+beat8_solo_t11_13,beat8,walk,1,2879.9,14.00,72.2,2878.9,0.057,ok,overshoot 0.52 dB; walk MSG -1.0->-4.7 dB; howl at onset 2879.9 Hz
+beat8_solo_t11_14,beat8,fader,1,104.6,8.90,45.0,105.5,0.245,ok,overshoot 0.70 dB
+beat8_solo_t11_15,beat8,fader,1,4501.3,8.86,79.9,4503.9,0.379,ok,overshoot 1.00 dB
+beat8_solo_t11_16,beat8,fader,1,4136.6,8.84,72.6,4136.7,0.433,ok,overshoot 1.11 dB
+beat8_solo_t11_17,beat8,fader,1,633.6,8.88,54.0,632.8,0.370,ok,overshoot 0.84 dB
+beat8_solo_t11_20,beat8,fader,1,4244.3,8.87,75.9,4242.2,0.378,ok,overshoot 0.86 dB
+beat8_solo_t11_21,beat8,fader,1,137.5,8.85,61.3,136.7,0.361,ok,overshoot 1.02 dB
+beat8_solo_t11_22,beat8,fader,1,4400.1,8.82,77.1,4398.4,0.438,ok,overshoot 1.27 dB
+beat8_solo_t11_23,beat8,fader,1,468.7,8.92,44.3,468.8,0.208,ok,overshoot 0.50 dB; walk left only 0.9 dB of headroom at the start (need 3); fell back to fader; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t11_24,beat8,fader,1,1722.2,8.93,65.7,1722.7,0.294,ok,overshoot 0.42 dB
+beat8_solo_t11_25,beat8,fader,1,272.6,8.93,20.3,269.5,0.000,ok,overshoot 0.44 dB; walk left only 1.0 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t11_26,beat8,fader,1,1392.5,8.92,69.7,1394.5,0.324,ok,overshoot 0.53 dB; walk left only 0.9 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t11_27,beat8,fader,1,2998.4,8.93,62.6,2996.1,0.000,ok,overshoot 0.45 dB
+beat8_solo_t12_00,beat8,fader,1,2421.4,8.91,67.7,2421.9,0.325,ok,overshoot 0.56 dB
+beat8_solo_t12_01,beat8,fader,1,1644.9,8.84,66.7,1644.5,0.396,ok,overshoot 1.12 dB
+beat8_solo_t12_02,beat8,fader,1,727.1,8.84,61.7,726.6,0.437,ok,overshoot 1.12 dB; room redrawn 4x (near-tied howl frequencies)
+beat8_solo_t12_03,beat8,fader,1,280.9,8.88,45.0,285.2,0.367,ok,overshoot 0.83 dB
+beat8_solo_t12_04,beat8,fader,1,700.0,8.92,56.4,699.2,0.313,ok,overshoot 0.51 dB; walk left only -1.2 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t12_05,beat8,walk,1,2994.7,12.40,86.7,2996.1,0.279,ok,overshoot 0.64 dB; walk MSG 1.9->-1.8 dB; howl at onset 387.0 Hz
+beat8_solo_t12_06,beat8,fader,1,3423.3,8.91,66.3,3421.9,0.063,ok,overshoot 0.61 dB; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t12_07,beat8,fader,1,5432.9,8.95,69.6,5433.6,0.090,ok,overshoot 0.33 dB
+beat8_solo_t12_10,beat8,walk,1,494.1,14.00,52.3,496.1,0.146,ok,overshoot 0.69 dB; walk MSG -2.2->-6.3 dB; howl at onset 494.1 Hz
+beat8_solo_t12_11,beat8,fader,1,467.4,8.89,37.2,472.7,0.018,ok,overshoot 0.74 dB; room redrawn 3x (near-tied howl frequencies)
+beat8_solo_t12_12,beat8,fader,1,2281.2,8.84,72.3,2281.2,0.422,ok,overshoot 1.11 dB
+beat8_solo_t12_13,beat8,fader,1,1934.8,8.82,71.1,1933.6,0.451,ok,overshoot 1.36 dB
+beat8_solo_t12_14,beat8,fader,1,105.1,8.91,45.0,105.5,0.100,ok,overshoot 0.59 dB
+beat8_solo_t12_15,beat8,fader,1,3169.8,8.88,78.1,3168.0,0.387,ok,overshoot 0.82 dB; room redrawn 3x (near-tied howl frequencies)
+beat8_solo_t12_16,beat8,fader,1,101.7,8.92,35.5,101.6,0.000,ok,overshoot 0.52 dB; walk left only 0.4 dB of headroom at the start (need 3); fell back to fader; room redrawn 5x (near-tied howl frequencies)
+beat8_solo_t12_17,beat8,fader,1,391.3,8.91,37.9,390.6,0.000,ok,overshoot 0.61 dB
+beat8_solo_t12_20,beat8,fader,1,1811.9,8.91,66.3,1812.5,0.321,ok,overshoot 0.56 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t12_21,beat8,fader,1,1243.1,8.88,58.7,1242.2,0.357,ok,overshoot 0.81 dB
+beat8_solo_t12_22,beat8,walk,1,949.2,14.00,69.0,949.2,0.429,ok,overshoot 0.58 dB; walk MSG 7.4->-1.0 dB; howl at onset 949.2 Hz
+beat8_solo_t12_23,beat8,walk,1,2205.8,14.00,73.4,2203.1,0.145,ok,overshoot 0.51 dB; walk MSG 3.1->-2.3 dB; howl at onset 2205.8 Hz
+beat8_solo_t12_24,beat8,fader,1,5027.1,8.89,77.5,5027.3,0.164,ok,overshoot 0.71 dB
+beat8_solo_t12_25,beat8,fader,1,470.6,8.92,44.9,472.7,0.262,ok,overshoot 0.49 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t12_26,beat8,fader,1,117.5,8.81,53.2,117.2,0.506,ok,overshoot 1.41 dB
+beat8_solo_t12_27,beat8,fader,1,118.8,8.93,43.1,117.2,0.000,ok,overshoot 0.46 dB; walk left only -0.5 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t13_00,beat8,walk,1,3132.9,10.80,88.4,3132.8,0.219,ok,overshoot 0.45 dB; walk MSG 4.5->0.5 dB; howl at onset 5427.6 Hz; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t13_01,beat8,fader,1,285.5,8.91,43.9,289.1,0.310,ok,overshoot 0.57 dB; walk left only 2.8 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t13_02,beat8,fader,1,3300.7,8.91,59.6,3300.8,0.000,ok,overshoot 0.60 dB
+beat8_solo_t13_03,beat8,fader,1,1617.5,8.89,66.0,1617.2,0.378,ok,overshoot 0.71 dB; room redrawn 4x (near-tied howl frequencies)
+beat8_solo_t13_04,beat8,fader,1,664.4,8.90,54.5,660.2,0.210,ok,overshoot 0.65 dB; walk left only 1.7 dB of headroom at the start (need 3); fell back to fader; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t13_05,beat8,fader,1,4709.6,8.93,68.4,4707.0,0.170,ok,overshoot 0.45 dB
+beat8_solo_t13_06,beat8,fader,1,468.3,8.91,47.7,2339.8,0.360,wrong_peak,overshoot 0.57 dB; walk left only 2.9 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t13_07,beat8,fader,1,340.7,8.84,56.9,339.8,0.245,ok,overshoot 1.11 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t13_10,beat8,fader,1,1280.3,8.94,48.7,1281.2,0.000,ok,overshoot 0.41 dB
+beat8_solo_t13_11,beat8,fader,1,2783.2,8.90,73.9,2781.2,0.342,ok,overshoot 0.63 dB; room redrawn 3x (near-tied howl frequencies)
+beat8_solo_t13_12,beat8,fader,1,3719.0,8.88,72.6,3718.8,0.356,ok,overshoot 0.85 dB
+beat8_solo_t13_13,beat8,walk,1,3322.3,12.20,82.8,3320.3,0.324,ok,overshoot 0.82 dB; walk MSG 4.7->-1.8 dB; howl at onset 759.5 Hz
+beat8_solo_t13_14,beat8,fader,1,2626.3,8.94,74.3,2625.0,0.298,ok,overshoot 0.40 dB; walk left only 0.3 dB of headroom at the start (need 3); fell back to fader; room redrawn 3x (near-tied howl frequencies)
+beat8_solo_t13_15,beat8,fader,1,807.9,8.91,61.7,808.6,0.110,ok,overshoot 0.59 dB
+beat8_solo_t13_16,beat8,fader,1,221.3,8.91,39.4,222.7,0.000,ok,overshoot 0.59 dB; walk left only -0.5 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t13_17,beat8,fader,1,3119.7,8.86,76.1,3121.1,0.358,ok,overshoot 0.94 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t13_20,beat8,fader,1,505.9,8.91,51.5,507.8,0.339,ok,overshoot 0.59 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t13_21,beat8,fader,1,5847.5,8.91,71.9,5847.7,0.328,ok,overshoot 0.56 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t13_22,beat8,fader,1,167.4,8.94,38.4,171.9,0.288,ok,overshoot 0.37 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t13_23,beat8,fader,1,1401.0,8.92,66.0,1402.3,0.341,ok,overshoot 0.53 dB
+beat8_solo_t13_24,beat8,fader,1,4542.5,8.90,75.8,4543.0,0.347,ok,overshoot 0.67 dB; walk left only -0.2 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t13_25,beat8,fader,1,1806.9,8.91,70.9,1808.6,0.335,ok,overshoot 0.56 dB
+beat8_solo_t13_26,beat8,fader,1,1878.4,8.94,58.1,1878.9,0.000,ok,overshoot 0.35 dB
+beat8_solo_t13_27,beat8,fader,1,5277.9,8.87,69.6,5277.3,0.394,ok,overshoot 0.90 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t14_00,beat8,fader,1,460.2,8.84,53.6,457.0,0.439,ok,overshoot 1.15 dB
+beat8_solo_t14_01,beat8,walk,1,5141.9,12.40,85.0,5140.6,0.253,ok,overshoot 0.38 dB; walk MSG 6.9->-0.3 dB; howl at onset 5855.2 Hz
+beat8_solo_t14_02,beat8,fader,1,950.5,8.89,62.1,953.1,0.350,ok,overshoot 0.71 dB; room redrawn 3x (near-tied howl frequencies)
+beat8_solo_t14_03,beat8,fader,1,3153.0,8.93,76.3,3152.3,0.285,ok,overshoot 0.47 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t14_04,beat8,fader,1,2900.5,8.93,63.0,2898.4,0.113,ok,overshoot 0.42 dB; walk left only 1.3 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t14_05,beat8,fader,1,5769.9,8.91,61.8,5769.5,0.004,ok,overshoot 0.63 dB; walk left only 0.2 dB of headroom at the start (need 3); fell back to fader; room redrawn 5x (near-tied howl frequencies)
+beat8_solo_t14_06,beat8,fader,1,3373.5,8.87,71.9,3375.0,0.401,ok,overshoot 0.93 dB
+beat8_solo_t14_07,beat8,fader,1,3491.4,8.81,75.2,3492.2,0.482,ok,overshoot 1.36 dB; walk left only 1.0 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t14_10,beat8,walk,1,3065.9,12.20,81.5,3066.4,0.193,ok,overshoot 0.33 dB; walk MSG 8.3->-0.5 dB; howl at onset 3700.0 Hz; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t14_11,beat8,fader,1,940.0,8.93,61.0,941.4,0.297,ok,overshoot 0.45 dB; walk left only 0.9 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t14_12,beat8,fader,1,3473.4,8.94,49.0,3472.7,0.000,ok,overshoot 0.36 dB; walk left only -0.0 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t14_13,beat8,walk,1,4062.7,12.00,75.4,4062.5,0.059,ok,overshoot 0.43 dB; walk MSG -0.4->-4.9 dB; howl at onset 4251.3 Hz
+beat8_solo_t14_14,beat8,fader,1,202.6,8.87,47.6,199.2,0.305,ok,overshoot 0.87 dB
+beat8_solo_t14_15,beat8,fader,1,802.2,8.93,66.7,800.8,0.293,ok,overshoot 0.45 dB
+beat8_solo_t14_16,beat8,walk,1,2890.8,12.40,77.8,2890.6,0.395,ok,overshoot 1.04 dB; walk MSG 1.4->-3.8 dB; howl at onset 5279.3 Hz
+beat8_solo_t14_17,beat8,fader,1,530.3,8.89,61.6,531.2,0.071,ok,overshoot 0.72 dB
+beat8_solo_t14_20,beat8,fader,1,2022.9,8.89,77.6,2023.4,0.289,ok,overshoot 0.71 dB
+beat8_solo_t14_21,beat8,fader,1,4248.0,8.92,73.2,4250.0,0.261,ok,overshoot 0.55 dB
+beat8_solo_t14_22,beat8,fader,1,646.9,8.95,19.3,644.5,0.000,ok,overshoot 0.33 dB
+beat8_solo_t14_23,beat8,fader,1,101.3,8.90,54.4,101.6,0.360,ok,overshoot 0.67 dB
+beat8_solo_t14_24,beat8,fader,1,296.7,8.95,19.3,296.9,0.000,ok,overshoot 0.31 dB; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t14_25,beat8,fader,1,3331.5,8.93,65.5,3332.0,0.111,ok,overshoot 0.42 dB
+beat8_solo_t14_26,beat8,walk,1,1199.9,14.00,66.2,1199.2,0.045,ok,overshoot 0.82 dB; walk MSG 2.1->-2.7 dB; howl at onset 1199.9 Hz; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t14_27,beat8,walk,1,2334.5,12.40,79.8,2335.9,0.249,ok,overshoot 0.89 dB; walk MSG 1.8->-3.3 dB; howl at onset 5020.5 Hz
+beat8_solo_t15_00,beat8,fader,1,107.6,8.94,30.0,109.4,0.000,ok,overshoot 0.38 dB
+beat8_solo_t15_01,beat8,fader,1,5699.0,8.90,81.5,5699.2,0.375,ok,overshoot 0.64 dB
+beat8_solo_t15_02,beat8,fader,1,130.2,8.89,59.6,128.9,0.264,ok,overshoot 0.71 dB
+beat8_solo_t15_03,beat8,fader,1,774.7,8.87,59.7,773.4,0.407,ok,overshoot 0.91 dB; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t15_04,beat8,fader,1,2322.2,8.86,69.9,2324.2,0.388,ok,overshoot 0.97 dB
+beat8_solo_t15_05,beat8,fader,1,1802.0,8.88,65.7,1804.7,0.093,ok,overshoot 0.79 dB; walk left only -1.6 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t15_06,beat8,fader,1,157.3,8.92,30.6,156.2,0.000,ok,overshoot 0.52 dB
+beat8_solo_t15_07,beat8,walk,1,2714.9,14.00,46.4,2714.8,0.000,ok,overshoot 0.32 dB; walk MSG 4.7->-0.4 dB; howl at onset 2714.9 Hz
+beat8_solo_t15_10,beat8,fader,1,796.0,8.87,69.8,796.9,0.287,ok,overshoot 0.93 dB; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t15_11,beat8,fader,1,338.0,8.82,58.3,339.8,0.450,ok,overshoot 1.30 dB
+beat8_solo_t15_12,beat8,fader,1,1228.2,8.91,62.6,1226.6,0.299,ok,overshoot 0.62 dB
+beat8_solo_t15_13,beat8,fader,1,312.3,8.88,36.3,937.5,0.405,wrong_peak,overshoot 0.85 dB; room redrawn 2x (near-tied howl frequencies)
+beat8_solo_t15_14,beat8,fader,1,3125.1,8.94,81.6,3125.0,0.316,ok,overshoot 0.40 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t15_15,beat8,fader,1,156.8,8.85,46.2,160.2,0.423,ok,overshoot 1.08 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t15_16,beat8,fader,1,5132.5,8.88,77.8,5132.8,0.417,ok,overshoot 0.82 dB
+beat8_solo_t15_17,beat8,walk,1,2282.6,14.00,49.8,2281.2,0.000,ok,overshoot 0.21 dB; walk MSG 6.9->-1.8 dB; howl at onset 2282.6 Hz; room redrawn 5x (near-tied howl frequencies)
+beat8_solo_t15_20,beat8,fader,1,321.5,8.91,22.2,320.3,0.000,ok,overshoot 0.58 dB; walk left only 1.8 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t15_21,beat8,fader,1,1343.2,8.88,63.7,1343.8,0.362,ok,overshoot 0.80 dB; walk left only 0.9 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t15_22,beat8,fader,1,1479.2,8.89,63.2,1480.5,0.377,ok,overshoot 0.77 dB
+beat8_solo_t15_23,beat8,walk,1,638.8,12.40,63.8,640.6,0.141,ok,overshoot 0.67 dB; walk MSG -1.8->-5.6 dB; howl at onset 125.2 Hz; room redrawn 1x (near-tied howl frequencies)
+beat8_solo_t15_24,beat8,fader,1,4492.2,8.91,76.5,4492.2,0.323,ok,overshoot 0.56 dB; walk left only 2.5 dB of headroom at the start (need 3); fell back to fader
+beat8_solo_t15_25,beat8,walk,1,3048.5,12.20,80.2,3046.9,0.216,ok,overshoot 0.56 dB; walk MSG 5.6->-0.5 dB; howl at onset 4470.3 Hz
+beat8_solo_t15_26,beat8,fader,1,463.7,8.91,46.5,460.9,0.278,ok,overshoot 0.61 dB; room redrawn 3x (near-tied howl frequencies)
+beat8_solo_t15_27,beat8,fader,1,5007.1,8.92,76.1,5007.8,0.228,ok,overshoot 0.51 dB
+beat8_pair_00,beat8,fader,2,303.0,8.87,40.6,300.8,0.329,ok,overshoot 0.92 dB; walk left only -2.1 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat8_pair_01,beat8,fader,2,362.4,8.91,48.3,359.4,0.008,ok,overshoot 0.60 dB; walk left only 2.0 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat8_pair_02,beat8,fader,2,4330.2,8.95,67.9,4332.0,0.000,ok,overshoot 0.35 dB
+beat8_pair_03,beat8,walk,2,4826.0,12.20,51.2,4824.2,0.000,ok,overshoot 0.42 dB; walk MSG -3.9->-7.6 dB; howl at onset 3452.9 Hz
+beat8_pair_04,beat8,fader,2,2410.3,8.83,61.3,2410.2,0.421,ok,overshoot 1.23 dB; room redrawn 3x (near-tied howl frequencies)
+beat8_pair_05,beat8,fader,2,3733.0,8.85,70.3,3734.4,0.438,ok,overshoot 1.08 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_pair_06,beat8,fader,2,142.3,8.88,52.6,140.6,0.388,ok,overshoot 0.83 dB; room redrawn 2x (near-tied howl frequencies)
+beat8_pair_07,beat8,walk,2,3834.6,12.20,75.2,3835.9,0.176,ok,overshoot 0.53 dB; walk MSG 4.0->-2.1 dB; howl at onset 4137.7 Hz
+beat8_pair_10,beat8,fader,2,231.6,8.82,44.1,226.6,0.469,ok,overshoot 1.35 dB
+beat8_pair_11,beat8,fader,2,1453.9,8.93,61.2,1453.1,0.137,ok,overshoot 0.45 dB; room redrawn 2x (near-tied howl frequencies)
+beat8_pair_12,beat8,fader,2,1918.3,8.94,49.2,1921.9,0.000,ok,overshoot 0.38 dB; walk left only 1.1 dB of headroom at the start (need 3); fell back to fader
+beat8_pair_13,beat8,fader,2,82.9,8.81,44.5,85.9,0.137,ok,overshoot 1.38 dB; walk left only -1.8 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat8_pair_14,beat8,fader,2,5571.7,8.90,79.6,5570.3,0.265,ok,overshoot 0.66 dB; walk left only 2.9 dB of headroom at the start (need 3); fell back to fader
+beat8_pair_15,beat8,fader,2,2255.1,8.92,69.8,2253.9,0.241,ok,overshoot 0.51 dB; walk left only 1.4 dB of headroom at the start (need 3); fell back to fader
+beat8_pair_16,beat8,fader,2,6183.1,8.89,86.6,6183.6,0.378,ok,overshoot 0.72 dB
+beat8_pair_17,beat8,walk,2,3450.6,12.40,77.7,3449.2,0.017,ok,overshoot 0.55 dB; walk MSG -0.8->-5.7 dB; howl at onset 1539.3 Hz; room redrawn 1x (near-tied howl frequencies)
+beat8_pair_20,beat8,fader,2,4271.6,8.88,79.9,4269.5,0.378,ok,overshoot 0.78 dB
+beat8_pair_21,beat8,walk,2,1036.5,13.40,70.8,1035.2,0.378,ok,overshoot 0.98 dB; walk MSG 2.1->-4.5 dB; howl at onset 1038.0 Hz; room redrawn 4x (near-tied howl frequencies)
+beat8_pair_22,beat8,fader,2,2979.1,8.93,71.4,2980.5,0.227,ok,overshoot 0.44 dB; room redrawn 1x (near-tied howl frequencies)
+beat8_pair_23,beat8,fader,2,1381.6,8.95,48.8,1378.9,0.000,ok,overshoot 0.32 dB
+beat8_pair_24,beat8,fader,2,4419.1,8.86,81.9,4418.0,0.460,ok,overshoot 0.98 dB
+beat8_pair_25,beat8,fader,2,131.8,8.93,34.2,132.8,0.000,ok,overshoot 0.46 dB; walk left only -0.6 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
+beat8_pair_26,beat8,fader,2,114.7,8.95,50.2,113.3,0.232,ok,overshoot 0.30 dB
+beat8_pair_27,beat8,fader,2,3231.6,8.89,76.8,3230.5,0.279,ok,overshoot 0.77 dB; walk left only 0.1 dB of headroom at the start (need 3); fell back to fader; room redrawn 1x (near-tied howl frequencies)
