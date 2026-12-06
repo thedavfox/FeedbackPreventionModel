@@ -102,6 +102,51 @@ def legit_breakdown(per_file, rows_by_clip, pomdp_ns):
     return n_total, n_before_ramp, n_legit, n_too_late, n_never
 
 
+def legit_breakdown_per_track(per_file, rows_by_clip, pomdp_ns):
+    """Same before-ramp/legit/too-late/never classification as legit_breakdown,
+    but averaged WITHIN each source track first, then uniformly ACROSS tracks --
+    same two-level averaging evaluate_single_instrument_window.summarise()
+    already uses for reward/howl-rate. legit_breakdown's flat per-clip count
+    silently weights tracks by how many renders they happened to get (24 each
+    by construction for HSI, but post-QC "ok" counts differ per track, and the
+    stems dataset's per-track counts vary a lot more -- 25 to 39). This is the
+    statistically correct version: every track counts equally regardless of
+    how many clips it contributed."""
+    frac_before, frac_legit, frac_late, frac_never = [], [], [], []
+    for s_idx, clips in per_file.items():
+        n = before = legit = late = never = 0
+        for r in clips:
+            n += 1
+            idx = np.nonzero(r["actions"] != pomdp_ns.KEEP)[0]
+            if len(idx) == 0:
+                never += 1
+                continue
+            first_t = r["times"][idx[0]]
+            row = rows_by_clip[r["clip"]]
+            rs = float(row["ramp_start_s"])
+            to = r["true_onset"]
+            if first_t < rs:
+                before += 1
+            elif to is not None and first_t < to:
+                legit += 1
+            else:
+                late += 1
+        if n == 0:
+            continue
+        frac_before.append(before / n)
+        frac_legit.append(legit / n)
+        frac_late.append(late / n)
+        frac_never.append(never / n)
+    n_tracks = len(frac_before)
+    return {
+        "n_tracks": n_tracks,
+        "pct_before_ramp": 100 * float(np.mean(frac_before)) if n_tracks else float("nan"),
+        "pct_legit": 100 * float(np.mean(frac_legit)) if n_tracks else float("nan"),
+        "pct_too_late": 100 * float(np.mean(frac_late)) if n_tracks else float("nan"),
+        "pct_never": 100 * float(np.mean(frac_never)) if n_tracks else float("nan"),
+    }
+
+
 def evaluate_combo(hsi_root: Path, frame_ms: float, gap_ms: float, model_dir: Path,
                    rows_by_clip: dict, jobs=None):
     cfg = FeatureWindow(frame_ms, frame_ms + gap_ms)
