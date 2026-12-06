@@ -3,6 +3,9 @@
 Owen and David, 30 Nov 2026.
 Diagram of the current POMDP: https://claude.ai/artifact/LtbZvXK72U9kmLrdLpt92N (private to Owen; ask for access).
 
+**Correction, 2 Dec 2026:** the experiment results below come from a first fit whose Q was wrong (it notched in silence and waited in "emerging").
+The fixed model and its results are in "Corrected results"; lessons are in `docs/learnings.md`.
+
 ## Summary
 
 The audio-only POMDP works end to end but does not yet beat a simple threshold rule.
@@ -102,10 +105,11 @@ Code: `howling_sim/run_audible_experiment.py`; tables `results/audible_*.csv`; f
 | Never act | 3.49 | 4.74 | 0 | 0 | -374 |
 
 What we learned:
-- **The audible-state POMDP beats its matched notch rule** on reward, loud and audible howl time, and music lost; it is the first POMDP in this project to beat its rule baseline.
-- **The broadband-cut rule still has the best reward**, but it removes twice as much music (9.8 vs 4.9 dB).
+- **The audible-state POMDP scored better than its matched notch rule, but not for the right reason.** Its Q preferred to notch in "none" and to wait in "emerging", so much of the score came from frequent notching; see "Corrected results".
+- **The broadband-cut rule still has the best reward**, and removes more music by the end of the clip (9.8 vs 4.9 dB), but per second, which is what the reward charges, the gap is small (-53 vs -45).
   The ranking depends on how much we charge per dB of music lost (1 per dB per second here); that weight is a judgment call we should agree on.
 - **A single notch often does not end a howl:** 0.5 s after a notch made in the "loud" state, the howl is still loud 63% of the time.
+  This comes from confounded exploration runs; the paired estimate is 29% (98% with no notch).
   Two causes: after the howl frequency is notched, the next room mode can howl at a new frequency (the gain is still past the original limit), and false notches land on the instrument's own partials (about 0.47 dB of music each).
 
 Four runs were needed; each fix is now in the code and has a test:
@@ -115,11 +119,28 @@ Four runs were needed; each fix is now in the code and has a test:
 4. With 8 notch slots and about 10 notches per clip, false notches evicted the real one. The bank now drops the shallowest notch first.
 Tables from runs 1 to 3 are kept as `results/audible_*_run1..3.csv`.
 
+## Corrected results (2 Dec 2026)
+
+The notch and keep models are now fitted from paired runs: one notch at a random time against the same clip with none, both scored over the next 0.5 s (`run_sensitivity_experiment.py`, `audible_model_paired.npz`).
+Q(notch) - Q(keep) is now -3.6 (none), +7.3 (emerging), +35.2 (loud).
+Temperature 0.1 and bias -1 were chosen on training clips.
+
+| Policy | Loud howl (s) | Audible howl (s) | False actions | Reward |
+|---|---|---|---|---|
+| POMDP, paired fit | 0.77 | 2.77 | 4.5 | -151 |
+| POMDP, first fit | 0.75 | 2.70 | 8.0 | -159 |
+| Threshold rule, notch | 0.94 | 2.89 | 7.0 | -185 |
+| Threshold rule, 4 dB cut | 0.52 | 1.60 | 1.7 | -126 |
+
+`act_bias` sweeps the POMDP's sensitivity; more sensitivity adds false notches rather than earlier ones (`results/sensitivity_test.csv`).
+Six complete songs, pushed over the limit and start/stop: `run_full_songs.py`, `results/full_songs_push.csv`, `results/full_songs_startstop.csv`.
+Figures 5 to 7 show the first fit.
+
 Next steps, in order:
-1. **Agree the music-loss weight** and report the trade-off curve, not one point.
-2. **Action set keep / notch / cut:** notch first, cut when a howl survives a notch; the semi-MDP handles this directly.
-3. **Fewer false notches:** longer frames or interpolated peak frequency, and a feature that separates a howl from a sustained note (for example, whether the peak's frequency drifts).
-4. **Notch release** so false notches recover.
+1. **Notch and cut release**, so false actions and stopped feedback recover. Start/stop songs show why.
+2. **Agree the music-loss weight** and report the trade-off curve, not one point.
+3. **Action set keep / notch / cut:** notch first, cut when a howl survives a notch; the semi-MDP handles this directly.
+4. **Fewer false notches:** longer frames or interpolated peak frequency, and a feature that separates a howl from a sustained note (for example, whether the peak's frequency drifts).
 
 ## Risks and open questions
 
