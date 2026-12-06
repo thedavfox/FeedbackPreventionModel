@@ -7,7 +7,7 @@ Simulated acoustic-feedback (howling) data for a live feedback-detection POMDP.
 - `Howling_Corrupted_Stems_HCS/`: multi-track beats in simulated rooms, with 1-2 tracks on stage mics that feed back.
 - `Howling_Corrupted_SingleInstrument_HSI/`: one instrument at a time through the loop, for the single-instrument POMDP.
 - `results/`: POMDP evaluation tables and figures.
-- `docs/plan_audio_only.md`: current plan; `docs/README_for_David.md`: what changed in the single-instrument pipeline.
+- `docs/plan_audio_only.md`: current plan; `docs/README_for_David.md`: what changed in the single-instrument pipeline; `docs/learnings.md`: lessons and guidelines.
 
 Audio (`.wav`) and impulse responses (`.npz`) are stored with Git LFS; run `git lfs install` before cloning.
 
